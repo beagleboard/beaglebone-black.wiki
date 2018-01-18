@@ -2318,10 +2318,8 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 '''Table 12. Expansion Header P8 Pinout '''
 
 {|
-!
-'''PIN '''
-!
-'''PROC '''
+! '''PIN '''
+! '''PROC '''
 ! '''NAME '''
 ! '''MODE0 '''
 ! '''MODE1 '''
@@ -2330,20 +2328,8 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 ! '''MODE4 '''
 |-
 | 1,2
-|
-
-|
-
-|
-
-|
-'''GND '''
-|
-
-|
-
-|
-
+| 
+| colspan = "6" | '''GND'''
 |-
 | 3
 | R9
@@ -2351,11 +2337,8 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 | gpmc_ad6
 | mmc1_dat6
 |
-
 |
-
 |
-
 |-
 | 4
 | T9
@@ -2363,11 +2346,8 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 | gpmc_ad7
 | mmc1_dat7
 |
-
 |
-
 |
-
 |-
 | 5
 | R8
@@ -2375,11 +2355,8 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 | gpmc_ad2
 | mmc1_dat2
 |
-
 |
-
 |
-
 |-
 | 6
 | T8
@@ -2387,62 +2364,44 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 | gpmc_ad3
 | mmc1_dat3
 |
-
 |
-
 |
-
 |-
 | 7
 | R7
 | TIMER4
+| gpmc_advn_ale
 |
-gpmc_advn_ale
-|
-
 | timer4
 |
-
 |
-
 |-
 | 8
 | T7
 | TIMER7
+| gpmc_oen_ren
 |
-gpmc_oen_ren
-|
-
 | timer7
 |
-
 |
-
 |-
 | 9
 | T6
 | TIMER5
+| gpmc_be0n_cle
 |
-gpmc_be0n_cle
-|
-
 | timer5
 |
-
 |
-
 |-
 | 10
 | U6
 | TIMER6
 | gpmc_wen
 |
-
 | timer6
 |
-
 |
-
 |-
 | 11
 | R12
@@ -2457,15 +2416,14 @@ gpmc_be0n_cle
 | T12
 | GPIO1_12
 | gpmc_ad12
-| Lcd_data19
+| lcd_data19
 | mmc1_dat4
-| Mmc2_dat0
-| Eqep2a_in
+| mmc2_dat0
+| eqep2a_in
 |-
 | 13
 | T10
-|
-EHRPWM2B
+| EHRPWM2B
 | gpmc_ad9
 | lcd_data22
 | mmc1_dat1
@@ -2511,18 +2469,15 @@ EHRPWM2B
 | 18
 | V12
 | GPIO2_1
-|
-gpmc_clk_mux0
+| gpmc_clk_mux0
 | lcd_memory_clk
 | gpmc_wait1
 | mmc2_clk
 |
-
 |-
 | 19
 | U10
-|
-EHRPWM2A
+| EHRPWM2A
 | gpmc_ad8
 | lcd_data23
 | mmc1_dat0
@@ -2536,9 +2491,7 @@ EHRPWM2A
 | gpmc_be1n
 | mmc1_cmd
 |
-
 |
-
 |-
 | 21
 | U9
@@ -2547,9 +2500,7 @@ EHRPWM2A
 | gpmc_clk
 | mmc1_clk
 |
-
 |
-
 |-
 | 22
 | V8
@@ -2557,11 +2508,8 @@ EHRPWM2A
 | gpmc_ad5
 | mmc1_dat5
 |
-
 |
-
 |
-
 |-
 | 23
 | U8
@@ -2569,11 +2517,8 @@ EHRPWM2A
 | gpmc_ad4
 | mmc1_dat4
 |
-
 |
-
 |
-
 |-
 | 24
 | V7
@@ -2581,11 +2526,8 @@ EHRPWM2A
 | gpmc_ad1
 | mmc1_dat1
 |
-
 |
-
 |
-
 |-
 | 25
 | U7
@@ -2593,24 +2535,17 @@ EHRPWM2A
 | gpmc_ad0
 | mmc1_dat0
 |
-
 |
-
 |
-
 |-
 | 26
 | V6
 | GPIO1_29
 | gpmc_csn0
 |
-
 |
-
 |
-
 |
-
 |-
 | 27
 | U5
@@ -2618,11 +2553,8 @@ EHRPWM2A
 | lcd_vsync
 | gpmc_a8
 |
-
 |
-
 |
-
 |-
 | 28
 | V5
@@ -2630,11 +2562,8 @@ EHRPWM2A
 | lcd_pclk
 | gpmc_a10
 |
-
 |
-
 |
-
 |-
 | 29
 | R5
@@ -2642,29 +2571,21 @@ EHRPWM2A
 | lcd_hsync
 | gpmc_a9
 |
-
 |
-
 |
-
 |-
 | 30
 | R6
 | GPIO2_25
-|
-lcd_ac_bias_en
+| lcd_ac_bias_en
 | gpmc_a11
 |
-
 |
-
 |
-
 |-
 | 31
 | V4
-|
-UART5_CTSN
+| UART5_CTSN
 | lcd_data14
 | gpmc_a18
 | eQEP1_index
@@ -2673,8 +2594,7 @@ UART5_CTSN
 |-
 | 32
 | T5
-|
-UART5_RTSN
+| UART5_RTSN
 | lcd_data15
 | gpmc_a19
 | eQEP1_strobe
@@ -2683,8 +2603,7 @@ UART5_RTSN
 |-
 | 33
 | V3
-|
-UART4_RTSN
+| UART4_RTSN
 | lcd_data13
 | gpmc_a17
 | eQEP1B_in
@@ -2693,8 +2612,7 @@ UART4_RTSN
 |-
 | 34
 | U4
-|
-UART3_RTSN
+| UART3_RTSN
 | lcd_data11
 | gpmc_a15
 | ehrpwm1B
@@ -2703,8 +2621,7 @@ UART3_RTSN
 |-
 | 35
 | V2
-|
-UART4_CTSN
+| UART4_CTSN
 | lcd_data12
 | gpmc_a16
 | eQEP1A_in
@@ -2713,19 +2630,16 @@ UART4_CTSN
 |-
 | 36
 | U3
-|
-UART3_CTSN
+| UART3_CTSN
 | lcd_data10
 | gpmc_a14
 | ehrpwm1A
 | mcasp0_axr0
 |
-
 |-
 | 37
 | U1
-|
-UART5_TXD
+| UART5_TXD
 | lcd_data8
 | gpmc_a12
 | ehrpwm1_tripzone_in
@@ -2734,8 +2648,7 @@ UART5_TXD
 |-
 | 38
 | U2
-|
-UART5_RXD
+| UART5_RXD
 | lcd_data9
 | gpmc_a13
 | ehrpwm0_synco
@@ -2748,10 +2661,8 @@ UART5_RXD
 | lcd_data6
 | gpmc_a6
 |
-
 | eQEP2_index
 |
-
 |-
 | 40
 | T4
@@ -2759,7 +2670,6 @@ UART5_RXD
 | lcd_data7
 | gpmc_a7
 |
-
 | eQEP2_strobe
 | pr1_edio_data_out7
 |-
@@ -2769,10 +2679,8 @@ UART5_RXD
 | lcd_data4
 | gpmc_a4
 |
-
 | eQEP2A_in
 |
-
 |-
 | 42
 | T2
@@ -2780,10 +2688,8 @@ UART5_RXD
 | lcd_data5
 | gpmc_a5
 |
-
 | eQEP2B_in
 |
-
 |-
 | 43
 | R3
@@ -2791,10 +2697,8 @@ UART5_RXD
 | lcd_data2
 | gpmc_a2
 |
-
 | ehrpwm2_tripzone_in
 |
-
 |-
 | 44
 | R4
@@ -2802,10 +2706,8 @@ UART5_RXD
 | lcd_data3
 | gpmc_a3
 |
-
 | ehrpwm0_synco
 |
-
 |-
 | 45
 | R1
@@ -2813,10 +2715,8 @@ UART5_RXD
 | lcd_data0
 | gpmc_a0
 |
-
 | ehrpwm2A
 |
-
 |-
 | 46
 | R2
@@ -2824,10 +2724,8 @@ UART5_RXD
 | lcd_data1
 | gpmc_a1
 |
-
 | ehrpwm2B
 |
-
 |}
 
 ==== 7.1.2 Connector P9  ====
@@ -2856,8 +2754,7 @@ In the table are the following notations:
 
 {|
 ! '''PIN '''
-!
-'''PROC '''
+! '''PROC '''
 ! '''NAME '''
 ! '''MODE0 '''
 ! '''MODE1 '''
@@ -2869,122 +2766,28 @@ In the table are the following notations:
 |-
 | 1,2
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-GND
-|
-
-|
-
-|
-
+| colspan="8" | GND
 |-
 | 3,4
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-DC_3.3V
-|
-
-|
-
-|
-
+| colspan="8" | DC_3.3V
 |-
 | 5,6
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-VDD_5V
-|
-
-|
-
-|
-
+| colspan="8" | VDD_5V
 |-
 | 7,8
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-SYS_5V
-|
-
-|
-
-|
-
+| colspan="8" | SYS_5V
 |-
 | 9
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-'''PWR_BUT'''
-|
-
-|
-
-|
-
+| colspan="8" | '''PWR_BUT'''
 |-
 | 10
 | A10
 |
-
-|
-
-|
-
-|
-
-|
-SYS_RESETnRESET_OUT
-|
-
-|
-
-|
-
+| colspan="8" | SYS_RESETn/RESET_OUT
 |-
 | 11
 | T17
@@ -2995,7 +2798,6 @@ SYS_RESETnRESET_OUT
 | rmii2_crs_dv
 | mmc1_sdcd
 |
-
 | uart4_rxd_mux2
 |-
 | 12
@@ -3256,176 +3058,39 @@ ehrpwm0_tripzone
 |-
 | 32
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-VADC
-|
-
-|
-
-|
-
+| colspan="8" | VADC
 |-
 | 33
 | C8
-|
-
-|
-
-|
-
-|
-
-|
-AIN4
-|
-
-|
-
-|
-
+| colspan="8" | AIN4
 |-
 | 34
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-AGND
-|
-
-|
-
-|
-
+| colspan="8" | AGND
 |-
 | 35
 | A8
-|
-
-|
-
-|
-
-|
-
-|
-AIN6
-|
-
-|
-
-|
-
+| colspan="8" | AIN6
 |-
 | 36
 | B8
-|
-
-|
-
-|
-
-|
-
-|
-AIN5
-|
-
-|
-
-|
-
+| colspan="8" | AIN5
 |-
 | 37
 | B7
-|
-
-|
-
-|
-
-|
-
-|
-AIN2
-|
-
-|
-
-|
-
+| colspan="8" | AIN2
 |-
 | 38
 | A7
-|
-
-|
-
-|
-
-|
-
-|
-AIN3
-|
-
-|
-
-|
-
+| colspan="8" | AIN3
 |-
 | 39
 | B6
-|
-
-|
-
-|
-
-|
-
-|
-AIN0
-|
-
-|
-
-|
-
+| colspan="8" | AIN0
 |-
 | 40
 | C7
-|
-
-|
-
-|
-
-|
-
-|
-AIN1
-|
-
-|
-
-|
-
+| colspan="8" | AIN1
 |-
 | 41<ref>Both of these signals connect to pin 41 of P9. Resistors are installed that allow for the GPIO3_20 connection to be removed by removing R20. The CLKOUT2 connection can be removed by removing R19. The intent is to allow the SW to use either of these signals, one or the other, on pin 41. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | D14
@@ -3478,23 +3143,7 @@ AIN1
 |-
 | 43-46
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-GND
-|
-
-|
-
-|
-
+| colspan="8" | GND
 |}
 
 <references/>
