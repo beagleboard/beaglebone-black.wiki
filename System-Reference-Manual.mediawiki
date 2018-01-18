@@ -2206,7 +2206,7 @@ UART1_TXD
 |
 
 | A14
-| GPIO3_21*
+| GPIO3_21<ref>GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.</ref>
 | '''pr1_pru0_pru_r30_5 (Output) '''
 | '''pr1_pru0_pru_r31_5((Input) '''
 |
@@ -2314,12 +2314,6 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 '''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
 
 '''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
-
-{|
-|
-'''REF: BBONEBLK_SRM BeagleBone Black System Rev C.1 '''
-
-'''Reference Manual '''
 
 '''Table 12. Expansion Header P8 Pinout '''
 
@@ -2836,9 +2830,6 @@ UART5_RXD
 
 |}
 
-[[media/image2.jpg|563x48px]]
-|}
-
 ==== 7.1.2 Connector P9  ====
 
 '''Table 13''' lists the signals on connector '''P9'''. Other signals can be connected to this connector based on setting the pin mux on the processor, but this is the default settings on power up.
@@ -2860,8 +2851,7 @@ In the table are the following notations:
 '''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
 
 '''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
-{|
-|
+
 '''Table 13. Expansion Header P9 Pinout '''
 
 {|
@@ -3498,9 +3488,6 @@ GND
 
 |
 
-|}
-
-'''''''*GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.'''''''
 |}
 
 <references/>
