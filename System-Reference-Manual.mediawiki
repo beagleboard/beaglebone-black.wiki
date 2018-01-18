@@ -2787,7 +2787,7 @@ In the table are the following notations:
 | 10
 | A10
 |
-| colspan="8" | SYS_RESETn/RESET_OUT
+| colspan="8" | SYS_RESETn
 |-
 | 11
 | T17
