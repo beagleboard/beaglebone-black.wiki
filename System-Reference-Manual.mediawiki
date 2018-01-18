@@ -2857,10 +2857,6 @@ In the table are the following notations:
 
 '''PWR_BUT''' is a 5V level as pulled up internally by the TPS65217C. It is activated by pulling the signal to GND.
 
-*#* Both of these signals connect to pin 41 of P9. Resistors are installed that allow for the GPIO3_20 connection to be removed by removing R20. The intent is to allow the SW to use either of these signals, one or the other, on pin 41. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.
-
-*@* Both of these signals connect to pin 42 of P9. Resistors are installed that allow for the GPIO3_18 connection to be removed by removing R51. The intent is to allow the SW to use either of these signals, on pin 42. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.
-
 '''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
 
 '''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
@@ -3434,7 +3430,7 @@ AIN1
 |
 
 |-
-| 41#
+| 41<ref>Both of these signals connect to pin 41 of P9. Resistors are installed that allow for the GPIO3_20 connection to be removed by removing R20. The intent is to allow the SW to use either of these signals, one or the other, on pin 41. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | D14
 | CLKOUT2
 | xdma_event_intr1
@@ -3459,7 +3455,7 @@ AIN1
 | pr1_pru0_pru_r30_6
 | pr1_pru0_pru_r31_6
 |-
-| 42@
+| 42<ref>Both of these signals connect to pin 42 of P9. Resistors are installed that allow for the GPIO3_18 connection to be removed by removing R51. The intent is to allow the SW to use either of these signals, on pin 42. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | C18
 | GPIO0_7
 | eCAP0_in_PWM0_out
@@ -3506,6 +3502,8 @@ GND
 
 '''''''*GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.'''''''
 |}
+
+<references/>
 
 === 7.2 Power Jack  ===
 
