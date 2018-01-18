@@ -2206,7 +2206,7 @@ UART1_TXD
 |
 
 | A14
-| GPIO3_21<ref>GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.</ref>
+| GPIO3_21<ref name="gpio3_21">GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.</ref>
 | '''pr1_pru0_pru_r30_5 (Output) '''
 | '''pr1_pru0_pru_r31_5((Input) '''
 |
@@ -3167,7 +3167,7 @@ pr1_uart0_rts_n
 |-
 | 25
 | A14
-| GPIO3_21*
+| GPIO3_21<ref name="gpio3_21" />
 | mcasp0_ahclkx
 | eQEP0_strobe
 | mcasp0_axr3
