@@ -2329,7 +2329,7 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 |-
 | 1,2
 | 
-| colspan = "6" | '''GND'''
+| colspan="6" | '''GND'''
 |-
 | 3
 | R9
@@ -2883,36 +2883,24 @@ In the table are the following notations:
 | 18
 | B16
 | I2C1_SDA
+| spi0_d1
+| mmc1_sdwp
+| I2C1_SDA
+| ehrpwm0_tripzone
+| pr1_uart0_rxd
 |
-spi0_d1 uart1_rtsn
-| mmc1_sdwp timer5
-| I2C1_SDA dcan0_rx
 |
-ehrpwm0_tripzone I2C2_SCL
-|
-pr1_uart0_rxd spi1_cs1
-|
-pr1_uart0_rts_n
-|
-
 |-
 | 19
 | D17
 | I2C2_SCL
+| uart1_rtsn
+| timer5
+| dcan0_rx
+| I2C2_SCL
+| spi1_cs1
+| pr1_uart0_rts_n
 |
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
 |-
 | 20
 | D18
@@ -2924,7 +2912,6 @@ pr1_uart0_rts_n
 | spi1_cs0
 | pr1_uart0_cts_n
 |
-
 |-
 | 21
 | B17
