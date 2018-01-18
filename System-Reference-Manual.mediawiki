@@ -3034,7 +3034,7 @@ SYS_RESETnRESET_OUT
 
 | ehrpwm1A_mux1
 |-
-| 15
+| 15<ref>Both of these signals connect to pin 15 of P9. Resistors are installed that allow for the GPIO2_0 connection to be removed by removing R160. The GPIO1_16 connection can be removed by removing R161. The intent is to allow the SW to use either of these signals, one or the other, on pin 15. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | R13
 | GPIO1_16
 | gpmc_a0
@@ -3043,8 +3043,18 @@ SYS_RESETnRESET_OUT
 | mii2_txen
 | gpmc_a16
 |
-
 | ehrpwm1_tripzone_input
+|-
+| 
+| T13
+| 
+| gpmc_csn3
+| gpmc_a3
+| rmii1_crsrxdv
+| mmc2_cmd
+| pru_mii0_crs
+| pru_mdio_data
+| jtag_emu4	
 |-
 | 16
 | T14
@@ -3055,7 +3065,6 @@ SYS_RESETnRESET_OUT
 | mmc2_dat2
 | gpmc_a19
 |
-
 | ehrpwm1B_mux1
 |-
 | 17
@@ -3067,9 +3076,7 @@ SYS_RESETnRESET_OUT
 | ehrpwm0_synci
 | pr1_uart0_txd
 |
-
 |
-
 |-
 | 18
 | B16
@@ -3420,7 +3427,7 @@ AIN1
 |
 
 |-
-| 41<ref>Both of these signals connect to pin 41 of P9. Resistors are installed that allow for the GPIO3_20 connection to be removed by removing R20. The intent is to allow the SW to use either of these signals, one or the other, on pin 41. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
+| 41<ref>Both of these signals connect to pin 41 of P9. Resistors are installed that allow for the GPIO3_20 connection to be removed by removing R20. The CLKOUT2 connection can be removed by removing R19. The intent is to allow the SW to use either of these signals, one or the other, on pin 41. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | D14
 | CLKOUT2
 | xdma_event_intr1
@@ -3445,7 +3452,7 @@ AIN1
 | pr1_pru0_pru_r30_6
 | pr1_pru0_pru_r31_6
 |-
-| 42<ref>Both of these signals connect to pin 42 of P9. Resistors are installed that allow for the GPIO3_18 connection to be removed by removing R51. The intent is to allow the SW to use either of these signals, on pin 42. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
+| 42<ref>Both of these signals connect to pin 42 of P9. Resistors are installed that allow for the GPIO3_18 connection to be removed by removing R51. The GPIO0_7 connection can be removed by removing R50. The intent is to allow the SW to use either of these signals, on pin 42. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
 | C18
 | GPIO0_7
 | eCAP0_in_PWM0_out
