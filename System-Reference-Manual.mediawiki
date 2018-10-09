@@ -3652,25 +3652,25 @@ VDD_3V3B
 | '''148 '''
 |
 '''''Two bytes'' for each configurable pins of the 74 pins on the expansion '''
-
+<br>
 '''connectors ''MSB'' ''LSB'' '''
-
+<br>
 '''Bit order: 15 14 ……………1..0 '''
-
+<br>
 '''Bit 15…………..Pin is used or not……..…...0=Unused by cape 1=Used by cape '''
-
+<br>
 '''Bit 14-13………Pin Direction…………...….1 0=Output 01=Input 11=BDIR '''
-
+<br>
 '''Bits 12-7………Reserved……………………should be all zeros '''
-
+<br>
 '''Bit 6……….…..Slew Rate …………………..0=Fast 1=Slow '''
-
+<br>
 '''Bit 5…….……..Rx Enable…………………..0=Disabled 1=Enabled '''
-
+<br>
 '''Bit 4……….…..Pull Up/Dn Select…………..0=Pulldown 1=PullUp '''
-
+<br>
 '''Bit 3…………...Pull Up/DN enabled………..0=Enabled 1=Disabled '''
-
+<br>
 '''Bits 2-0 ……….Mux Mode Selection………..Mode 0-7 '''
 |-
 | '''VDD_3V3B Current '''
