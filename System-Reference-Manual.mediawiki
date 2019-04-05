@@ -378,7 +378,7 @@ This is sufficient for the tethered scenario and creates an out of box experienc
 
 === 3.2 Main Connection Scenarios  ===
 
-This section will describe how to connect the board for use. This section is basically a slightly more detailed description of the Quick Start Guide that came in the box. There is also a Quick Start Guide document on the board that should also be referred to. The intent here is that someone looking t purchase the board will be able to read this section and get a good idea as to what the initial set up will be like.
+This section will describe how to connect the board for use. This section is basically a slightly more detailed description of the Quick Start Guide that came in the box. There is also a Quick Start Guide document on the board that should also be referred to. The intent here is that someone looking to purchase the board will be able to read this section and get a good idea as to what the initial set up will be like.
 
 The board can be configured in several different ways, but we will discuss the two most common scenarios as described in the Quick Start Guide card that comes in the box.
 
