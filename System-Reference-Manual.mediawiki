@@ -40,7 +40,7 @@ This board was designed as an evaluation and development tool. It was not design
 
 '''BEAGLEBONE BLACK ADDITIONAL TERMS '''
 
-BeagleBoard.org, Circuitco, LLC, and BeagleBoard.org (Supplier) provide the enclosed BeagleBone under the following conditions:
+BeagleBoard.org Foundation and logo-licensed manufacturers provide the enclosed BeagleBone under the following conditions:
 
 The user assumes all responsibility and liability for proper and safe handling of the goods. Further, the user indemnifies Supplier from all claims arising from the handling or use of the goods.
 
@@ -554,10 +554,9 @@ Jason Kridner of Texas Instruments handles the community promotions and is the s
 
 The board is designed by Gerald Coley of EmProDesign, a charter member of the BeagleBoard.org community.
 
-The PCB layout was done by Circuitco and Circuitco is the sole funder of its development and transition to production.
+The PCB layout up through PCB revision B was done by Circuitco and Circuitco is the sole funder of its development and transition to production. Later PCB revisions have been made by Embest, a subsidiary of Avent.
 
-The Software is written and supported by the thousands of community members, including Jason Kridner, employees of Texas Instruments, DigiKey, and Circuitco.
-
+The Software is written and supported by the thousands of community members, including Jason Kridner, employee of Texas Instruments, and Robert Nelson, employee of DigiKey.
 
 
 === 4.1 BeagleBone Compatibility  ===
