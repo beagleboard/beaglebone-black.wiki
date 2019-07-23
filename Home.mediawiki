@@ -391,7 +391,7 @@ Mentor has also recently released a PADS version of the board at [http://www.pad
 
 Upverter has a version uploaded (unverififed) [https://upverter.com/Beagle/afdfe0be7c0bcec5/BeagleBoneBlack/ Upverter BeagleBone Black].<br>
 
-You can find the Solid Works and 3D PDF files provided AS-IS at [https://github.com/lgxlogic 3D Models]<br>
+You can find the Solid Works and 3D PDF files provided AS-IS at [https://github.com/jadonk/BeagleBoneBlack-3D-Model 3D Models]<br>
 
 A GitHub repo is available with all revisions of the documentation - https://github.com/beagleboard/BeagleBone-Black
 
