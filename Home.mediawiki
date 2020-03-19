@@ -48,7 +48,7 @@ List of frequently asked questions concerning the BeagleBone Black. It will be u
 
 UPDATED INFORMATION
 
-You may use the Beaglebone Black design materials as you choose. There are no licences involved in the usage of the BeagleBone Black design materials. We do not encourage the use of the board that we manufacture under the BeagleBoard.org logo in commercial products. We are not able to schedule parts and arrange for production for orders that we cannot see. Meeting demand is difficult as a result.<br>
+You may use the Beaglebone Black design materials as you choose. We do not encourage the use of the board that we manufacture under the BeagleBoard.org logo in commercial products. We are not able to schedule parts and arrange for production for orders that we cannot see. Meeting demand is difficult as a result.<br>
 In addition, we will make revisions to the board as we find necessary and we will not continue to make older revisions. This can result in supply and compatibility issues for those using them in a product.<br>
 When used in a product, the end customer is responsible for its use in their product. BeagleBoard.org does not guarantee that it will work in any particular application or use case.<br>
 Changes in components used on the production of these boards such as memory devices, may affect operation of the board, either positively or negatively.<br> 
