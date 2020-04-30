@@ -612,7 +612,6 @@ This section covers the specifications and features of the board and provides a 
 
 {|
 !
-
 ! '''Feature '''
 |-
 | '''Processor '''
@@ -662,15 +661,15 @@ miniUSB USB or DC Jack
 | '''User Input '''
 |
 Reset Button
-
+<br>
 Boot Button
-
+<br>
 Power Button
 |-
 | '''Video Out '''
 |
 16b HDMI, 1280x1024 (MAX)
-
+<br>
 1024x768,1280x720,1440x900 ,1920x1080@24Hz w/EDID Support
 |-
 | '''Audio '''
@@ -679,13 +678,13 @@ Power Button
 | '''Expansion Connectors '''
 |
 Power 5V, 3.3V , VDD_ADC(1.8V)
-
+<br>
 3.3V I/O on all signals
-
+<br>
 McASP0, SPI1, I2C, GPIO(69 max), LCD, GPMC, MMC1, MMC2, 7
-
+<br>
 AIN'''''(1.8V MAX)''''', 4 Timers, 4 Serial Ports, CAN0,
-
+<br>
 EHRPWM(0,2),XDMA Interrupt, Power button, Expansion Board ID (Up to 4 can be stacked)
 |-
 | '''Weight '''
@@ -806,7 +805,7 @@ The board has a miniUSB connector that connects the USB0 port to the processor. 
 
 === 5.6 Serial Debug Port  ===
 
-Serial debug is provided via UART0 on the processor via a single 1x6 pin header. In order to use the interface a USB to TTL adapter will be required. The header is compatible with the one provided by FTDI and can be purchased for about $12 to $20 from various sources. Signals supported are TX and RX. None of the handshake signals are supported.
+Serial debug is provided via UART0 on the processor via a single 1x6 pin header. In order to use the interface a USB to TTL adapter will be required. The header is compatible with the one provided by FTDI and can be purchased for about $$12 to $$20 from various sources. Signals supported are TX and RX. None of the handshake signals are supported.
 
 === 5.7 USB1 Host Port  ===
 
@@ -999,7 +998,7 @@ There is no fuel gauge function provided by the '''TPS65217C'''. That would need
 {|
 |
 '''''NOTE: Refer to the TPS65217C documentation '''''
-
+<br>
 '''''before connecting anything to these pins. '''''
 |}
 
@@ -1209,7 +1208,7 @@ Operating Systems
 |
 Linux, Android, Windows
 Embedded CE,QNX,
-
+<br>
 ThreadX
 | MMC/SD
 | 3
@@ -1244,7 +1243,7 @@ ARM MHz (Max.)
 | Other Hardware Acceleration
 |
 2 PRU-ICSS,Crypto
-
+<br>
 Accelerator
 | eQEP
 | 3
@@ -1260,7 +1259,7 @@ On-Chip L1 Cache
 On-Chip L2 Cache
 |
 256 KB (ARM Cortex-
-
+<br>
 A8)
 | I2C
 | 3
@@ -1284,7 +1283,7 @@ A8)
 | DRAM
 |
 1 16-bit (LPDDR-400,
-
+<br>
 DDR2-532, DDR3-400)
 |
 IO Supply (V)
@@ -1294,7 +1293,7 @@ IO Supply (V)
 | 2
 |
 Operating
-
+<br>
 Temperature Range (C)
 | -40 to 90
 |}
@@ -1435,27 +1434,27 @@ The BeagleBone is equipped with a single 32Kbit(4KB) 24LC32AT-I/OT EEPROM to all
 | '''4 '''
 |
 '''Hardware version code for board in ASCII: '''
-
+<br>
 '''00A3 for Rev A3, 00A4 for Rev A4, 00A5 for Rev A5, 00A6 for Rev A6,00B0 for Rev B, and 00C0 for Rev C. '''
 |-
 | '''Serial Number '''
 | '''12 '''
 |
 '''Serial number of the board. This is a 12 character string which is: '''
-
+<br>
 '''WWYY4P16nnnn '''
-
+<br>
 '''where: WW = 2 digit week of the year of production '''
-
+<br>
 '''YY = 2 digit year of production '''
-
+<br>
 '''BBBK = BeagleBone Black nnnn = incrementing board number '''
 |-
 | '''Configuration Option '''
 | '''32 '''
 |
 '''Codes to show the configuration setup on this board. '''
-
+<br>
 '''All FF '''
 |-
 | '''RSVD '''
@@ -1658,96 +1657,72 @@ The maximum resolution supported by the BeagleBone Black is 1280x1024 @ 60Hz. ''
 |
 800 x 600 @60Hz
 |
-
 |
-
 |-
 |
 800 x 600 @56Hz
 |
-
 |
-
 |-
 |
 640 x 480 @75Hz
 |
-
 |
-
 |-
 |
 640 x 480 @60Hz
 | YES
 |
-
 |-
 |
 720 x 400 @70Hz
 |
-
 |
-
 |-
 |
 1280 x 1024 @75Hz
 |
-
 |
-
 |-
 |
 1024 x 768 @75Hz
 |
-
 |
-
 |-
 |
 1024 x 768 @70Hz
 |
-
 |
-
 |-
 |
 1024 x 768 @60Hz
 |
-
 |
-
 |-
 |
 800 x 600 @75Hz
 |
-
 |
-
 |-
 |
 800 x 600 @72Hz
 |
-
 |
-
 |-
 |
 720 x 480 @60Hz
 | YES
 |
-
 |-
 |
 1280 x 720 @60Hz
 | YES
 |
-
 |-
 |
 1920x1080@24Hz
 | YES
 |
-
 |}
 
 NOTE: The updated software image used on the Rev A5B and later boards added support for 1920x1080@24HZ.
@@ -1883,7 +1858,6 @@ PRU1
 
 {|
 !
-
 !
 '''PIN '''
 !
@@ -1891,11 +1865,8 @@ PRU1
 !
 '''NAME '''
 !
-
 !
-
 !
-
 |-
 | P8
 | 11
@@ -1903,51 +1874,41 @@ PRU1
 |
 GPIO1_13
 |
-
 |
 '''pr1_pru0_pru_r30_15 (Output) '''
 |
-
 |-
 |
-
 | 12
 | T12
 |
 GPIO1_12
 |
-
 |
 '''pr1_pru0_pru_r30_14 (Output) '''
-|
-
+| 
 |-
-|
-
+| 
 | 15
 | U13
 |
 GPIO1_15
-|
-
+| 
 | '''pr1_pru0_pru_r31_15 (Input) '''
-|
-
+| 
 |-
-|
-
+| 
 | 16
 | V13
 |
 GPIO1_14
-|
-
+| 
 | '''pr1_pru0_pru_r31_14 (Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 | 20
 | V9
 |
@@ -1956,10 +1917,10 @@ GPIO1_31
 pr1_pru1_pru_r30_13 (Output)
 | pr1_pru1_pru_r31_13 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 21
 | U9
 |
@@ -1968,10 +1929,10 @@ GPIO1_30
 pr1_pru1_pru_r30_12 (Output)
 | pr1_pru1_pru_r31_12 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 27
 | U5
 |
@@ -1980,10 +1941,10 @@ GPIO2_22
 pr1_pru1_pru_r30_8 (Output)
 | pr1_pru1_pru_r31_8 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 28
 | V5
 |
@@ -1992,10 +1953,10 @@ GPIO2_24
 pr1_pru1_pru_r30_10 (Output)
 | pr1_pru1_pru_r31_10 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 29
 | R5
 |
@@ -2004,10 +1965,10 @@ GPIO2_23
 pr1_pru1_pru_r30_9 (Output)
 | pr1_pru1_pru_r31_9 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 39
 |
 T3
@@ -2017,10 +1978,10 @@ GPIO2_12
 pr1_pru1_pru_r30_6 (Output)
 | pr1_pru1_pru_r31_6 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 40
 |
 T4
@@ -2030,10 +1991,10 @@ GPIO2_13
 pr1_pru1_pru_r30_7 (Output)
 | pr1_pru1_pru_r31_7 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 41
 |
 T1
@@ -2043,10 +2004,10 @@ GPIO2_10
 pr1_pru1_pru_r30_4 (Output)
 | pr1_pru1_pru_r31_4 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 42
 |
 T2
@@ -2056,10 +2017,10 @@ GPIO2_11
 pr1_pru1_pru_r30_5 (Output)
 | pr1_pru1_pru_r31_5 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 43
 | R3
 | GPIO2_8
@@ -2067,10 +2028,10 @@ pr1_pru1_pru_r30_5 (Output)
 pr1_pru1_pru_r30_2 (Output)
 | pr1_pru1_pru_r31_2 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 44
 | R4
 | GPIO2_9
@@ -2078,10 +2039,10 @@ pr1_pru1_pru_r30_2 (Output)
 pr1_pru1_pru_r30_3 (Output)
 | pr1_pru1_pru_r31_3 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 45
 | R1
 | GPIO2_6
@@ -2089,10 +2050,10 @@ pr1_pru1_pru_r30_3 (Output)
 pr1_pru1_pru_r30_0 (Output)
 | pr1_pru1_pru_r31_0 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 | 46
 | R2
 | GPIO2_7
@@ -2100,22 +2061,22 @@ pr1_pru1_pru_r30_0 (Output)
 pr1_pru1_pru_r30_1 (Output)
 | pr1_pru1_pru_r31_1 (INPUT)
 |
-
+<br>
 |-
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | P9
 | 17
@@ -2123,48 +2084,48 @@ pr1_pru1_pru_r30_1 (Output)
 | I2C1_SCL
 | pr1_uart0_txd
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 18
 | B16
 | I2C1_SDA
 |
 pr1_uart0_rxd
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 19
 | D17
 | I2C2_SCL
 |
 pr1_uart0_rts_n
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 20
 | D18
 | I2C2_SDA
 |
 pr1_uart0_cts_n
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 21
 | B17
 |
@@ -2172,12 +2133,12 @@ UART2_TXD
 |
 pr1_uart0_rts_n
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 22
 | A17
 |
@@ -2185,12 +2146,12 @@ UART2_RXD
 |
 pr1_uart0_cts_n
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 24
 | D15
 |
@@ -2198,21 +2159,21 @@ UART1_TXD
 | pr1_uart0_txd
 | '''pr1_pru0_pru_r31_16 (Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 |
-
+<br>
 | A14
 | GPIO3_21<ref name="gpio3_21">GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.</ref>
 | '''pr1_pru0_pru_r30_5 (Output) '''
 | '''pr1_pru0_pru_r31_5((Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 | 26
 | D16
 |
@@ -2220,22 +2181,22 @@ UART1_RXD
 | pr1_uart0_rxd '''pr1_pru0_pru_r30_7 (Output) '''
 | pr1_pru1_pru_r31_16 '''pr1_pru0_pru_r31_7 (Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 | 27
 | C13
 | GPIO3_19
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 | 28
 | C12
 | SPI1_CS0
@@ -2245,7 +2206,7 @@ UART1_RXD
 | '''pr1_pru0_pru_r31_3 (Input) '''
 |-
 |
-
+<br>
 | 29
 | B13
 | SPI1_D0
@@ -2253,10 +2214,10 @@ UART1_RXD
 '''pr1_pru0_pru_r30_1 (Output) '''
 | '''pr1_pru0_pru_r31_1 (Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 | 30
 | D12
 | SPI1_D1
@@ -2264,10 +2225,10 @@ UART1_RXD
 '''pr1_pru0_pru_r30_2 (Output) '''
 | '''pr1_pru0_pru_r31_2 (Input) '''
 |
-
+<br>
 |-
 |
-
+<br>
 | 31
 | A13
 | SPI1_SCLK
@@ -2275,7 +2236,7 @@ UART1_RXD
 '''pr1_pru0_pru_r30_0 (Output) '''
 | '''pr1_pru0_pru_r31_0 (Input) '''
 |
-
+<br>
 |}
 
 = '''7.0 Connectors ''' =
@@ -2808,7 +2769,7 @@ In the table are the following notations:
 | mmc2_dat3
 | gpmc_dir
 |
-
+<br>
 | mcasp0_aclkr_mux3
 |-
 | 13
@@ -2820,7 +2781,7 @@ In the table are the following notations:
 | rmii2_rxerr
 | mmc2_sdcd
 |
-
+<br>
 | uart4_txd_mux2
 |-
 | 14
@@ -2832,7 +2793,7 @@ In the table are the following notations:
 | mmc2_dat1
 | gpmc_a18
 |
-
+<br>
 | ehrpwm1A_mux1
 |-
 | 15<ref>Both of these signals connect to pin 15 of P9. Resistors are installed that allow for the GPIO2_0 connection to be removed by removing R160. The GPIO1_16 connection can be removed by removing R161. The intent is to allow the SW to use either of these signals, one or the other, on pin 15. SW should set the unused pin in input mode when using the other pin. This allowed us to get an extra signal out to the expansion header.</ref>
@@ -2921,7 +2882,7 @@ In the table are the following notations:
 | ehrpwm0B
 | pr1_uart0_rts_n
 |
-
+<br>
 | EMU3_mux1
 |-
 | 22
@@ -2933,7 +2894,7 @@ In the table are the following notations:
 | ehrpwm0A
 | pr1_uart0_cts_n
 |
-
+<br>
 | EMU2_mux1
 |-
 | 23
@@ -2945,7 +2906,7 @@ In the table are the following notations:
 | mmc2_dat0
 | gpmc_a17
 |
-
+<br>
 | ehrpwm0_synco
 |-
 | 24
@@ -2956,7 +2917,7 @@ In the table are the following notations:
 | dcan1_rx
 | I2C1_SCL
 |
-
+<br>
 | pr1_uart0_txd
 | pr1_pru0_pru_r31_16
 |-
@@ -2979,7 +2940,7 @@ In the table are the following notations:
 | dcan1_tx
 | I2C1_SDA
 |
-
+<br>
 | pr1_uart0_rxd
 | pr1_pru1_pru_r31_16
 |-
@@ -3011,7 +2972,7 @@ In the table are the following notations:
 | mcasp0_fsx
 | ehrpwm0B
 |
-
+<br>
 | spi1_d0
 | mmc1_sdcd_mux1
 | pr1_pru0_pru_r30_1
@@ -3024,7 +2985,7 @@ In the table are the following notations:
 |
 ehrpwm0_tripzone
 |
-
+<br>
 | spi1_d1
 | mmc2_sdcd_mux1
 | pr1_pru0_pru_r30_2
@@ -3036,7 +2997,7 @@ ehrpwm0_tripzone
 | mcasp0_aclkx
 | ehrpwm0A
 |
-
+<br>
 | spi1_sclk
 | mmc0_sdcd_mux1
 | pr1_pru0_pru_r30_0
@@ -3083,7 +3044,7 @@ ehrpwm0_tripzone
 | CLKOUT2
 | xdma_event_intr1
 |
-
+<br>
 | tclkin
 | clkout2
 | timer7_mux1
@@ -3091,13 +3052,13 @@ ehrpwm0_tripzone
 | EMU3_mux0
 |-
 |
-
+<br>
 | D13
 | GPIO3_20
 | mcasp0_axr1
 | eQEP0_index
 |
-
+<br>
 | Mcasp1_axr0
 | emu3
 | pr1_pru0_pru_r30_6
@@ -3115,7 +3076,7 @@ ehrpwm0_tripzone
 | xdma_event_intr2
 |-
 |
-
+<br>
 | B12
 | GPIO3_18
 | Mcasp0_aclkr
@@ -3123,7 +3084,7 @@ ehrpwm0_tripzone
 | Mcaspo_axr2
 | Mcasp1_aclkx
 |
-
+<br>
 | pr1_pru0_pru_r30_4
 | pr1_pru0_pru_r31_4
 |-
@@ -3636,13 +3597,13 @@ VDD_3V3B
 | '''12 '''
 |
 '''Serial number of the board. This is a 12 character string which is: '''
-
+<br>
 '''WWYY&amp;&amp;&amp;&amp;nnnn '''
-
+<br>
 '''where: WW = 2 digit week of the year of production '''
-
+<br>
 '''YY = 2 digit year of production '''
-
+<br>
 '''&amp;&amp;&amp;&amp;=Assembly code to let the manufacturer document the assembly number or product. A way to quickly tell from reading the serial number what the board is. Up to the developer to determine. '''
 '''nnnn = incrementing board number for that week of production '''
 |-
@@ -3677,7 +3638,7 @@ VDD_3V3B
 | '''2 '''
 |
 '''Maximum current in milliamps. This is HEX value of the current in decimal '''
-
+<br>
 '''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
 |-
 | '''VDD_5V Current '''
@@ -3685,7 +3646,7 @@ VDD_3V3B
 | '''2 '''
 |
 '''Maximum current in milliamps. This is HEX value of the current in decimal '''
-
+<br>
 '''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
 |-
 | '''SYS_5V Current '''
@@ -3693,7 +3654,7 @@ VDD_3V3B
 | '''2 '''
 |
 '''Maximum current in milliamps. This is HEX value of the current in decimal '''
-
+<br>
 '''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
 |-
 | '''DC Supplied '''
@@ -3701,7 +3662,7 @@ VDD_3V3B
 | '''2 '''
 |
 '''Indicates whether or not the board is supplying voltage on the VDD_5V rail and the current rating 000=No 1-0xFFFF is the current supplied storing the decimal '''
-
+<br>
 '''equivalent in HEX format '''
 |-
 | '''Available '''
@@ -3734,11 +3695,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 
 {|
 !
-
+<br>
 !
-
+<br>
 !
-
+<br>
 ! '''15 '''
 !
 '''14 '''
@@ -3767,48 +3728,48 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | '''Name '''
 |
 '''Pin '''
-
+<br>
 '''Usage '''
 |
 '''Type '''
 |
-
+<br>
 | '''Reserved '''
 |
-
+<br>
 |
-
+<br>
 |
 '''S'''
-
+<br>
 '''L'''
-
+<br>
 '''E'''
-
+<br>
 '''W '''
 |
 '''R'''
-
+<br>
 '''X '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''-'''
-
+<br>
 '''P'''
-
+<br>
 '''D '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''/'''
-
+<br>
 '''D E'''
-
+<br>
 '''N '''
 | '''Mux Mode '''
 |-
@@ -3818,27 +3779,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART2_RXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''90 '''
 |
@@ -3846,108 +3807,108 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART2_TXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''92 '''
 |
 '''P9-18 '''
 | '''I2C1_SDA '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''94 '''
 |
 '''P9-17 '''
 | '''I2C1_SCL '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''96 '''
 |
 '''P9-42 '''
 | '''GPIO0_7 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''98 '''
 |
@@ -3955,27 +3916,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART4_CTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''100 '''
 |
@@ -3983,27 +3944,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART4_RTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''102 '''
 |
@@ -4011,27 +3972,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART5_CTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''104 '''
 |
@@ -4039,81 +4000,81 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART5_RTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''106 '''
 |
 '''P9-19 '''
 | '''I2C2_SCL '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''108 '''
 |
 '''P9-20 '''
 | '''I2C2_SDA '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''110 '''
 |
@@ -4121,27 +4082,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART1_RXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''112 '''
 |
@@ -4149,54 +4110,54 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART1_TXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''114 '''
 |
 '''P9-41 '''
 | '''CLKOUT2 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''116 '''
 |
@@ -4204,27 +4165,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''EHRPWM2A '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''118 '''
 |
@@ -4232,81 +4193,81 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''EHRPWM2B '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''120 '''
 |
 '''P8-14 '''
 | '''GPIO0_26 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''122 '''
 |
 '''P8-17 '''
 | '''GPIO0_27 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''124 '''
 |
@@ -4314,27 +4275,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART4_RXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''126 '''
 |
@@ -4342,383 +4303,380 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART4_TXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''128 '''
 |
 '''P8-25 '''
 | '''GPIO1_0 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''130 '''
 |
 '''P8-24 '''
 | '''GPIO1_1 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''132 '''
 | '''P8-5 '''
 | '''GPIO1_2 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''134 '''
 | '''P8-6 '''
 | '''GPIO1_3 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''136 '''
 |
 '''P8-23 '''
 | '''GPIO1_4 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''138 '''
 |
 '''P8-22 '''
 | '''GPIO1_5 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''140 '''
 | '''P8-3 '''
 | '''GPIO1_6 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''142 '''
 | '''P8-4 '''
 | '''GPIO1_7 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''144 '''
 |
 '''P8-12 '''
 | '''GPIO1_12 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''146 '''
 |
 '''P8-11 '''
 | '''GPIO1_13 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''148 '''
 |
 '''P8-16 '''
 | '''GPIO1_14 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''150 '''
 |
 '''P8-15 '''
 | '''GPIO1_15 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''152 '''
 |
 '''P9-15 '''
 | '''GPIO1_16 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |}
 
 {|
-!
-
-!
-
-!
-
+!  
+!  
+!  
 ! '''15 '''
 !
 '''14 '''
@@ -4747,48 +4705,45 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | '''Name '''
 |
 '''Pin '''
-
+<br>
 '''Usage '''
 |
 '''Type '''
 |
-
 | '''Reserved '''
 |
-
 |
-
 |
 '''S'''
-
+<br>
 '''L'''
-
+<br>
 '''E'''
-
+<br>
 '''W '''
 |
 '''R'''
-
+<br>
 '''X '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''-'''
-
+<br>
 '''P'''
-
+<br>
 '''D '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''/'''
-
+<br>
 '''D E'''
-
+<br>
 '''N '''
 | '''Mux Mode '''
 |-
@@ -4796,540 +4751,441 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''P9-23 '''
 | '''GPIO1_17 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''156 '''
 |
 '''P9-14 '''
 |
 '''EHRPWM1A '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''158 '''
 |
 '''P9-16 '''
 |
 '''EHRPWM1B '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''160 '''
 |
 '''P9-12 '''
 | '''GPIO1_28 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''162 '''
 |
 '''P8-26 '''
 | '''GPIO1_29 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''164 '''
 |
 '''P8-21 '''
 | '''GPIO1_30 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''166 '''
 |
 '''P8-20 '''
 | '''GPIO1_31 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''168 '''
 |
 '''P8-18 '''
 | '''GPIO2_1 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''170 '''
 | '''P8-7 '''
 | '''TIMER4 '''
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
-|
-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
 | '''172 '''
 | '''P8-9 '''
 | '''TIMER5 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''174 '''
 |
 '''P8-10 '''
 | '''TIMER6 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''176 '''
 | '''P8-8 '''
 | '''TIMER7 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''178 '''
 |
 '''P8-45 '''
 | '''GPIO2_6 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''180 '''
 |
 '''P8-46 '''
 | '''GPIO2_7 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''182 '''
 |
 '''P8-43 '''
 | '''GPIO2_8 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''184 '''
 |
 '''P8-44 '''
 | '''GPIO2_9 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''186 '''
 |
 '''P8-41 '''
 | '''GPIO2_10 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''188 '''
 |
 '''P8-42 '''
 | '''GPIO2_11 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''190 '''
 |
 '''P8-39 '''
 | '''GPIO2_12 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''192 '''
 |
 '''P8-40 '''
 | '''GPIO2_13 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''194 '''
 |
@@ -5337,27 +5193,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART5_TXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''196 '''
 |
@@ -5365,27 +5221,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART5_RXD '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''198 '''
 |
@@ -5393,27 +5249,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART3_CTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''200 '''
 |
@@ -5421,108 +5277,108 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 '''UART3_RTSN '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''202 '''
 |
 '''P8-27 '''
 | '''GPIO2_22 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''204 '''
 |
 '''P8-29 '''
 | '''GPIO2_23 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''206 '''
 |
 '''P8-28 '''
 | '''GPIO2_24 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''208 '''
@@ -5530,27 +5386,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P8-30 '''
 | '''GPIO2_25 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''210 '''
@@ -5558,169 +5414,169 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-29 '''
 | '''SPI1_D0 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''212 '''
 |
 '''P9-30 '''
 | '''SPI1_D1 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''214 '''
 |
 '''P9-28 '''
 | '''SPI1_CS0 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''216 '''
 |
 '''P9-27 '''
 | '''GPIO3_19 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''218 '''
 |
 '''P9-31 '''
 | '''SPI1_SCLK '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 | '''220 '''
 |
 '''P9-25 '''
 | '''GPIO3_21 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 | '''15 '''
 |
 '''14 '''
@@ -5749,59 +5605,59 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | '''Name '''
 |
 '''Pin '''
-
+<br>
 '''Usage '''
 |
 '''Type '''
 |
-
+<br>
 | '''Reserved '''
 |
-
+<br>
 |
-
+<br>
 |
 '''S'''
-
+<br>
 '''L'''
-
+<br>
 '''E'''
-
+<br>
 '''W '''
 |
 '''R'''
-
+<br>
 '''X '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''-'''
-
+<br>
 '''P'''
-
+<br>
 '''D '''
 |
 '''P'''
-
+<br>
 '''U'''
-
+<br>
 '''/'''
-
+<br>
 '''D E'''
-
+<br>
 '''N '''
 | '''Mux Mode '''
 |-
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
 '''0 '''
 |
@@ -5828,27 +5684,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-39 '''
 | '''AIN0 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''224 '''
@@ -5856,27 +5712,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-40 '''
 | '''AIN1 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''226 '''
@@ -5884,27 +5740,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-37 '''
 | '''AIN2 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''228 '''
@@ -5912,27 +5768,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-38 '''
 | '''AIN3 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''230 '''
@@ -5940,27 +5796,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-33 '''
 | '''AIN4 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''232 '''
@@ -5968,27 +5824,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-36 '''
 | '''AIN5 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |-
 |
 '''234 '''
@@ -5996,27 +5852,27 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 '''P9-35 '''
 | '''AIN6 '''
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |
-
+<br>
 |}
 
 === 8.3 Pin Usage Consideration  ===
@@ -6216,7 +6072,6 @@ The '''Table 1''' describes the voltages from the main board that are available 
 !
 '''Name '''
 !
-
 ! '''P9 '''
 !
 '''Name '''
@@ -6224,19 +6079,16 @@ The '''Table 1''' describes the voltages from the main board that are available 
 '''Current '''
 |-
 |
-
 |
 GND
 |
 1
 |
-
 |
 2
 |
 GND
-|
-
+| 
 |-
 |
 250mA
@@ -6244,8 +6096,7 @@ GND
 VDD_3V3B
 |
 3
-|
-
+| 
 |
 4
 |
@@ -6259,8 +6110,7 @@ VDD_3V3B
 VDD_5V
 |
 5
-|
-
+| 
 |
 6
 |
@@ -6274,8 +6124,7 @@ VDD_5V
 SYS_5V
 |
 7
-|
-
+| 
 |
 8
 |
@@ -6283,50 +6132,39 @@ SYS_5V
 |
 250mA
 |-
-|
-
-|
-
+| 
+| 
 |
 :
 |
-
 |
 :
 |
-
 |
-
 |-
 |
-
 |
 GND
 |
 43
 |
-
 |
 44
 |
 GND
 |
-
 |-
 |
-
 |
 GND
 |
 45
 |
-
 |
 46
 |
 GND
 |
-
 |}
 
 The '''VDD_3V3B''' rail is supplied by the LDO on the BeagleBone Black and is the primary power rail for expansion boards. If the power requirement for the capes exceeds the current rating, then locally generated voltage rail can be used. It is recommended that this rail be used to power any buffers or level translators that may be used.
