@@ -5,6 +5,7 @@
 
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400]
 
+[.text-center]
 *BeagleBone Black*
 
 *System Reference Manual*
@@ -20,8 +21,9 @@ _gcoley1@emprodesign.com_
 
 *Contributing Editor: Robert P J Day*
 
-*THIS DOCUMENT*
+== THIS DOCUMENT
 
+[.text-left]
 _This work is licensed under the Creative Commons Attribution-Share
 Alike 3.0 Unported License. To view a copy of this license, visit
 http://creativecommons.org/licenses/by-sa/3.0/[http://creativecommons.org/licenses/bysa/3.0/]
@@ -34,6 +36,7 @@ BeagleBoard.org._
 _For more information, see
 http://creativecommons.org/license/results-one?license_code=by-sa[http://creativecommons.org/license/resultsone?license_code=by-sa]_
 
+[.text-center]
 *Supply comments and errors via
 https://github.com/beagleboard/beaglebone-black/issues*
 
@@ -43,8 +46,9 @@ https://github.com/beagleboard/beaglebone-black/issues*
 
 https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual[_https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual_]
 
-*BEAGLEBONE DESIGN*
+== *BEAGLEBONE DESIGN*
 
+[.text-justify]
 These design materials referred to in this document are **NOT
 SUPPORTED** and *DO NOT* constitute a reference design. Only “community”
 support is allowed via resources at
@@ -68,7 +72,7 @@ material becomes your responsibility as to whether or not it meets your
 specific needs or your specific applications and may require changes to
 meet your requirements.
 
-*BEAGLEBONE BLACK ADDITIONAL TERMS*
+== *BEAGLEBONE BLACK ADDITIONAL TERMS*
 
 BeagleBoard.org Foundation and logo-licensed manufacturers provide the
 enclosed BeagleBone under the following conditions:
@@ -101,7 +105,7 @@ The Supplier assume no liability for applications assistance, customer
 product design, software performance, or infringement of patents or
 services described herein.
 
-*UNITED STATES FCC AND CANADA IC REGULATORY COMPLIANCE INFORMATION*
+== *UNITED STATES FCC AND CANADA IC REGULATORY COMPLIANCE INFORMATION*
 
 *The BeagleBone is annotated to comply with Part 15 of the FCC Rules*.
 Operation is subject to the following two conditions: (1) This device
@@ -119,7 +123,7 @@ NMB-003 du Canada. Les changements ou les modifications pas expressément
 approuvés par la partie responsible de la conformité ont pu vider
 l’autorité de l'utilisateur pour actionner l'équipement.
 
-*BEAGLEBONE WARNINGS, RESTRICTIONS AND DISCLAIMERS*
+== *BEAGLEBONE WARNINGS, RESTRICTIONS AND DISCLAIMERS*
 
 _For Feasibility Evaluation Only, in Laboratory/Development
 Environments_. BeagleBone Black is not a complete product. It is
@@ -128,7 +132,7 @@ laboratory/development environments by technically qualified electronics
 experts who are familiar with the dangers and application risks
 associated with handling electrical mechanical components, systems and
 subsystems. It should not be used as all or part of a finished end
-product.''
+product.
 
 *Your Sole Responsibility and Risk* you acknowledge, represent, and
 agree that:
@@ -158,7 +162,7 @@ any property damage, injury or death, even if the BeagleBone should fail
 to perform as described or expected.
 
 *Certain Instructions*. It is important to operate the BeagleBone Black
-within Supplier’s'' _recommended specifications and environmental
+within Supplier’s _recommended specifications and environmental
 considerations per the user guidelines._ _Exceeding the specified
 BeagleBone ratings (including but not limited to input and output_
 _voltage, current, power, and environmental ranges) may cause property
@@ -203,12 +207,11 @@ similar classification, then you must specifically notify Suppliers of_
 _such intent and enter into a separate Assurance and Indemnity
 Agreement._
 
-Mailing Address:
-
-BeagleBoard.org Foundation
-
-4467 Ascot Ct
-
+[.text-left]
+*Mailing Address*:+
++
+BeagleBoard.org Foundation +
+4467 Ascot Ct +
 Oakland Twp, MI 48306 U.S.A.
 
 *WARRANTY:* _The BeagleBone Black Assembly as purchased is warranted
@@ -411,8 +414,8 @@ This is sufficient for the tethered scenario and creates an out of box
 experience where the board can be used immediately with no other
 equipment needed.
 
-[[figure-1]]
-.In The Box
+[[figure-1,Figure 1]]
+.Figure 1. In The Box
 image:media/image7.jpg[media/image7.jpg,title="media/image7.jpg",width=574,height=399]
 
 [[main-connection-scenarios]]
@@ -467,7 +470,7 @@ this should rarely be necessary.
 1. Connect the small connector on the USB cable to the board as shown
 in <<figure-3>>. The connector is on the bottom side of the board.
 +
-[[figure-3, Figure 3]]
+[[figure-3,Figure 3]]
 .Figure 3. USB Connection to the Board
 image:media/image9.jpg[media/image9.jpg,title="media/image9.jpg",width=451,height=206]
 2.  Connect the large connector of the USB cable to your PC or laptop
@@ -476,7 +479,7 @@ USB port.
 <<figure-4>> below.
 +
 [[figure-4,Figure 4]]
-.Board Power LED
+.Figure 4. Board Power LED
 image:media/image10.jpg[media/image10.jpg,title="media/image10.jpg",width=401,height=267]
 4. When the board starts to the booting process started by the process
 of applying power, the LEDs will come on in sequence as shown in <<figure-5>>
@@ -485,7 +488,7 @@ be patient. The LEDs will be flashing in an erratic manner as it begins
 to boot the Linux kernel.
 +
 [[figure-5,Figure 5]]
-.Board Boot Status
+.Figure 5. Board Boot Status
 image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
 
 [[accessing-the-board-as-a-storage-drive]]
@@ -507,7 +510,7 @@ screen.
 === 3.4 Standalone w/Display and Keyboard/Mouse
 
 In this configuration, the board works more like a PC, totally free from
-any connection to a PC as shown in *Figure 6*. It allows you to create
+any connection to a PC as shown in <<figure-6>>. It allows you to create
 your code to make the board do whatever you need it to do. It will
 however require certain common PC accessories. These accessories and
 instructions are described in the following section.
@@ -567,7 +570,7 @@ image:media/image16.jpg[media/image16.jpg,title="media/image16.jpg",width=237,he
 image:media/image17.jpg[media/image17.jpg,title="media/image17.jpg",width=279,height=222]
 +
 If you have a wired USB keyboard requiring two USB ports, you will need
-a HUB similar to the ones shown in *Figure 11*. You may want to have
+a HUB similar to the ones shown in <<figure-11>>. You may want to have
 more than one port for other devices. Note that the board can only
 supply up to 500mA, so if you plan to load it down, it will need to be
 externally powered.
@@ -588,7 +591,7 @@ image:media/image24.jpg[media/image24.jpg,title="media/image24.jpg",width=433,he
 5. The final step is to plug in the DC power supply to the DC power jack as
 shown in <<figure-13>> below.
 +
-[[figure-13,Figure 12]]
+[[figure-13,Figure 13]]
 .Figure 13. External DC Power
 image:media/image25.jpg[media/image25.jpg,title="media/image25.jpg",width=618,height=298]
 6. The cable needed to connect to your display is a microHDMI to HDMI.
@@ -597,8 +600,9 @@ connector is on the bottom side of the board as shown in <<figure-14>>
 below.
 +
 [[figure-14,Figure 14]]
-Figure 14. Connect microHDMI Cable to the Board
+.Figure 14. Connect microHDMI Cable to the Board
 image:media/image26.jpg[media/image26.jpg,title="media/image26.jpg",width=540,height=227]
++
 The connector is fairly robust, but we suggest that you not use the
 cable as a leash for your Beagle. Take proper care not to put too much
 stress on the connector or cable.
@@ -611,7 +615,7 @@ the status LEDs to come on, so be patient. The LEDs will be flashing in
 an erratic manner as it boots the Linux kernel.
 +
 [[figure-15,Figure 15]]
-Figure 15. Board Boot Status
+.Figure 15. Board Boot Status
 image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
 +
 While the four user LEDS can be over written and used as desired, they
@@ -634,7 +638,7 @@ do anything at this point.
 to the one shown in <<figure-16>>. HOWEVER, it will change from one
 release to the next, so do not expect your system to look exactly like
 the one in the figure, but it will be very similar.
-.. And at this point you are ready to go! *Figure 16* shows the desktop
+.. And at this point you are ready to go! <<figure-16>> shows the desktop
 after booting.
 +
 [[figure-16,Figure 16]]
@@ -687,8 +691,7 @@ members, including Jason Kridner, employee of Texas Instruments, and
 Robert Nelson, employee of DigiKey.
 
 [[beaglebone-compatibility]]
-4.1 BeagleBone Compatibility
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 4.1 BeagleBone Compatibility
 
 The board is intended to be compatible with the original BeagleBone as
 much as possible. There are several areas where there are differences
@@ -746,8 +749,7 @@ the clock. While this disables audio to the HDMI, the fact that you want
 to use this pin for something else, does the same thing.
 
 [[beaglebone-black-features-and-specification]]
-4.2 BeagleBone Black Features and Specification
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 4.2 BeagleBone Black Features and Specification
 
 This section covers the specifications and features of the board and
 provides a high level description of the major components and interfaces
@@ -755,9 +757,9 @@ that make up the board.
 
 <<table-2>> provides a list of the features.
 
-[[table-2]]
-.BeagleBone Black Features
-[cols=",",options="header",]
+[[table-2,Table 2]]
+.Table 2. BeagleBone Black Features
+[cols="1,3",options="header",]
 |=======================================================================
 | |*Feature*
 |*Processor* |Sitara AM3358BZCZ100 1GHz, 2000 MIPS
@@ -807,27 +809,25 @@ can be stacked)
 
 |*Weight* |1.4 oz (39.68 grams)
 
-|*Power* |Refer to Section 6.1.7
+|*Power* |Refer to <<section-6-1-7>>
 |=======================================================================
 
 [[board-component-locations]]
-4.3 Board Component Locations
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 4.3 Board Component Locations
 
 This section describes the key components on the board. It provides
 information on their location and function. Familiarize yourself with
 the various components on the board.
 
 [[connectors-leds-and-switches]]
-4.3.1 Connectors, LEDs, and Switches
-++++++++++++++++++++++++++++++++++++
+==== 4.3.1 Connectors, LEDs, and Switches
 
-*Figure 17* below shows the locations of the connectors, LEDs, and
+<<figure-17>> below shows the locations of the connectors, LEDs, and
 switches on the PCB layout of the board.
 
+[[figure-17,Figure 17]]
+.Figure 17. Connectors, LEDs and Switches
 image:media/image28.jpg[media/image28.jpg,title="media/image28.jpg",width=509,height=340]
-
-======= Figure 17. Connectors, LEDs and Switches =======
 
 * *DC Power* is the main DC input that accepts 5V power.
 * *Power Button* alerts the processor to initiate the power down
@@ -847,15 +847,14 @@ the board..
 BT, Keyboard, etc.
 
 [[key-components]]
-4.3.2 Key Components
-++++++++++++++++++++
+==== 4.3.2 Key Components
 
-*Figure 18* below shows the locations of the key components on the PCB
+<<figure-18>> below shows the locations of the key components on the PCB
 layout of the board.
 
+[[figure-18,Figure 18]]
+.Figure 18. Key Components
 image:media/image29.jpg[media/image29.jpg,title="media/image29.jpg",width=575,height=417]
-
-======= Figure 18. Key Components =======
 
 * *Sitara AM3358BZCZ100* is the processor for the board.
 * *Micron 512MB DDR3L* or**Kingston 512mB DDR3** is the Dual Data Rate
@@ -868,40 +867,35 @@ the board.
 adapter.
 
 [[beaglebone-black-high-level-specification]]
-*5.0 BeagleBone Black High Level Specification*
------------------------------------------------
+== 5.0 BeagleBone Black High Level Specification
 
 This section provides the high level specification of the BeagleBone
 Black.
 
 [[block-diagram]]
-5.1 Block Diagram
-^^^^^^^^^^^^^^^^^
+=== 5.1 Block Diagram
 
-*Figure 19* below is the high level block diagram of the BeagleBone
+<<figure-19>> below is the high level block diagram of the BeagleBone
 Black.
 
+[[figure-19,Figure 19]]
+.Figure 19. BeagleBone Black Key Components*
 image:media/image30.jpg[media/image30.jpg,title="media/image30.jpg",width=512,height=454]
 
-*Figure 19. BeagleBone Black Key Components*
-
 [[processor]]
-5.2 Processor
-^^^^^^^^^^^^^
+=== 5.2 Processor
 
 The revision B and later boards have moved to the Sitara AM3358BZCZ100
 device.
 
 [[memory]]
-5.3 Memory
-^^^^^^^^^^
+=== 5.3 Memory
 
 Described in the following sections are the three memory devices found
 on the board.
 
 [[mb-ddr3l]]
-5.3.1 512MB DDR3L
-+++++++++++++++++
+==== 5.3.1 512MB DDR3L
 
 A single 256Mb x16 DDR3L 4Gb (512MB) memory device is used. The memory
 used is is one of two devices:
@@ -914,8 +908,7 @@ rate of 800MHZ on the DDR3L bus allowing for 1.6GB/S of DDR3L memory
 bandwidth.
 
 [[kb-eeprom]]
-5.3.2 4KB EEPROM
-++++++++++++++++
+==== 5.3.2 4KB EEPROM
 
 A single 4KB EEPROM is provided on I2C0 that holds the board
 information. This information includes board name, serial number, and
@@ -925,8 +918,7 @@ It has a test point to allow the device to be programmed and otherwise
 to provide write protection when not grounded.
 
 [[gb-embedded-mmc]]
-5.3.3 4GB Embedded MMC
-++++++++++++++++++++++
+==== 5.3.3 4GB Embedded MMC
 
 A single 4GB embedded MMC (eMMC) device is on the board. The device
 connects to the MMC1 port of the processor, allowing for 8bit wide
@@ -940,8 +932,7 @@ operation but it does make it unsuitable for use as an eMMC port if the
 8 bit feature is needed.
 
 [[microsd-connector]]
-5.3.4 MicroSD Connector
-+++++++++++++++++++++++
+==== 5.3.4 MicroSD Connector
 
 The board is equipped with a single microSD connector to act as the
 secondary boot source for the board and, if selected as such, can be the
@@ -951,8 +942,7 @@ MMC0 will be used to flash the eMMC in the production environment or can
 be used by the user to update the SW as needed.
 
 [[boot-modes]]
-5.3.5 Boot Modes
-++++++++++++++++
+==== 5.3.5 Boot Modes
 
 As mentioned earlier, there are four boot modes:
 
@@ -992,8 +982,7 @@ from the PMIC to the processor._ _The reset button on the board is a
 warm reset only and will not force a boot mode_ _change._
 
 [[power-management]]
-5.4 Power Management
-^^^^^^^^^^^^^^^^^^^^
+=== 5.4 Power Management
 
 The *TPS65217C* power management device is used along with a separate
 LDO to provide power to the system. The**TPS65217C** version provides
@@ -1010,16 +999,14 @@ the processor. An external *LDOTLV70233* provides the 3.3V rail for the
 rest of the board.
 
 [[pc-usb-interface]]
-5.5 PC USB Interface
-^^^^^^^^^^^^^^^^^^^^
+=== 5.5 PC USB Interface
 
 The board has a miniUSB connector that connects the USB0 port to the
 processor. This is the same connector as used on the original
 BeagleBone.
 
 [[serial-debug-port]]
-5.6 Serial Debug Port
-^^^^^^^^^^^^^^^^^^^^^
+=== 5.6 Serial Debug Port
 
 Serial debug is provided via UART0 on the processor via a single 1x6 pin
 header. In order to use the interface a USB to TTL adapter will be
@@ -1028,8 +1015,7 @@ be purchased for about $$12 to $$20 from various sources. Signals
 supported are TX and RX. None of the handshake signals are supported.
 
 [[usb1-host-port]]
-5.7 USB1 Host Port
-^^^^^^^^^^^^^^^^^^
+=== 5.7 USB1 Host Port
 
 On the board is a single USB Type A female connector with full LS/FS/HS
 Host support that connects to USB1 on the processor. The port can
@@ -1042,8 +1028,7 @@ You can use a wireless keyboard/mouse configuration or you can add a HUB
 for standard keyboard and mouse interfacing.
 
 [[power-sources]]
-5.8 Power Sources
-^^^^^^^^^^^^^^^^^
+=== 5.8 Power Sources
 
 The board can be powered from four different sources:
 
@@ -1069,8 +1054,7 @@ from power derived on a cape. The DC supply should be well regulated and
 5V +/-.25V.
 
 [[reset-button]]
-5.9 Reset Button
-^^^^^^^^^^^^^^^^
+=== 5.9 Reset Button
 
 When pressed and released, causes a reset of the board. The reset button
 used on the BeagleBone Black is a little larger than the one used on the
@@ -1078,8 +1062,7 @@ original BeagleBone. It has also been moved out to the edge of the board
 so that it is more accessible.
 
 [[power-button]]
-5.10 Power Button
-^^^^^^^^^^^^^^^^^
+=== 5.10 Power Button
 
 A power button is provided near the reset button close to the Ethernet
 connector. This button takes advantage of the input to the PMIC for
@@ -1106,8 +1089,7 @@ If you do not remove the power jack, you can press the button again and
 the board will power up.
 
 [[indicators]]
-5.11 Indicators
-^^^^^^^^^^^^^^^
+=== 5.11 Indicators
 
 There are a total of five blue LEDs on the board.
 
@@ -1121,8 +1103,7 @@ indication. One is yellow (100M Link up if on) and the other is green
 (Indicating traffic when flashing).
 
 [[cti-jtag-header]]
-5.12 CTI JTAG Header
-^^^^^^^^^^^^^^^^^^^^
+=== 5.12 CTI JTAG Header
 
 A place for an optional 20 pin CTI JTAG header is provided on the board
 to facilitate the SW development and debugging of the board by using
@@ -1135,8 +1116,7 @@ number is FTR-110-03-G-D-06. You can purchase it from
 http://www.digikey.com/[_www.digikey.com_.]
 
 [[hdmi-interface]]
-5.13 HDMI Interface
-^^^^^^^^^^^^^^^^^^^
+=== 5.13 HDMI Interface
 
 A single HDMI interface is connected to the 16 bit LCD interface on the
 processor. The 16b interface was used to preserve as many expansion pins
@@ -1157,8 +1137,7 @@ software:
 * 1280 x 720
 
 [[cape-board-support]]
-5.14 Cape Board Support
-^^^^^^^^^^^^^^^^^^^^^^^
+=== 5.14 Cape Board Support
 
 The BeagleBone Black has the ability to accept up to four expansion
 boards or capes that can be stacked onto the expansion headers. The word
@@ -1179,43 +1158,39 @@ the eMMC.
 * The power expansion header is not on the BeagleBone Black so those
 functions are not supported.
 
-For more information on cape support refer to _Section 9.0_.
+For more information on cape support refer to <<section-9>>.
 
 [[detailed-hardware-design]]
-*6.0 Detailed Hardware Design*
-------------------------------
+== 6.0 Detailed Hardware Design
 
 This section provides a detailed description of the Hardware design.
 This can be useful for interfacing, writing drivers, or using it to help
 modify specifics of your own design.
 
-*Figure 20* below is the high level block diagram of the board. For
-those who may be concerned,*Figure 20* is the same figure as *Figure 19*
-back on page 31**.** It is placed here again for convenience so it is
+<<figure-20>> below is the high level block diagram of the board. For
+those who may be concerned, <<figure-20>> is the same figure as <<figure-19>>.
+It is placed here again for convenience so it is
 closer to the topics to follow.
 
+[[figure-20,Figure 20]]
+.Figure 20. BeagleBone Black Block Diagram*
 image:media/image30.jpg[media/image30.jpg,title="media/image30.jpg",width=512,height=454]
 
-*Figure 20. BeagleBone Black Block Diagram*
-
 [[power-section]]
-6.1 Power Section
-^^^^^^^^^^^^^^^^^
+=== 6.1 Power Section
 
-*Figure 21* is the high level block diagram of the power section of the
+<<figure-21>> is the high level block diagram of the power section of the
 board.
 
+[[figure-21,Figure 21]]
+.Figure 21. High Level Power Block Diagram
 image:media/image31.png[media/image31.png,title="media/image31.png",width=417,height=278]
-
-[[figure-21.-high-level-power-block-diagram]]
-Figure 21. High Level Power Block Diagram
 
 This section describes the power section of the design and all the
 functions performed by the *TPS65217C*.
 
 [[tps65217c-pmic]]
-6.1.1 TPS65217C PMIC
-++++++++++++++++++++
+==== 6.1.1 TPS65217C PMIC
 
 The main Power Management IC (PMIC) in the system is the *TPS65217C*
 which is a single chip power management IC consisting of a linear
@@ -1254,24 +1229,21 @@ battery.
 For more information on the *TPS65217C*, refer to
 http://www.ti.com/product/tps65217C[_http://www.ti.com/product/tps65217C_.]
 
-*Figure 22* is the high level block diagram of the**TPS65217C**.
+<<figure-22>> is the high level block diagram of the **TPS65217C**.
 
+[[figure-22,Figure 22]]
+.Figure 22. TPS65217C Block Diagram
 image:media/image37.png[media/image37.png,title="media/image37.png",width=550,height=629]
 
-[[figure-22.-tps65217c-block-diagram]]
-Figure 22. TPS65217C Block Diagram
-
 [[dc-input]]
-6.1.2 DC Input
-++++++++++++++
+==== 6.1.2 DC Input
 
-*Figure 23* below shows how the DC input is connected to
-the**TPS65217C**.
+<<figure-23>> below shows how the DC input is connected to
+the **TPS65217C**.
 
+[[figure-23,Figure 23]]
+.Figure 23. TPS65217 DC Connection
 image:media/image38.png[media/image38.png,title="media/image38.png",width=458,height=408]
-
-[[figure-23.-tps65217-dc-connection]]
-Figure 23. TPS65217 DC Connection
 
 A 5VDC supply can be used to provide power to the board. The power
 supply current depends on how many and what type of add-on boards are
@@ -1286,8 +1258,7 @@ also available for use by the add-on cards when the power is supplied by
 the 5VDC jack on the board.
 
 [[usb-power]]
-6.1.3 USB Power
-+++++++++++++++
+==== 6.1.3 USB Power
 
 The board can also be powered from the USB port. A typical USB port is
 limited to 500mA max. When powering from the USB port, the VDD_5V rail
@@ -1299,11 +1270,11 @@ of the expansion header for use by a cape. *Figure 24* is the connection
 of the USB power input on the PMIC.
 
 [[figure-24.-usb-power-connections]]
-Figure 24. USB Power Connections
+.Figure 24. USB Power Connections
+image:media/image96.png[media/image96.png,title="media/image96.png",width=519,height=622]
 
 [[power-selection]]
-6.1.4 Power Selection
-+++++++++++++++++++++
+==== 6.1.4 Power Selection
 
 The selection of either the 5VDC or the USB as the power source is
 handled internally to the *TPS65217C* and automatically switches to 5VDC
@@ -1319,8 +1290,7 @@ the DC power supply. The board will switch over automatically to the DC
 input.
 
 [[power-button-1]]
-6.1.5 Power Button
-++++++++++++++++++
+==== 6.1.5 Power Button
 
 A power button is connected to the input of the *TPS65217C*. This is a
 momentary switch, the same type of switch used for reset and boot
@@ -1345,17 +1315,16 @@ turns off. Holding the button past that point will cause the board to
 power cycle.
 
 [[battery-access-pads]]
-6.1.6 Battery Access Pads
-+++++++++++++++++++++++++
+==== 6.1.6 Battery Access Pads
 
 Four pads are provided on the board to allow access to the battery pins
 on the *TPS65217C*. The pads can be loaded with a 4x4 header or you may
 just wire a battery into the pads. In addition they could provide access
-via a cape if desired. The four signals are listed below in**Table 3**.
+via a cape if desired. The four signals are listed below in <<table-3>>.
 
-[[table-3.-beaglebone-black-battery-pins]]
+[[table-3,Table 3]]
 .Table 3. BeagleBone Black Battery Pins
-[cols=",,",options="header",]
+[cols="1,2,6",options="header",]
 |=======================================================================
 |*PIN* |*DESIGNATION* |*FUNCTION*
 |*BAT* |TP5 |Battery connection point.
@@ -1378,9 +1347,8 @@ board.
 *NOTE: Refer to the TPS65217C documentation* +
 *before connecting anything to these pins.*
 
-[[power-consumption]]
-6.1.7 Power Consumption
-+++++++++++++++++++++++
+[[section-6-1-7,Section 6.1.7 Power Consumption]]
+==== 6.1.7 Power Consumption
 
 The power consumption of the board varies based on power scenarios and
 the board boot processes. Measurements were taken with the board in the
@@ -1398,7 +1366,7 @@ various scenarios.
 
 [[table-4.-beaglebone-black-power-consumptionma5v]]
 .Table 4. BeagleBone Black Power Consumption(mA@5V)
-[cols=",,,",options="header",]
+[cols="4,1,1,1",options="header",]
 |============================================
 |*MODE* |*USB* |*DC* |*DC+USB*
 |*Reset* |TBD |TBD |TBD
@@ -1413,21 +1381,20 @@ The current will fluctuate as various activates occur, such as the LEDs
 on and microSD/eMMC accesses.
 
 [[processor-interfaces]]
-6.1.8 Processor Interfaces
-++++++++++++++++++++++++++
+==== 6.1.8 Processor Interfaces
 
 The processor interacts with the *TPS65217C* via several different
 signals. Each of these signals is described below.
 
 [[i2c0]]
-''6.1.8.1 I2C0 ''
+===== 6.1.8.1 I2C0
 
 I2C0 is the control interface between the processor and the *TPS65217C*.
 It allows the processor to control the registers inside the**TPS65217C**
 for such things as voltage scaling and switching of the input rails.
 
 [[pmc_powr_en]]
-''6.1.8.2 PMC_POWR_EN ''
+===== 6.1.8.2 PMIC_POWR_EN
 
 On power up the *VDD_RTC* rail activates first. After the RTC circuitry
 in the processor has activated it instructs the**TPS65217C** to initiate
@@ -1436,7 +1403,7 @@ it HI. When powering down, the processor can take this pin low to start
 the power down process.
 
 [[ldo_good]]
-''6.1.8.3 LDO_GOOD ''
+===== 6.1.8.3 LDO_GOOD
 
 This signal connects to the *RTC_PORZn* signal, RTC power on reset. The
 small “*n*” indicates that the signal is an active low signal. Word
@@ -1446,22 +1413,22 @@ signal indicates that the LDOs, the 1.8V VRTC rail, is up and stable.
 This starts the power up process.
 
 [[pmic_pgood]]
-''6.1.8.4 PMIC_PGOOD ''
+===== 6.1.8.4 PMIC_PGOOD
 
 Once all the rails are up, the *PMIC_PGOOD* signal goes high. This
 releases the**PORZn** signal on the processor which was holding the
 processor reset.
 
 [[wakeup]]
-''6.1.8.5 WAKEUP ''
+===== 6.1.8.5 WAKEUP
 
 The WAKEUP signal from the *TPS65217C* is connected to the**EXT_WAKEUP**
 signal on the processor. This is used to wake up the processor when it
-is in a sleep mode. When an event is detected by the *TPS65217C,* such
-as the power button being pressed**,** it generates this signal.
+is in a sleep mode. When an event is detected by the *TPS65217C*, such
+as the power button being pressed, it generates this signal.
 
 [[pmic_int]]
-''6.1.8.6 PMIC_INT ''
+===== 6.1.8.6 PMIC_INT
 
 The *PMIC_INT* signal is an interrupt signal to the processor. Pressing
 the power button will send an interrupt to the processor allowing it to
@@ -1470,49 +1437,48 @@ or cause it to wake up from a sleep mode. All of these require SW
 support.
 
 [[power-rails]]
-6.1.9 Power Rails
-+++++++++++++++++
+==== 6.1.9 Power Rails
 
-*Figure 25* shows the connections of each of the rails from
-the**TPS65217C**.
+<<figure-25>> shows the connections of each of the rails from
+the **TPS65217C**.
 
+[[figure-25,Figure 25]]
+.Figure 25. Power Rails
 image:media/image39.jpg[media/image39.jpg,title="media/image39.jpg",width=562,height=505]
 
-======= Figure 25. Power Rails =======
-
-======== ''6.1.9.1 VRTC Rail '' ========
+===== 6.1.9.1 VRTC Rail
 
 The *VRTC* rail is a 1.8V rail that is the first rail to come up in the
 power sequencing. It provides power to the RTC domain on the processor
-and the I/O rail of the**TPS65217C**. It can deliver up to 250mA
+and the I/O rail of the **TPS65217C**. It can deliver up to 250mA
 maximum.
 
-======== ''6.1.9.2 VDD_3V3A Rail '' ========
+===== 6.1.9.2 VDD_3V3A Rail
 
-The *VDD_3V3A* rail is supplied by the**TPS65217C** and provides the
+The *VDD_3V3A* rail is supplied by the **TPS65217C** and provides the
 3.3V for the processor rails and can provide up to 400mA.
 
-======== ''6.1.9.3 VDD_3V3B Rail '' ========
+===== 6.1.9.3 VDD_3V3B Rail
 
 The current supplied by the *VDD_3V3A* rail is not sufficient to power
 all of the 3.3V rails on the board. So a second LDO is supplied, U4,
 a**TL5209A**, which sources the *VDD_3V3B* rail. It is powered up just
 after the *VDD_3V3A* rail.
 
-======== ''6.1.9.4 VDD_1V8 Rail '' ========
+===== 6.1.9.4 VDD_1V8 Rail
 
 The *VDD_1V8* rail can deliver up to 400mA and provides the power
 required for the 1.8V rails on the processor and the HDMI framer. This
 rail is not accessible for use anywhere else on the board.
 
-======== ''6.1.9.5 VDD_CORE Rail '' ========
+===== 6.1.9.5 VDD_CORE Rail
 
 The *VDD_CORE* rail can deliver up to 1.2A at 1.1V. This rail is not
 accessible for use anywhere else on the board and connects only to the
 processor. This rail is fixed at 1.1V and should not be adjusted by SW
 using the PMIC. If you do, then the processor will no longer work.
 
-======== ''6.1.9.6 VDD_MPU Rail '' ========
+===== 6.1.9.6 VDD_MPU Rail
 
 The *VDD_MPU* rail can deliver up to 1.2A. This rail is not accessible
 for use anywhere else on the board and connects only to the processor.
@@ -1520,64 +1486,62 @@ This rail defaults to 1.1V and can be scaled up to allow for higher
 frequency operation. Changing of the voltage is set via the I2C
 interface from the processor.
 
-======== ''6.1.9.7 VDDS_DDR Rail '' ========
+===== 6.1.9.7 VDDS_DDR Rail
 
 The *VDDS_DDR* rail defaults to**1.5V** to support the DDR3L rails and
 can deliver up to 1.2A. It is possible to adjust this voltage rail down
 to *1.35V* for lower power operation of the DDR3L device. Only DDR3L
 devices can support this voltage setting of 1.35V.
 
-======== ''6.1.9.8 Power Sequencing '' ========
+===== 6.1.9.8 Power Sequencing
 
-The power up process is consists of several stages and events. *Figure
-26* describes the events that make up the power up process for the
+The power up process is consists of several stages and events. <<figure-26>>
+describes the events that make up the power up process for the
 processer from the PMIC. This diagram is used elsewhere to convey
 additional information. I saw no need to bust it up into smaller
 diagrams. It is from the processor datasheet supplied by Texas
 Instruments.
 
+[[figure-26,Figure 26]]
+.Figure 26. Power Rail Power Up Sequencing
 image:media/image40.png[media/image40.png,title="media/image40.png",width=547,height=397]
 
-======= Figure 26. Power Rail Power Up Sequencing =======
-
-*Figure 27* the voltage rail sequencing for the**TPS65217C** as it
+<<figure-27>> the voltage rail sequencing for the**TPS65217C** as it
 powers up and the voltages on each rail. The power sequencing starts at
 15 and then goes to one. That is the way the *TPS65217C* is configured.
 You can refer to the TPS65217C datasheet for more information.
 
+[[figure-27,Figure 27]]
+.Figure 27. TPS65217C Power Sequencing Timing
 image:media/image41.png[media/image41.png,title="media/image41.png",width=225,height=188]
 
-======= Figure 27. TPS65217C Power Sequencing Timing =======
-
 [[power-led]]
-6.1.10 Power LED
-++++++++++++++++
+==== 6.1.10 Power LED
 
 The power LED is a blue LED that will turn on once the *TPS65217C* has
 finished the power up procedure. If you ever see the LED flash once,
 that means that the**TPS65217C** started the process and encountered an
 issue that caused it to shut down. The connection of the LED is shown in
-*Figure 25*.
+<<figure-25>>.
 
 [[tps65217c-power-up-process]]
-6.1.11 TPS65217C Power Up Process
-+++++++++++++++++++++++++++++++++
+==== 6.1.11 TPS65217C Power Up Process
 
-*Figure 28* shows the interface between the**TPS65217C** and the
+<<figure-28>> shows the interface between the **TPS65217C** and the
 processor. It is a cut from the PDF form of the schematic and reflects
 what is on the schematic.
 
+[[figure-28,Figure 28]]
+.Figure 28. Power Processor Interfaces
 image:media/image42.jpg[media/image42.jpg,title="media/image42.jpg",width=575,height=185]
-
-======= Figure 28. Power Processor Interfaces =======
 
 When voltage is applied, DC or USB, the *TPS65217C* connects the power
 to the SYS output pin which drives the switchers and LDOs in
-the**TPS65217C**.
+the **TPS65217C**.
 
 At power up all switchers and LDOs are off except for the *VRTC LDO*
 (1.8V), which provides power to the VRTC rail and controls
-the**RTC_PORZn** input pin to the processor, which starts the power up
+the **RTC_PORZn** input pin to the processor, which starts the power up
 process of the processor. Once the RTC rail powers up, the *RTC_PORZn*
 pin, driven by the *LDO_PGOOD* signal from the *TPS65217C*, of the
 processor is released.
@@ -1597,10 +1561,9 @@ the processor. The LDOs on the *TPS65217C* are used to power the VRTC
 rail on the processor.
 
 [[processor-control-interface]]
-6.1.12 Processor Control Interface
-++++++++++++++++++++++++++++++++++
+==== 6.1.12 Processor Control Interface
 
-*Figure 28* above shows two interfaces between the processor and
+<<figure-28>> above shows two interfaces between the processor and
 the**TPS65217C** used for control after the power up sequence has
 completed.
 
@@ -1614,21 +1577,20 @@ pressed. The interrupt is an open drain output which makes it easy to
 interface to 3.3V of the processor.
 
 [[low-power-mode-support]]
-6.1.13 Low Power Mode Support
-+++++++++++++++++++++++++++++
+==== 6.1.13 Low Power Mode Support
 
 This section covers three general power down modes that are available.
 These modes are only described from a Hardware perspective as it relates
 to the HW design.
 
-========= 6.1.13.1 RTC Only =========
+===== 6.1.13.1 RTC Only
 
 In this mode all rails are turned off except the *VDD_RTC*. The
 processor will need to turn off all the rails to enter this mode.
 The**VDD_RTC** staying on will keep the RTC active and provide for the
 wakeup interfaces to be active to respond to a wake up event.
 
-========= 6.1.13.2 RTC Plus DDR =========
+===== 6.1.13.2 RTC Plus DDR
 
 In this mode all rails are turned off except the *VDD_RTC* and
 the**VDDS_DDR**, which powers the DDR3L memory. The processor will need
@@ -1637,14 +1599,14 @@ will keep the RTC active and provide for the wakeup interfaces to be
 active to respond to a wake up event.
 
 The *VDDS_DDR* rail to the DDR3L is provided by the 1.5V rail of
-the**TPS65217C** and with *VDDS_DDR* active, the DDR3L can be placed in
+the **TPS65217C** and with *VDDS_DDR* active, the DDR3L can be placed in
 a self refresh mode by the processor prior to power down which allows
 the memory data to be saved.
 
 Currently, this feature is not included in the standard software
 release. The plan is to include it in future releases.
 
-========= 6.1.13.3 Voltage Scaling =========
+===== 6.1.13.3 Voltage Scaling
 
 For a mode where the lowest power is possible without going to sleep,
 this mode allows the voltage on the ARM processor to be lowered along
@@ -1652,36 +1614,31 @@ with slowing the processor frequency down. The I2C0 bus is used to
 control the voltage scaling function in the *TPS65217C*.
 
 [[sitara-am3358bzcz100-processor]]
-6.2 Sitara AM3358BZCZ100 Processor
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 6.2 Sitara AM3358BZCZ100 Processor
 
 The board is designed to use the Sitara AM3358BZCZ100 processor in the
 15 x 15 package. Earlier revisions of the board used the XM3359AZCZ100
 processor.
 
 [[description]]
-6.2.1 Description
-+++++++++++++++++
+==== 6.2.1 Description
 
-*Figure 29* is a high level block diagram of the processor. For more
+<<figure-29>> is a high level block diagram of the processor. For more
 information on the processor, go to
 http://www.ti.com/product/am3358[_http://www.ti.com/product/am3358_.]
 
+[[figure-29,Figure 29]]
+.Figure 29. Sitara AM3358BZCZ Block Diagram
 image:media/image43.png[media/image43.png,title="media/image43.png",width=503,height=511]
 
-[[figure-29.-sitara-am3358bzcz-block-diagram]]
-Figure 29. Sitara AM3358BZCZ Block Diagram
-
-.
 
 [[high-level-features]]
-6.2.2 High Level Features
-+++++++++++++++++++++++++
+==== 6.2.2 High Level Features
 
-*Table 5* below shows a few of the high level features of the Sitara
+<<table-5>> below shows a few of the high level features of the Sitara
 processor.
 
-[[table-5.-processor-features]]
+[[table-5,Table 5]]
 .Table 5. Processor Features
 [cols=",,,",]
 |=======================================================================
@@ -2583,9 +2540,8 @@ oscillator must be disabled.] |*pr1_pru0_pru_r30_5 (Output)*
 
 This section describes each of the connectors on the board.
 
-[[expansion-connectors]]
-7.1 Expansion Connectors
-^^^^^^^^^^^^^^^^^^^^^^^^
+[[section-7-1,Section 7.1 Expansion Connectors]]
+=== 7.1 Expansion Connectors
 
 The expansion interface on the board is comprised of two 46 pin
 connectors. All signals on the expansion headers are _3.3V_ unless
@@ -3954,7 +3910,7 @@ detected will be used to set the pin muxing of each pin. This will
 prevent other modes from being supported on stacked cards and may result
 in them being inoperative.
 
-In *Section 7.1* of this document, the functions of the pins are defined
+In <<section-7-1>> of this document, the functions of the pins are defined
 as well as the pin muxing options. Refer to this section for more
 information on what each pin is. To simplify things, if you use the
 default name as the function for each pin and use those functions, it
@@ -4127,13 +4083,11 @@ winners and we will not do anything that impedes the openness of the
 platform and the ability of enclosure designers and cape designers to
 innovate and create new concepts.
 
-[[beaglebone-black-mechanical]]
-*9.0 BeagleBone Black Mechanical*
----------------------------------
+[[section-9,Section 9.0 BeagleBone Black Mechanical]]
+== 9.0 BeagleBone Black Mechanical
 
 [[dimensions-and-weight]]
-9.1 Dimensions and Weight
-^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 9.1 Dimensions and Weight
 
 Size: 3.5” x 2.15” (86.36mm x 53.34mm)
 
