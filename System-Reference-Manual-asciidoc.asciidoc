@@ -237,7 +237,7 @@ first.*
 
 All boards received without RMA approval will not be worked on.
 
-:toc:[]
+toc::[]
 
 [[introduction]]
 == 1.0 Introduction
