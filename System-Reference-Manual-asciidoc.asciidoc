@@ -449,11 +449,11 @@ http://elinux.org/BeagleBone_Black_Accessories[_http://elinux.org/BeagleBone_Bla
 In this configuration, the board is powered by the PC via the provided
 USB cable--no other cables are required. The board is accessed either as
 a USB storage drive or via the browser on the PC. You need to use either
-Firefox or Chrome on the PC, IEx will not work properly. *Figure 2*
+Firefox or Chrome on the PC, IEx will not work properly. <<figure-2>>
 shows this configuration.
 
-[[figure-2]]
-.Tethered Configuration
+[[figure-2,Figure 2]]
+.Figure 2. Tethered Configuration
 image:media/image8.jpg[media/image8.jpg,title="media/image8.jpg",width=632,height=166]
 
 All the power for the board is provided by the PC via the USB cable. In
@@ -468,7 +468,7 @@ this should rarely be necessary.
 in <<figure-3>>. The connector is on the bottom side of the board.
 +
 [[figure-3, Figure 3]]
-.USB Connection to the Board
+.Figure 3. USB Connection to the Board
 image:media/image9.jpg[media/image9.jpg,title="media/image9.jpg",width=451,height=206]
 2.  Connect the large connector of the USB cable to your PC or laptop
 USB port.
@@ -497,15 +497,14 @@ board needs to boot before the port gets enumerated. Once the board
 appears as a storage drive, do the following:
 
 1.  Open the USB Drive folder.
-2.  Click on the file named *start.html*
+2.  Click on the file named *start.htm*
 3.  The file will be opened by your browser on the PC and you should get
 a display showing the Quick Start Guide.
 4.  Your board is now operational! Follow the instructions on your PC
 screen.
 
 [[standalone-wdisplay-and-keyboardmouse]]
-3.4 Standalone w/Display and Keyboard/Mouse
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 3.4 Standalone w/Display and Keyboard/Mouse
 
 In this configuration, the board works more like a PC, totally free from
 any connection to a PC as shown in *Figure 6*. It allows you to create
@@ -513,16 +512,14 @@ your code to make the board do whatever you need it to do. It will
 however require certain common PC accessories. These accessories and
 instructions are described in the following section.
 
+[[figure-6,Figure 6]]
+.Figure 6. Desktop Configuration
 image:media/image12.jpg[media/image12.jpg,title="media/image12.jpg",width=356,height=409]
-
-[[figure-6.-desktop-configuration]]
-Figure 6. Desktop Configuration
 
 Optionally an Ethernet cable can also be used for network access.
 
 [[required-accessories]]
-3.4.1 Required Accessories
-++++++++++++++++++++++++++
+==== 3.4.1 Required Accessories
 
 In order to use the board in this configuration, you will need the
 following accessories:
@@ -539,140 +536,117 @@ For an up-to-date list of confirmed working accessories please go to
 http://elinux.org/BeagleBone_Black_Accessories[_http://elinux.org/BeagleBone_Black_Accessories_]
 
 [[connecting-up-the-board]]
-3.4.2 Connecting Up the Board
-+++++++++++++++++++++++++++++
+==== 3.4.2 Connecting Up the Board
 
-\1. Connect the big end of the HDMI cable as shown in *Figure 7* to your
+1. Connect the big end of the HDMI cable as shown in <<figure-7>> to your
 HDMI monitor. Refer to your monitor Owner’s Manual for the location of
-your HDMI port. If you have a DVI-D Monitor go to**Step 3**, otherwise
+your HDMI port. If you have a DVI-D Monitor go to *Step 3*, otherwise
 proceed to *Step 4.*
-
++
+[[figure-7,Figure 7]]
+.Figure 7. Connect microHDMI Cable to the Monitor
 image:media/image13.jpg[media/image13.jpg,title="media/image13.jpg",width=260,height=95]
-
-[[figure-7.-connect-microhdmi-cable-to-the-monitor]]
-Figure 7. Connect microHDMI Cable to the Monitor
-
-1.  If you have a DVI-D monitor you must use a DVI-D to HDMI adapter in
-addition to your HDMI cable. An example is shown in *Figure 8* below
+2.  If you have a DVI-D monitor you must use a DVI-D to HDMI adapter in
+addition to your HDMI cable. An example is shown in <<figure-8>> below
 from two perspectives. If you use this configuration, you will not have
 audio support.
-
++
+[[figure-8,Figure 8]]
+.Figure 8. DVI-D to HDMI Adapter
 image:media/image14.jpg[media/image14.jpg,title="media/image14.jpg",width=486,height=281]
-
-1.  If you have a single wireless keyboard and mouse combination such as
-seen in Figure *9* below, you need to plug the receiver in the USB host
-port of the board as shown in**Figure 10**.
-
+3.  If you have a single wireless keyboard and mouse combination such as
+seen in <<figure-9>> below, you need to plug the receiver in the USB host
+port of the board as shown in <<figure-10>>.
++
+[[figure-9,Figure 9]]
+.Figure 9. Wireless Keyboard and Mouse Combo
 image:media/image16.jpg[media/image16.jpg,title="media/image16.jpg",width=237,height=108]
-
-[[figure-9.-wireless-keyboard-and-mouse-combo]]
-Figure 9. Wireless Keyboard and Mouse Combo
-
++
+[[figure-10,Figure 10]]
+.Figure 10. Connect Keyboard and Mouse Receiver to the Board
 image:media/image17.jpg[media/image17.jpg,title="media/image17.jpg",width=279,height=222]
-
-[[figure-10.-connect-keyboard-and-mouse-receiver-to-the-board]]
-Figure 10. Connect Keyboard and Mouse Receiver to the Board
-
++
 If you have a wired USB keyboard requiring two USB ports, you will need
 a HUB similar to the ones shown in *Figure 11*. You may want to have
 more than one port for other devices. Note that the board can only
 supply up to 500mA, so if you plan to load it down, it will need to be
 externally powered.
-
++
+[[figure-11,Figure 11]]
+.Figure 11. Keyboard and Mouse Hubs
 image:media/image18.jpg[media/image18.jpg,title="media/image18.jpg",width=509,height=152]
-
-[[figure-11.-keyboard-and-mouse-hubs]]
-Figure 11. Keyboard and Mouse Hubs
-
-\4. Connect the Ethernet Cable
-
+4. Connect the Ethernet Cable
++
 If you decide you want to connect to your local area network, an
 Ethernet cable can be used. Connect the Ethernet Cable to the Ethernet
-port as shown in *Figure 12*. Any standard 100M Ethernet cable should
+port as shown in <<figure-12>>. Any standard 100M Ethernet cable should
 work.
-
++
+[[figure-12,Figure 12]]
+.Figure 12. Ethernet Cable Connection
 image:media/image24.jpg[media/image24.jpg,title="media/image24.jpg",width=433,height=264]
-
-[[figure-12.-ethernet-cable-connection]]
-Figure 12. Ethernet Cable Connection
-
-[[apply-power]]
-3.4.3 Apply Power
-+++++++++++++++++
-
-The final step is to plug in the DC power supply to the DC power jack as
-shown in *Figure 13* below.
-
+5. The final step is to plug in the DC power supply to the DC power jack as
+shown in <<figure-13>> below.
++
+[[figure-13,Figure 12]]
+.Figure 13. External DC Power
 image:media/image25.jpg[media/image25.jpg,title="media/image25.jpg",width=618,height=298]
-
-[[figure-13.-external-dc-power]]
-Figure 13. External DC Power
-
-\5. The cable needed to connect to your display is a microHDMI to HDMI.
+6. The cable needed to connect to your display is a microHDMI to HDMI.
 Connect the microHDMI connector end to the board at this time. The
-connector is on the bottom side of the board as shown in *Figure 14*
+connector is on the bottom side of the board as shown in <<figure-14>>
 below.
-
-image:media/image26.jpg[media/image26.jpg,title="media/image26.jpg",width=540,height=227]
-
-[[figure-14.-connect-microhdmi-cable-to-the-board]]
++
+[[figure-14,Figure 14]]
 Figure 14. Connect microHDMI Cable to the Board
-
+image:media/image26.jpg[media/image26.jpg,title="media/image26.jpg",width=540,height=227]
 The connector is fairly robust, but we suggest that you not use the
 cable as a leash for your Beagle. Take proper care not to put too much
 stress on the connector or cable.
-
-\6. Booting the Board
-
+7. Booting the Board
++
 As soon as the power is applied to the board, it will start the booting
 up process. When the board starts to boot the LEDs will come on in
-sequence as shown in *Figure 15* below. It will take a few seconds for
+sequence as shown in <<figure-15>> below. It will take a few seconds for
 the status LEDs to come on, so be patient. The LEDs will be flashing in
 an erratic manner as it boots the Linux kernel.
-
-image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
-
-[[figure-15.-board-boot-status]]
++
+[[figure-15,Figure 15]]
 Figure 15. Board Boot Status
-
+image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
++
 While the four user LEDS can be over written and used as desired, they
 do have specific meanings in the image that is shipped with the board
 once the Linux kernel has booted.
-
++
 * *USER0* is the heartbeat indicator from the Linux kernel.
 * *USER1* turns on when the microSD card is being accessed
 * *USER2* is an activity indicator. It turns on when the kernel is not
 in the idle loop.
 * *USER3* turns on when the onboard eMMC is being accessed.
-
-\7. A Booted System
-
-1.  The board will have a mouse pointer appear on the screen as it
+8. A Booted System
+.. The board will have a mouse pointer appear on the screen as it
 enters the Linux boot step. You may have to move the physical mouse to
 get the mouse pointer to appear. The system can come up in the suspend
 mode with the HDMI port in a sleep mode.
-2.  After a minute or two a login screen will appear. You do not have to
+.. After a minute or two a login screen will appear. You do not have to
 do anything at this point.
-3.  After a minute or two the desktop will appear. It should be similar
-to the one shown in *Figure 16*. HOWEVER, it will change from one
+.. After a minute or two the desktop will appear. It should be similar
+to the one shown in <<figure-16>>. HOWEVER, it will change from one
 release to the next, so do not expect your system to look exactly like
 the one in the figure, but it will be very similar.
-4.  And at this point you are ready to go! *Figure 16* shows the desktop
+.. And at this point you are ready to go! *Figure 16* shows the desktop
 after booting.
-
++
+[[figure-16,Figure 16]]
+.Figure 16. Desktop Screen
 image:media/image27.jpg[media/image27.jpg,title="media/image27.jpg",width=513,height=288]
-
-[[figure-16.-desktop-screen]]
-Figure 16. Desktop Screen
-
-\8. Powering Down
-
-\1. Press the power button momentarily. 2. The system will power down
-automatically. 3. Remove the power jack.
+9. Powering Down
+.. Press the power button momentarily.
+.. The system will power down automatically. 
+.. Remove the power jack.
 
 [[beaglebone-black-overview]]
-*4.0 BeagleBone Black Overview*
--------------------------------
+== 4.0 BeagleBone Black Overview
 
 The BeagleBone Black is the latest addition to the BeagleBoard.org
 family and like its predecessors, is designed to address the Open Source
