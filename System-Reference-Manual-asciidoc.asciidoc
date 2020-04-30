@@ -1,4 +1,7 @@
 = BeagleBone Black System Reference Manual
+:xrefstyle: full
+:toc:
+:toc-placement!:
 
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400]
 
@@ -234,7 +237,7 @@ first.*
 
 All boards received without RMA approval will not be worked on.
 
-:toc:
+:toc:[]
 
 [[introduction]]
 == 1.0 Introduction
