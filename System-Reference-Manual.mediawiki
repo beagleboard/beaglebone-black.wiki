@@ -1,36 +1,36 @@
-[[media/image1.jpg|598x400px]]
+[[File:media/image1.jpg|598x400px]]
 
 '''BeagleBone Black'''
 
-'''System Reference Manual '''
+'''System Reference Manual'''
 
 '''Revision C.x (on-line wiki edition)'''
 
-'''October 13, 2017'''
+'''April 29, 2020'''
 
-'''Maintaining author: Jason Kridner ''jkridner@beagleboard.org'''''
+'''Maintaining author: Jason Kridner'''  ''jkridner@beagleboard.org''
 
-'''Original author (latest May 22, 2014): Gerald Coley ''gcoley1@emprodesign.com'''''
+'''Original author (latest May 22, 2014): Gerald Coley''' ''gcoley1@emprodesign.com''
 
 '''Contributing Editor: Robert P J Day'''
 
-'''THIS DOCUMENT '''
+'''THIS DOCUMENT'''
 
-'''''This work is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported License. To view a copy of this license, visit [http://creativecommons.org/licenses/by-sa/3.0/ http://creativecommons.org/licenses/bysa/3.0/] or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA. '''''
+''This work is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported License. To view a copy of this license, visit [http://creativecommons.org/licenses/by-sa/3.0/ http://creativecommons.org/licenses/bysa/3.0/] or send a letter to Creative Commons, 171 Second Street, Suite 300, San Francisco, California, 94105, USA.''
 
-'''''All derivative works are to be attributed to Gerald Coley of BeagleBoard.org. '''''
+''All derivative works are to be attributed to Gerald Coley of BeagleBoard.org.''
 
-'''''For more information, see [http://creativecommons.org/license/results-one?license_code=by-sa http://creativecommons.org/license/resultsone?license_code=by-sa]'''''
+''For more information, see [http://creativecommons.org/license/results-one?license_code=by-sa http://creativecommons.org/license/resultsone?license_code=by-sa]''
 
 '''Supply comments and errors via https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual'''
 
-'''All information in this document is subject to change without notice. '''
+'''All information in this document is subject to change without notice.'''
 
-'''For an up to date version of this document refer to: '''
+'''For an up to date version of this document refer to:'''
 
-[https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual '''''https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual''''']
+[https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual ''https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual'']
 
-'''BEAGLEBONE DESIGN '''
+'''BEAGLEBONE DESIGN'''
 
 These design materials referred to in this document are '''*NOT SUPPORTED*''' and '''DO NOT''' constitute a reference design. Only “community” support is allowed via resources at [http://beagleboard.org/discuss ''BeagleBoard.org/discuss.'']
 
@@ -38,7 +38,7 @@ THERE IS NO WARRANTY FOR THE DESIGN MATERIALS, TO THE EXTENT PERMITTED BY APPLIC
 
 This board was designed as an evaluation and development tool. It was not designed with any other application in mind. As such, the design materials that are provided which include schematic, BOM, and PCB files, may or may not be suitable for any other purposes. If used, the design material becomes your responsibility as to whether or not it meets your specific needs or your specific applications and may require changes to meet your requirements.
 
-'''BEAGLEBONE BLACK ADDITIONAL TERMS '''
+'''BEAGLEBONE BLACK ADDITIONAL TERMS'''
 
 BeagleBoard.org Foundation and logo-licensed manufacturers provide the enclosed BeagleBone under the following conditions:
 
@@ -58,7 +58,7 @@ This Class A or B digital apparatus complies with Canadian ICES-003. Changes or 
 
 '''BEAGLEBONE WARNINGS, RESTRICTIONS AND DISCLAIMERS'''
 
-'''''For Feasibility Evaluation Only, in Laboratory/Development Environments'''. The'' ''BeagleBone Black is not a complete product. It is intended solely for use for preliminary'' ''feasibility evaluation in laboratory/development environments by technically qualified'' ''electronics experts who are familiar with the dangers and application risks associated with'' ''handling electrical mechanical components, systems and subsystems. It should not be'' ''used as all or part of a finished end product.''
+''For Feasibility Evaluation Only, in Laboratory/Development Environments''. BeagleBone Black is not a complete product. It is intended solely for use for preliminary feasibility evaluation in laboratory/development environments by technically qualified electronics experts who are familiar with the dangers and application risks associated with handling electrical mechanical components, systems and subsystems. It should not be used as all or part of a finished end product.''
 
 '''Your Sole Responsibility and Risk''' you acknowledge, represent, and agree that:
 
@@ -66,11 +66,11 @@ This Class A or B digital apparatus complies with Canadian ICES-003. Changes or 
 # You have full and exclusive responsibility to assure the safety and compliance of your products with all such laws and other applicable regulatory requirements, and also to assure the safety of any activities to be conducted by you and/or your employees, affiliates, contractors or designees, using the BeagleBone. Further, you are responsible to assure that any interfaces (electronic and/or mechanical) between the BeagleBone and any human body are designed with suitable isolation and means to safely limit accessible leakage currents to minimize the risk of electrical shock hazard.
 # Since the BeagleBone is not a completed product, it may not meet all applicable regulatory and safety compliance standards which may normally be associated with similar items. You assume full responsibility to determine and/or assure compliance with any such standards and related certifications as may be applicable. You will employ reasonable safeguards to ensure that your use of the BeagleBone will not result in any property damage, injury or death, even if the BeagleBone should fail to perform as described or expected.
 
-'''''Certain Instructions'''. It is important to operate the BeagleBone Black within Supplier’s'' ''recommended specifications and environmental considerations per the user guidelines.'' ''Exceeding the specified BeagleBone ratings (including but not limited to input and output'' ''voltage, current, power, and environmental ranges) may cause property damage, personal'' ''injury or death. If there are questions concerning these ratings please contact the Supplier'' ''representative prior to connecting interface electronics including input power and intended'' ''loads. Any loads applied outside of the specified output range may result in unintended'' ''and/or inaccurate operation and/or possible permanent damage to the BeagleBone and/or'' ''interface electronics. Please consult the System Reference Manual prior to connecting any'' ''load to the BeagleBone output. If there is uncertainty as to the load specification, please'' ''contact the Supplier representative. During normal operation, some circuit components'' ''may have case temperatures greater than 60 C as long as the input and output are'' ''maintained at a normal ambient operating temperature. These components include but are'' ''not limited to linear regulators, switching transistors, pass transistors, and current sense'' ''resistors which can be identified using the BeagleBone schematic located at the link in the'' ''BeagleBone System Reference Manual. When placing measurement probes near these'' ''devices during normal operation, please be aware that these devices may be very warm to'' ''the touch. As with all electronic evaluation tools, only qualified personnel knowledgeable in'' ''electronic measurement and diagnostics normally found in development environments'' ''should use the BeagleBone.''
+'''Certain Instructions'''. It is important to operate the BeagleBone Black within Supplier’s'' ''recommended specifications and environmental considerations per the user guidelines.'' ''Exceeding the specified BeagleBone ratings (including but not limited to input and output'' ''voltage, current, power, and environmental ranges) may cause property damage, personal'' ''injury or death. If there are questions concerning these ratings please contact the Supplier'' ''representative prior to connecting interface electronics including input power and intended'' ''loads. Any loads applied outside of the specified output range may result in unintended'' ''and/or inaccurate operation and/or possible permanent damage to the BeagleBone and/or'' ''interface electronics. Please consult the System Reference Manual prior to connecting any'' ''load to the BeagleBone output. If there is uncertainty as to the load specification, please'' ''contact the Supplier representative. During normal operation, some circuit components'' ''may have case temperatures greater than 60 C as long as the input and output are'' ''maintained at a normal ambient operating temperature. These components include but are'' ''not limited to linear regulators, switching transistors, pass transistors, and current sense'' ''resistors which can be identified using the BeagleBone schematic located at the link in the'' ''BeagleBone System Reference Manual. When placing measurement probes near these'' ''devices during normal operation, please be aware that these devices may be very warm to'' ''the touch. As with all electronic evaluation tools, only qualified personnel knowledgeable in'' ''electronic measurement and diagnostics normally found in development environments'' ''should use the BeagleBone.''
 
-'''''Agreement to Defend, Indemnify and Hold Harmless'''. You agree to defend, indemnify'' ''and hold the Suppliers, its licensors and their representatives harmless from and against'' ''any and all claims, damages, losses, expenses, costs and liabilities (collectively,'' ''&quot;Claims&quot;) arising out of or in connection with any use of the BeagleBone that is not in'' ''accordance with the terms of the agreement. This obligation shall apply whether Claims'' ''arise under law of tort or contract or any other legal theory, and even if the BeagleBone'' ''fails to perform as described or expected.''
+'''Agreement to Defend, Indemnify and Hold Harmless'''. You agree to defend, indemnify'' ''and hold the Suppliers, its licensors and their representatives harmless from and against'' ''any and all claims, damages, losses, expenses, costs and liabilities (collectively,'' ''&quot;Claims&quot;) arising out of or in connection with any use of the BeagleBone that is not in'' ''accordance with the terms of the agreement. This obligation shall apply whether Claims'' ''arise under law of tort or contract or any other legal theory, and even if the BeagleBone'' ''fails to perform as described or expected.''
 
-'''''Safety-Critical or Life-Critical Applications'''. If you intend to evaluate the components for possible'' ''use in safety critical applications (such as life support) where a failure of the Supplier’s product'' ''would reasonably be expected to cause severe personal injury or death, such as devices which are'' ''classified as FDA Class III or similar classification, then you must specifically notify Suppliers of'' ''such intent and enter into a separate Assurance and Indemnity Agreement.''
+'''Safety-Critical or Life-Critical Applications'''. If you intend to evaluate the components for possible'' ''use in safety critical applications (such as life support) where a failure of the Supplier’s product'' ''would reasonably be expected to cause severe personal injury or death, such as devices which are'' ''classified as FDA Class III or similar classification, then you must specifically notify Suppliers of'' ''such intent and enter into a separate Assurance and Indemnity Agreement.''
 
 Mailing Address:
 
@@ -92,13 +92,13 @@ All support for this board is provided via community support at [https://beagleb
 
 To return a defective board for repair, please request an RMA at [https://beagleboard.org/support/rma ''beagleboard.org/support/rma'']
 
-'''Please DO NOT return the board without approval from the RMA team first. '''
+'''Please DO NOT return the board without approval from the RMA team first.'''
 
 All boards received without RMA approval will not be worked on.
 
 __TOC__
 
-= '''1.0 Introduction ''' =
+= '''1.0 Introduction''' =
 
 This document is the '''System Reference Manual''' for the BeagleBone Black and covers its use and design. The board will primarily be referred to in the remainder of this document simply as the board, although it may also be referred to as the BeagleBone Black as a reminder. There are also references to the original BeagleBone as well, and will be referenced as simply BeagleBone.
 
@@ -108,23 +108,23 @@ Make sure you check the support Wiki frequently for the most up to date informat
 
 [http://elinux.org/BeagleBoneBlack ''elinux.org/BeagleBoneBlack'' ]
 
-= '''2.0 Change History ''' =
+= '''2.0 Change History''' =
 
 This section describes the change history of this document and board. Document changes are not always a result of a board change. A board change will always result in a document change.
 
 === 2.1 Document Change History  ===
 
-'''Table 1. Change History '''
+'''Table 1. Change History'''
 
 {|
 !
-'''Rev '''
+'''Rev'''
 !
-'''Changes '''
+'''Changes'''
 !
-'''Date '''
+'''Date'''
 !
-'''By '''
+'''By'''
 |-
 |
 A4
@@ -355,7 +355,7 @@ The highest supported resolution is now listed as 1920x1080@24Hz. This was not a
 
 This is the initial production release of the board. We will be tracking changes from this point forward.
 
-= '''3.0 Connecting Up Your BeagleBone Black ''' =
+= '''3.0 Connecting Up Your BeagleBone Black''' =
 
 This section provides instructions on how to hook up your board. Two scenarios will be discussed:
 
@@ -372,9 +372,9 @@ In the box you will find three main items as shown in '''Figure 1'''.
 
 This is sufficient for the tethered scenario and creates an out of box experience where the board can be used immediately with no other equipment needed.
 
-[[media/image7.jpg|574x399px]]
+[[File:media/image7.jpg|574x399px]]
 
-'''Figure 1. In The Box '''
+'''Figure 1. In The Box'''
 
 === 3.2 Main Connection Scenarios  ===
 
@@ -395,7 +395,7 @@ For an up-to-date list of confirmed working accessories please go to [http://eli
 
 In this configuration, the board is powered by the PC via the provided USB cable--no other cables are required. The board is accessed either as a USB storage drive or via the browser on the PC. You need to use either Firefox or Chrome on the PC, IEx will not work properly. '''Figure 2''' shows this configuration.
 
-[[media/image8.jpg|632x166px]]
+[[File:media/image8.jpg|632x166px]]
 
 ======  Figure 2. Tethered Configuration  ======
 
@@ -405,7 +405,7 @@ All the power for the board is provided by the PC via the USB cable. In some ins
 
 1. Connect the small connector on the USB cable to the board as shown in '''Figure 3'''. The connector is on the bottom side of the board.
 
-[[media/image9.jpg|451x206px]]
+[[File:media/image9.jpg|451x206px]]
 
 ======  Figure 3. USB Connection to the Board  ======
 
@@ -413,13 +413,13 @@ All the power for the board is provided by the PC via the USB cable. In some ins
 <li><p>Connect the large connector of the USB cable to your PC or laptop USB port.</p></li>
 <li><p>The board will power on and the power LED will be on as shown in '''Figure 4''' below.</p></li></ol>
 
-[[media/image10.jpg|401x267px]]
+[[File:media/image10.jpg|401x267px]]
 
 ======  Figure 4. Board Power LED  ======
 
 4. When the board starts to the booting process started by the process of applying power, the LEDs will come on in sequence as shown in '''Figure 5''' below. It will take a few seconds for the status LEDs to come on, so be patient. The LEDs will be flashing in an erratic manner as it begins to boot the Linux kernel.
 
-[[media/image11.jpg|541x254px]]
+[[File:media/image11.jpg|541x254px]]
 
 ======  Figure 5. Board Boot Status  ======
 
@@ -436,7 +436,7 @@ The board will appear around a USB Storage drive on your PC after the kernel has
 
 In this configuration, the board works more like a PC, totally free from any connection to a PC as shown in '''Figure 6'''. It allows you to create your code to make the board do whatever you need it to do. It will however require certain common PC accessories. These accessories and instructions are described in the following section.
 
-[[media/image12.jpg|356x409px]]
+[[File:media/image12.jpg|356x409px]]
 
 ======  Figure 6. Desktop Configuration  ======
 
@@ -456,31 +456,31 @@ For an up-to-date list of confirmed working accessories please go to [http://eli
 
 ==== 3.4.2 Connecting Up the Board  ====
 
-1. Connect the big end of the HDMI cable as shown in '''Figure 7''' to your HDMI monitor. Refer to your monitor Owner’s Manual for the location of your HDMI port. If you have a DVI-D Monitor go to '''Step 3''', otherwise proceed to '''Step 4.'''
+1. Connect the big end of the HDMI cable as shown in '''Figure 7''' to your HDMI monitor. Refer to your monitor Owner’s Manual for the location of your HDMI port. If you have a DVI-D Monitor go to'''Step 3''', otherwise proceed to '''Step 4.'''
 
-[[media/image13.jpg|260x95px]]
+[[File:media/image13.jpg|260x95px]]
 
 ======  Figure 7. Connect microHDMI Cable to the Monitor  ======
 
 <ol start="2" style="list-style-type: decimal;">
 <li><p>If you have a DVI-D monitor you must use a DVI-D to HDMI adapter in addition to your HDMI cable. An example is shown in '''Figure 8''' below from two perspectives. If you use this configuration, you will not have audio support.</p></li></ol>
 
-[[media/image14.jpg|486x281px]]
+[[File:media/image14.jpg|486x281px]]
 
 <ol start="3" style="list-style-type: decimal;">
-<li><p>If you have a single wireless keyboard and mouse combination such as seen in Figure '''9''' below, you need to plug the receiver in the USB host port of the board as shown in '''Figure 10'''.</p></li></ol>
+<li><p>If you have a single wireless keyboard and mouse combination such as seen in Figure '''9''' below, you need to plug the receiver in the USB host port of the board as shown in'''Figure 10'''.</p></li></ol>
 
-[[media/image16.jpg|237x108px]]
+[[File:media/image16.jpg|237x108px]]
 
 ======  Figure 9. Wireless Keyboard and Mouse Combo  ======
 
-[[media/image17.jpg|279x222px]]
+[[File:media/image17.jpg|279x222px]]
 
 ====== Figure 10. Connect Keyboard and Mouse Receiver to the Board  ======
 
 If you have a wired USB keyboard requiring two USB ports, you will need a HUB similar to the ones shown in '''Figure 11'''. You may want to have more than one port for other devices. Note that the board can only supply up to 500mA, so if you plan to load it down, it will need to be externally powered.
 
-[[media/image18.jpg|509x152px]]
+[[File:media/image18.jpg|509x152px]]
 
 ====== Figure 11. Keyboard and Mouse Hubs  ======
 
@@ -488,7 +488,7 @@ If you have a wired USB keyboard requiring two USB ports, you will need a HUB si
 
 If you decide you want to connect to your local area network, an Ethernet cable can be used. Connect the Ethernet Cable to the Ethernet port as shown in '''Figure 12'''. Any standard 100M Ethernet cable should work.
 
-[[media/image24.jpg|433x264px]]
+[[File:media/image24.jpg|433x264px]]
 
 ====== Figure 12. Ethernet Cable Connection  ======
 
@@ -496,13 +496,13 @@ If you decide you want to connect to your local area network, an Ethernet cable 
 
 The final step is to plug in the DC power supply to the DC power jack as shown in '''Figure 13''' below.
 
-[[media/image25.jpg|618x298px]]
+[[File:media/image25.jpg|618x298px]]
 
 ====== Figure 13. External DC Power  ======
 
 5. The cable needed to connect to your display is a microHDMI to HDMI. Connect the microHDMI connector end to the board at this time. The connector is on the bottom side of the board as shown in '''Figure 14''' below.
 
-[[media/image26.jpg|540x227px]]
+[[File:media/image26.jpg|540x227px]]
 
 ====== Figure 14. Connect microHDMI Cable to the Board  ======
 
@@ -512,7 +512,7 @@ The connector is fairly robust, but we suggest that you not use the cable as a l
 
 As soon as the power is applied to the board, it will start the booting up process. When the board starts to boot the LEDs will come on in sequence as shown in '''Figure 15''' below. It will take a few seconds for the status LEDs to come on, so be patient. The LEDs will be flashing in an erratic manner as it boots the Linux kernel.
 
-[[media/image11.jpg|541x254px]]
+[[File:media/image11.jpg|541x254px]]
 
 ====== Figure 15. Board Boot Status  ======
 
@@ -530,7 +530,7 @@ While the four user LEDS can be over written and used as desired, they do have s
 # After a minute or two the desktop will appear. It should be similar to the one shown in '''Figure 16'''. HOWEVER, it will change from one release to the next, so do not expect your system to look exactly like the one in the figure, but it will be very similar.
 # And at this point you are ready to go! '''Figure 16''' shows the desktop after booting.
 
-[[media/image27.jpg|513x288px]]
+[[File:media/image27.jpg|513x288px]]
 
 ====== Figure 16. Desktop Screen  ======
 
@@ -540,7 +540,7 @@ While the four user LEDS can be over written and used as desired, they do have s
 2. The system will power down automatically.
 3. Remove the power jack.
 
-= '''4.0 BeagleBone Black Overview ''' =
+= '''4.0 BeagleBone Black Overview''' =
 
 The BeagleBone Black is the latest addition to the BeagleBoard.org family and like its predecessors, is designed to address the Open Source Community, early adopters, and anyone interested in a low cost ARM Cortex-A8 based processor.
 
@@ -612,53 +612,53 @@ This section covers the specifications and features of the board and provides a 
 
 {|
 !
-! '''Feature '''
+! '''Feature'''
 |-
-| '''Processor '''
+| '''Processor'''
 |
 Sitara AM3358BZCZ100 1GHz, 2000 MIPS
 |-
-| '''Graphics Engine '''
+| '''Graphics Engine'''
 | SGX530 3D, 20M Polygons/S
 |-
-| '''SDRAM Memory '''
+| '''SDRAM Memory'''
 | 512MB DDR3L 800MHZ
 |-
-| '''Onboard Flash '''
+| '''Onboard Flash'''
 | 4GB, 8bit Embedded MMC
 |-
-| '''PMIC '''
+| '''PMIC'''
 | TPS65217C PMIC regulator and one additional LDO.
 |-
-| '''Debug Support '''
+| '''Debug Support'''
 | Optional Onboard 20-pin CTI JTAG, Serial Header
 |-
-| '''Power Source '''
+| '''Power Source'''
 |
 miniUSB USB or DC Jack
 |-
-| '''PCB '''
+| '''PCB'''
 | 3.4” x 2.1”
 |-
-| '''Indicators '''
+| '''Indicators'''
 | 1-Power, 2-Ethernet, 4-User Controllable LEDs
 |-
-| '''HS USB 2.0 Client Port '''
+| '''HS USB 2.0 Client Port'''
 | Access to USB0, Client mode via miniUSB
 |-
-| '''HS USB 2.0 Host Port '''
+| '''HS USB 2.0 Host Port'''
 | Access to USB1, Type A Socket, 500mA LS/FS/HS
 |-
-| '''Serial Port '''
+| '''Serial Port'''
 | UART0 access via 6 pin 3.3V TTL Header. Header is populated
 |-
-| '''Ethernet '''
+| '''Ethernet'''
 | 10/100, RJ45
 |-
-| '''SD/MMC Connector '''
+| '''SD/MMC Connector'''
 | microSD , 3.3V
 |-
-| '''User Input '''
+| '''User Input'''
 |
 Reset Button
 <br>
@@ -666,16 +666,16 @@ Boot Button
 <br>
 Power Button
 |-
-| '''Video Out '''
+| '''Video Out'''
 |
 16b HDMI, 1280x1024 (MAX)
 <br>
 1024x768,1280x720,1440x900 ,1920x1080@24Hz w/EDID Support
 |-
-| '''Audio '''
+| '''Audio'''
 | Via HDMI Interface, Stereo
 |-
-| '''Expansion Connectors '''
+| '''Expansion Connectors'''
 |
 Power 5V, 3.3V , VDD_ADC(1.8V)
 <br>
@@ -683,14 +683,14 @@ Power 5V, 3.3V , VDD_ADC(1.8V)
 <br>
 McASP0, SPI1, I2C, GPIO(69 max), LCD, GPMC, MMC1, MMC2, 7
 <br>
-AIN'''''(1.8V MAX)''''', 4 Timers, 4 Serial Ports, CAN0,
+AIN ''(1.8V MAX)'', 4 Timers, 4 Serial Ports, CAN0,
 <br>
 EHRPWM(0,2),XDMA Interrupt, Power button, Expansion Board ID (Up to 4 can be stacked)
 |-
-| '''Weight '''
+| '''Weight'''
 | 1.4 oz (39.68 grams)
 |-
-| '''Power '''
+| '''Power'''
 | Refer to Section 6.1.7
 |}
 
@@ -702,7 +702,7 @@ This section describes the key components on the board. It provides information 
 
 '''Figure 17''' below shows the locations of the connectors, LEDs, and switches on the PCB layout of the board.
 
-[[media/image28.jpg|509x340px]]
+[[File:media/image28.jpg|509x340px]]
 
 ======= Figure 17. Connectors, LEDs and Switches  =======
 
@@ -722,18 +722,18 @@ This section describes the key components on the board. It provides information 
 
 '''Figure 18''' below shows the locations of the key components on the PCB layout of the board.
 
-[[media/image29.jpg|575x417px]]
+[[File:media/image29.jpg|575x417px]]
 
 ======= Figure 18. Key Components  =======
 
 * '''Sitara AM3358BZCZ100''' is the processor for the board.
-* '''Micron 512MB DDR3L''' or '''Kingston 512mB DDR3''' is the Dual Data Rate RAM memory.
+* '''Micron 512MB DDR3L''' or'''Kingston 512mB DDR3''' is the Dual Data Rate RAM memory.
 * '''TPS65217C PMIC''' provides the power rails to the various components on the board.
 * '''SMSC Ethernet PHY''' is the physical interface to the network.
 * '''Micron eMMC''' is an onboard MMC chip that holds up to 4GB of data.
 * '''HDMI''' Framer provides control for an HDMI or DVI-D display with an adapter.
 
-= '''5.0 BeagleBone Black High Level Specification ''' =
+= '''5.0 BeagleBone Black High Level Specification''' =
 
 This section provides the high level specification of the BeagleBone Black.
 
@@ -741,9 +741,9 @@ This section provides the high level specification of the BeagleBone Black.
 
 '''Figure 19''' below is the high level block diagram of the BeagleBone Black.
 
-[[media/image30.jpg|512x454px]]
+[[File:media/image30.jpg|512x454px]]
 
-'''Figure 19. BeagleBone Black Key Components '''
+'''Figure 19. BeagleBone Black Key Components'''
 
 === 5.2 Processor  ===
 
@@ -783,7 +783,7 @@ As mentioned earlier, there are four boot modes:
 * '''Serial Boot…'''This mode will use the serial port to allow downloading of the software direct. A separate USB to serial cable is required to use this port.
 * '''USB Boot…'''This mode supports booting over the USB port.
 
-'''''Software to support USB and serial boot modes is not provided by beagleboard.org.'' ''Please contact TI for support of this feature.'' '''
+''Software to support USB and serial boot modes is not provided by beagleboard.org.'' ''Please contact TI for support of this feature.''
 
 A switch is provided to allow switching between the modes.
 
@@ -791,11 +791,11 @@ A switch is provided to allow switching between the modes.
 * Without holding the switch, the board will boot try to boot from the eMMC. If it is empty, then it will try booting from the microSD slot, followed by the serial port, and then the USB port.
 * If you hold the boot switch down during the removal and reapplication of power to the board, and you have a microSD card inserted with a bootable image, the board will boot from the microSD card.
 
-'''''NOTE: Pressing the RESET button on the board will NOT result in a change of the'' ''boot mode. You MUST remove power and reapply power to change the boot mode.'' ''The boot pins are sampled during power on reset from the PMIC to the processor.'' ''The reset button on the board is a warm reset only and will not force a boot mode'' ''change.'' '''
+''NOTE: Pressing the RESET button on the board will NOT result in a change of the'' ''boot mode. You MUST remove power and reapply power to change the boot mode.'' ''The boot pins are sampled during power on reset from the PMIC to the processor.'' ''The reset button on the board is a warm reset only and will not force a boot mode'' ''change.''
 
 === 5.4 Power Management  ===
 
-The '''TPS65217C''' power management device is used along with a separate LDO to provide power to the system. The '''TPS65217C''' version provides for the proper voltages required for the DDR3L. This is the same device as used on the original BeagleBone with the exception of the power rail configuration settings which will be changed in the internal EEPROM to the '''TPS65217C''' to support the new voltages.
+The '''TPS65217C''' power management device is used along with a separate LDO to provide power to the system. The'''TPS65217C''' version provides for the proper voltages required for the DDR3L. This is the same device as used on the original BeagleBone with the exception of the power rail configuration settings which will be changed in the internal EEPROM to the '''TPS65217C''' to support the new voltages.
 
 DDR3L requires 1.5V instead of 1.8V on the DDR2 as is the case on the original BeagleBone. The 1.8V regulator setting has been changed to 1.5V for the DDR3L. The LDO3 3.3V rail has been changed to 1.8V to support those rails on the processor. LDO4 is still 3.3V for the 3.3V rails on the processor. An external '''LDOTLV70233''' provides the 3.3V rail for the rest of the board.
 
@@ -842,7 +842,7 @@ A power button is provided near the reset button close to the Ethernet connector
 
 If you hold the button down longer than 8 seconds, the board will power off if you release the button when the power LED turns off. If you continue to hold it, the board will power back up completing a power cycle.
 
-'''''''We recommend that you use this method to power down the board. It will also help prevent contamination of the SD card or the eMMC. '''''''
+''We recommend that you use this method to power down the board. It will also help prevent contamination of the SD card or the eMMC.''
 
 If you do not remove the power jack, you can press the button again and the board will power up.
 
@@ -884,21 +884,21 @@ The majority of capes designed for the original BeagleBone will work on the Beag
 
 For more information on cape support refer to ''Section 9.0''.
 
-= '''6.0 Detailed Hardware Design ''' =
+= '''6.0 Detailed Hardware Design''' =
 
 This section provides a detailed description of the Hardware design. This can be useful for interfacing, writing drivers, or using it to help modify specifics of your own design.
 
-'''Figure 20''' below is the high level block diagram of the board. For those who may be concerned, '''Figure 20''' is the same figure as '''Figure 19''' back on page 31'''.''' It is placed here again for convenience so it is closer to the topics to follow.
+'''Figure 20''' below is the high level block diagram of the board. For those who may be concerned,'''Figure 20''' is the same figure as '''Figure 19''' back on page 31'''.''' It is placed here again for convenience so it is closer to the topics to follow.
 
-[[media/image30.jpg|512x454px]]
+[[File:media/image30.jpg|512x454px]]
 
-'''Figure 20. BeagleBone Black Block Diagram '''
+'''Figure 20. BeagleBone Black Block Diagram'''
 
 === 6.1 Power Section  ===
 
 '''Figure 21''' is the high level block diagram of the power section of the board.
 
-[[media/image31.png|417x278px]]
+[[File:media/image31.png|417x278px]]
 
 ====== Figure 21. High Level Power Block Diagram  ======
 
@@ -920,17 +920,17 @@ By default only LDO1 is always ON but any rail can be configured to remain up in
 
 For more information on the '''TPS65217C''', refer to [http://www.ti.com/product/tps65217C ''http://www.ti.com/product/tps65217C''.]
 
-'''Figure 22''' is the high level block diagram of the '''TPS65217C'''.
+'''Figure 22''' is the high level block diagram of the'''TPS65217C'''.
 
-[[media/image37.png|550x629px]]
+[[File:media/image37.png|550x629px]]
 
 ====== Figure 22. TPS65217C Block Diagram  ======
 
 ==== 6.1.2 DC Input  ====
 
-'''Figure 23''' below shows how the DC input is connected to the '''TPS65217C'''.
+'''Figure 23''' below shows how the DC input is connected to the'''TPS65217C'''.
 
-[[media/image38.png|458x408px]]
+[[File:media/image38.png|458x408px]]
 
 ====== Figure 23. TPS65217 DC Connection  ======
 
@@ -940,13 +940,13 @@ The connector used is a 2.1MM center positive x 5.5mm outer barrel. The 5VDC rai
 
 ==== 6.1.3 USB Power  ====
 
-The board can also be powered from the USB port. A typical USB port is limited to 500mA max. When powering from the USB port, the VDD_5V rail is not provided to the expansion headers, so capes that require the 5V rail to supply the cape direct, bypassing the '''TPS65217C''', will not have that rail available for use. The 5VDC supply from the USB port is provided on the SYS_5V, the one that comes from the '''TPS65217C''', rail of the expansion header for use by a cape. '''Figure 24''' is the connection of the USB power input on the PMIC.
+The board can also be powered from the USB port. A typical USB port is limited to 500mA max. When powering from the USB port, the VDD_5V rail is not provided to the expansion headers, so capes that require the 5V rail to supply the cape direct, bypassing the '''TPS65217C''', will not have that rail available for use. The 5VDC supply from the USB port is provided on the SYS_5V, the one that comes from the'''TPS65217C''', rail of the expansion header for use by a cape. '''Figure 24''' is the connection of the USB power input on the PMIC.
 
 ====== Figure 24. USB Power Connections  ======
 
 ==== 6.1.4 Power Selection  ====
 
-The selection of either the 5VDC or the USB as the power source is handled internally to the '''TPS65217C''' and automatically switches to 5VDC power if both are connected. SW can change the power configuration via the I2C interface from the processor. In addition, the SW can read the '''TPS65217C''' and determine if the board is running on the 5VDC input or the USB input. This can be beneficial to know the capability of the board to supply current for things like operating frequency and expansion cards.
+The selection of either the 5VDC or the USB as the power source is handled internally to the '''TPS65217C''' and automatically switches to 5VDC power if both are connected. SW can change the power configuration via the I2C interface from the processor. In addition, the SW can read the'''TPS65217C''' and determine if the board is running on the 5VDC input or the USB input. This can be beneficial to know the capability of the board to supply current for things like operating frequency and expansion cards.
 
 It is possible to power the board from the USB input and then connect the DC power supply. The board will switch over automatically to the DC input.
 
@@ -954,7 +954,7 @@ It is possible to power the board from the USB input and then connect the DC pow
 
 A power button is connected to the input of the '''TPS65217C'''. This is a momentary switch, the same type of switch used for reset and boot selection on the board.
 
-If you push the button the '''TPS65217C''' will send an interrupt to the processor. It is up to the processor to then pull the '''PMIC_POWER_EN''' pin low at the correct time to power down the board. At this point, the PMIC is still active, assuming that the power input was not removed. Pressing the power button will cause the board to power up again if the processor puts the board in the power off mode.
+If you push the button the '''TPS65217C''' will send an interrupt to the processor. It is up to the processor to then pull the'''PMIC_POWER_EN''' pin low at the correct time to power down the board. At this point, the PMIC is still active, assuming that the power input was not removed. Pressing the power button will cause the board to power up again if the processor puts the board in the power off mode.
 
 In power off mode, the RTC rail is still active, keeping the RTC powered and running off the main power input. If you remove that power, then the RTC will not be powered. You also have the option of using the battery holes on the board to connect a battery if desired as discussed in the next section.
 
@@ -962,32 +962,32 @@ If you push and hold the button for greater than 8 seconds, the PMIC will power 
 
 ==== 6.1.6 Battery Access Pads  ====
 
-Four pads are provided on the board to allow access to the battery pins on the '''TPS65217C'''. The pads can be loaded with a 4x4 header or you may just wire a battery into the pads. In addition they could provide access via a cape if desired. The four signals are listed below in '''Table 3'''.
+Four pads are provided on the board to allow access to the battery pins on the '''TPS65217C'''. The pads can be loaded with a 4x4 header or you may just wire a battery into the pads. In addition they could provide access via a cape if desired. The four signals are listed below in'''Table 3'''.
 
 ======  Table 3. BeagleBone Black Battery Pins  ======
 
 {|
-! '''PIN '''
-! '''DESIGNATION '''
-! '''FUNCTION '''
+! '''PIN'''
+! '''DESIGNATION'''
+! '''FUNCTION'''
 |-
-| '''BAT '''
+| '''BAT'''
 | TP5
 |
 Battery connection point.
 |-
 |
-'''SENSE '''
+'''SENSE'''
 | TP6
 |
 Battery voltage sense input, connect to BAT directly at the battery terminal.
 |-
-| '''TS '''
+| '''TS'''
 | TP7
 |
 Temperature sense input. Connect to NTC thermistor to sense battery temperature.
 |-
-| '''GND '''
+| '''GND'''
 | TP8
 |
 System ground.
@@ -995,9 +995,9 @@ System ground.
 
 There is no fuel gauge function provided by the '''TPS65217C'''. That would need to be added if that function was required. If you want to add a fuel gauge, and option is to use 1-wire SPI or I2C device. You will need to add this using the expansion headers and place it on an expansion board.
 
-'''''NOTE: Refer to the TPS65217C documentation '''''
+'''NOTE: Refer to the TPS65217C documentation'''
 <br>
-'''''before connecting anything to these pins. '''''
+'''before connecting anything to these pins.'''
 
 ==== 6.1.7 Power Consumption  ====
 
@@ -1015,37 +1015,37 @@ The power consumption of the board varies based on power scenarios and the board
 ======  Table 4. BeagleBone Black Power Consumption(mA@5V)  ======
 
 {|
-! '''MODE '''
-! '''USB '''
-! '''DC '''
-! '''DC+USB '''
+! '''MODE'''
+! '''USB'''
+! '''DC'''
+! '''DC+USB'''
 |-
-| '''Reset '''
+| '''Reset'''
 | TBD
 | TBD
 | TBD
 |-
-| '''Idling @ UBoot '''
+| '''Idling @ UBoot'''
 | 210
 | 210
 | 210
 |-
-| '''Kernel Booting (Peak) '''
+| '''Kernel Booting (Peak)'''
 | 460
 | 460
 | 460
 |-
-| '''Kernel Idling '''
+| '''Kernel Idling'''
 | 350
 | 350
 | 350
 |-
-| '''Kernel Idling Display Blank '''
+| '''Kernel Idling Display Blank'''
 | 280
 | 280
 | 280
 |-
-| '''Loading a Webpage '''
+| '''Loading a Webpage'''
 | 430
 | 430
 | 430
@@ -1059,23 +1059,23 @@ The processor interacts with the '''TPS65217C''' via several different signals. 
 
 ======  ''6.1.8.1 I2C0 '' ======
 
-I2C0 is the control interface between the processor and the '''TPS65217C'''. It allows the processor to control the registers inside the '''TPS65217C''' for such things as voltage scaling and switching of the input rails.
+I2C0 is the control interface between the processor and the '''TPS65217C'''. It allows the processor to control the registers inside the'''TPS65217C''' for such things as voltage scaling and switching of the input rails.
 
 ======  ''6.1.8.2 PMC_POWR_EN '' ======
 
-On power up the '''VDD_RTC''' rail activates first. After the RTC circuitry in the processor has activated it instructs the '''TPS65217C''' to initiate a full power up cycle by activating the '''PMIC_POWR_EN''' signal by taking it HI. When powering down, the processor can take this pin low to start the power down process.
+On power up the '''VDD_RTC''' rail activates first. After the RTC circuitry in the processor has activated it instructs the'''TPS65217C''' to initiate a full power up cycle by activating the '''PMIC_POWR_EN''' signal by taking it HI. When powering down, the processor can take this pin low to start the power down process.
 
 ======  ''6.1.8.3 LDO_GOOD '' ======
 
-This signal connects to the '''RTC_PORZn''' signal, RTC power on reset. The small “'''n'''” indicates that the signal is an active low signal. Word processors seem to be unable to put a bar over a word so the '''n''' is commonly used in electronics. As the RTC circuitry comes up first, this signal indicates that the LDOs, the 1.8V VRTC rail, is up and stable. This starts the power up process.
+This signal connects to the '''RTC_PORZn''' signal, RTC power on reset. The small “'''n'''” indicates that the signal is an active low signal. Word processors seem to be unable to put a bar over a word so the'''n''' is commonly used in electronics. As the RTC circuitry comes up first, this signal indicates that the LDOs, the 1.8V VRTC rail, is up and stable. This starts the power up process.
 
 ======  ''6.1.8.4 PMIC_PGOOD '' ======
 
-Once all the rails are up, the '''PMIC_PGOOD''' signal goes high. This releases the '''PORZn''' signal on the processor which was holding the processor reset.
+Once all the rails are up, the '''PMIC_PGOOD''' signal goes high. This releases the'''PORZn''' signal on the processor which was holding the processor reset.
 
 ======  ''6.1.8.5 WAKEUP '' ======
 
-The WAKEUP signal from the '''TPS65217C''' is connected to the '''EXT_WAKEUP''' signal on the processor. This is used to wake up the processor when it is in a sleep mode. When an event is detected by the '''TPS65217C,''' such as the power button being pressed''',''' it generates this signal.
+The WAKEUP signal from the '''TPS65217C''' is connected to the'''EXT_WAKEUP''' signal on the processor. This is used to wake up the processor when it is in a sleep mode. When an event is detected by the '''TPS65217C,''' such as the power button being pressed''',''' it generates this signal.
 
 ======  ''6.1.8.6 PMIC_INT '' ======
 
@@ -1083,23 +1083,23 @@ The '''PMIC_INT''' signal is an interrupt signal to the processor. Pressing the 
 
 ==== 6.1.9 Power Rails  ====
 
-'''Figure 25''' shows the connections of each of the rails from the '''TPS65217C'''.
+'''Figure 25''' shows the connections of each of the rails from the'''TPS65217C'''.
 
-[[media/image39.jpg|562x505px]]
+[[File:media/image39.jpg|562x505px]]
 
 ======= Figure 25. Power Rails  =======
 
 ========  ''6.1.9.1 VRTC Rail '' ========
 
-The '''VRTC''' rail is a 1.8V rail that is the first rail to come up in the power sequencing. It provides power to the RTC domain on the processor and the I/O rail of the '''TPS65217C'''. It can deliver up to 250mA maximum.
+The '''VRTC''' rail is a 1.8V rail that is the first rail to come up in the power sequencing. It provides power to the RTC domain on the processor and the I/O rail of the'''TPS65217C'''. It can deliver up to 250mA maximum.
 
 ========  ''6.1.9.2 VDD_3V3A Rail '' ========
 
-The '''VDD_3V3A''' rail is supplied by the '''TPS65217C''' and provides the 3.3V for the processor rails and can provide up to 400mA.
+The '''VDD_3V3A''' rail is supplied by the'''TPS65217C''' and provides the 3.3V for the processor rails and can provide up to 400mA.
 
 ========  ''6.1.9.3 VDD_3V3B Rail '' ========
 
-The current supplied by the '''VDD_3V3A''' rail is not sufficient to power all of the 3.3V rails on the board. So a second LDO is supplied, U4, a '''TL5209A''', which sources the '''VDD_3V3B''' rail. It is powered up just after the '''VDD_3V3A''' rail.
+The current supplied by the '''VDD_3V3A''' rail is not sufficient to power all of the 3.3V rails on the board. So a second LDO is supplied, U4, a'''TL5209A''', which sources the '''VDD_3V3B''' rail. It is powered up just after the '''VDD_3V3A''' rail.
 
 ========  ''6.1.9.4 VDD_1V8 Rail '' ========
 
@@ -1115,45 +1115,45 @@ The '''VDD_MPU''' rail can deliver up to 1.2A. This rail is not accessible for u
 
 ========  ''6.1.9.7 VDDS_DDR Rail '' ========
 
-The '''VDDS_DDR''' rail defaults to '''1.5V''' to support the DDR3L rails and can deliver up to 1.2A. It is possible to adjust this voltage rail down to '''1.35V''' for lower power operation of the DDR3L device. Only DDR3L devices can support this voltage setting of 1.35V.
+The '''VDDS_DDR''' rail defaults to'''1.5V''' to support the DDR3L rails and can deliver up to 1.2A. It is possible to adjust this voltage rail down to '''1.35V''' for lower power operation of the DDR3L device. Only DDR3L devices can support this voltage setting of 1.35V.
 
 ========  ''6.1.9.8 Power Sequencing '' ========
 
 The power up process is consists of several stages and events. '''Figure 26''' describes the events that make up the power up process for the processer from the PMIC. This diagram is used elsewhere to convey additional information. I saw no need to bust it up into smaller diagrams. It is from the processor datasheet supplied by Texas Instruments.
 
-[[media/image40.png|547x397px]]
+[[File:media/image40.png|547x397px]]
 
 ======= Figure 26. Power Rail Power Up Sequencing  =======
 
-'''Figure 27''' the voltage rail sequencing for the '''TPS65217C''' as it powers up and the voltages on each rail. The power sequencing starts at 15 and then goes to one. That is the way the '''TPS65217C''' is configured. You can refer to the TPS65217C datasheet for more information.
+'''Figure 27''' the voltage rail sequencing for the'''TPS65217C''' as it powers up and the voltages on each rail. The power sequencing starts at 15 and then goes to one. That is the way the '''TPS65217C''' is configured. You can refer to the TPS65217C datasheet for more information.
 
-[[media/image41.png|225x188px]]
+[[File:media/image41.png|225x188px]]
 
 ======= Figure 27. TPS65217C Power Sequencing Timing  =======
 
 ==== 6.1.10 Power LED  ====
 
-The power LED is a blue LED that will turn on once the '''TPS65217C''' has finished the power up procedure. If you ever see the LED flash once, that means that the '''TPS65217C''' started the process and encountered an issue that caused it to shut down. The connection of the LED is shown in '''Figure 25'''.
+The power LED is a blue LED that will turn on once the '''TPS65217C''' has finished the power up procedure. If you ever see the LED flash once, that means that the'''TPS65217C''' started the process and encountered an issue that caused it to shut down. The connection of the LED is shown in '''Figure 25'''.
 
 ==== 6.1.11 TPS65217C Power Up Process  ====
 
-'''Figure 28''' shows the interface between the '''TPS65217C''' and the processor. It is a cut from the PDF form of the schematic and reflects what is on the schematic.
+'''Figure 28''' shows the interface between the'''TPS65217C''' and the processor. It is a cut from the PDF form of the schematic and reflects what is on the schematic.
 
-[[media/image42.jpg|575x185px]]
+[[File:media/image42.jpg|575x185px]]
 
 ======= Figure 28. Power Processor Interfaces  =======
 
-When voltage is applied, DC or USB, the '''TPS65217C''' connects the power to the SYS output pin which drives the switchers and LDOs in the '''TPS65217C'''.
+When voltage is applied, DC or USB, the '''TPS65217C''' connects the power to the SYS output pin which drives the switchers and LDOs in the'''TPS65217C'''.
 
-At power up all switchers and LDOs are off except for the '''VRTC LDO''' (1.8V), which provides power to the VRTC rail and controls the '''RTC_PORZn''' input pin to the processor, which starts the power up process of the processor. Once the RTC rail powers up, the '''RTC_PORZn''' pin, driven by the '''LDO_PGOOD''' signal from the '''TPS65217C''', of the processor is released.
+At power up all switchers and LDOs are off except for the '''VRTC LDO''' (1.8V), which provides power to the VRTC rail and controls the'''RTC_PORZn''' input pin to the processor, which starts the power up process of the processor. Once the RTC rail powers up, the '''RTC_PORZn''' pin, driven by the '''LDO_PGOOD''' signal from the '''TPS65217C''', of the processor is released.
 
-Once the '''RTC_PORZn''' reset is released, the processor starts the initialization process. After the RTC stabilizes, the processor launches the rest of the power up process by activating the '''PMIC_POWER_EN''' signal that is connected to the '''TPS65217C''' which starts the '''TPS65217C''' power up process.
+Once the '''RTC_PORZn''' reset is released, the processor starts the initialization process. After the RTC stabilizes, the processor launches the rest of the power up process by activating the'''PMIC_POWER_EN''' signal that is connected to the '''TPS65217C''' which starts the '''TPS65217C''' power up process.
 
-The '''LDO_PGOOD''' signal is provided by the '''TPS65217C''' to the processor. As this signal is 1.8V from the '''TPS65217C''' by virtue of the '''TPS65217C''' VIO rail being set to 1.8V, and the '''RTC_PORZ''' signal on the processor is 3.3V, a voltage level shifter, '''U4''', is used. Once the LDOs and switchers are up on the '''TPS65217C''', this signal goes active releasing the processor. The LDOs on the '''TPS65217C''' are used to power the VRTC rail on the processor.
+The '''LDO_PGOOD''' signal is provided by the'''TPS65217C''' to the processor. As this signal is 1.8V from the '''TPS65217C''' by virtue of the '''TPS65217C''' VIO rail being set to 1.8V, and the '''RTC_PORZ''' signal on the processor is 3.3V, a voltage level shifter, '''U4''', is used. Once the LDOs and switchers are up on the '''TPS65217C''', this signal goes active releasing the processor. The LDOs on the '''TPS65217C''' are used to power the VRTC rail on the processor.
 
 ==== 6.1.12 Processor Control Interface  ====
 
-'''Figure 28''' above shows two interfaces between the processor and the '''TPS65217C''' used for control after the power up sequence has completed.
+'''Figure 28''' above shows two interfaces between the processor and the'''TPS65217C''' used for control after the power up sequence has completed.
 
 The first is the '''I2C0''' bus. This allows the processor to turn on and off rails and to set the voltage levels of each regulator to supports such things as voltage scaling.
 
@@ -1165,13 +1165,13 @@ This section covers three general power down modes that are available. These mod
 
 =========  6.1.13.1 RTC Only  =========
 
-In this mode all rails are turned off except the '''VDD_RTC'''. The processor will need to turn off all the rails to enter this mode. The '''VDD_RTC''' staying on will keep the RTC active and provide for the wakeup interfaces to be active to respond to a wake up event.
+In this mode all rails are turned off except the '''VDD_RTC'''. The processor will need to turn off all the rails to enter this mode. The'''VDD_RTC''' staying on will keep the RTC active and provide for the wakeup interfaces to be active to respond to a wake up event.
 
 =========  6.1.13.2 RTC Plus DDR  =========
 
-In this mode all rails are turned off except the '''VDD_RTC''' and the '''VDDS_DDR''', which powers the DDR3L memory. The processor will need to turn off all the rails to enter this mode. The '''VDD_RTC''' staying on will keep the RTC active and provide for the wakeup interfaces to be active to respond to a wake up event.
+In this mode all rails are turned off except the '''VDD_RTC''' and the'''VDDS_DDR''', which powers the DDR3L memory. The processor will need to turn off all the rails to enter this mode. The '''VDD_RTC''' staying on will keep the RTC active and provide for the wakeup interfaces to be active to respond to a wake up event.
 
-The '''VDDS_DDR''' rail to the DDR3L is provided by the 1.5V rail of the '''TPS65217C''' and with '''VDDS_DDR''' active, the DDR3L can be placed in a self refresh mode by the processor prior to power down which allows the memory data to be saved.
+The '''VDDS_DDR''' rail to the DDR3L is provided by the 1.5V rail of the'''TPS65217C''' and with '''VDDS_DDR''' active, the DDR3L can be placed in a self refresh mode by the processor prior to power down which allows the memory data to be saved.
 
 Currently, this feature is not included in the standard software release. The plan is to include it in future releases.
 
@@ -1187,7 +1187,7 @@ The board is designed to use the Sitara AM3358BZCZ100 processor in the 15 x 15 p
 
 '''Figure 29''' is a high level block diagram of the processor. For more information on the processor, go to [http://www.ti.com/product/am3358 ''http://www.ti.com/product/am3358''.]
 
-[[media/image43.png|503x511px]]
+[[File:media/image43.png|503x511px]]
 
 ====== Figure 29. Sitara AM3358BZCZ Block Diagram  ======
 
@@ -1303,18 +1303,18 @@ Full documentation for the processor can be found on the TI website at [http://w
 
 '''Figure 30''' is the crystal circuitry for the AM3358 processor.
 
-[[media/image44.png|570x223px]]
-'''Figure 30. Processor Crystals '''
+[[File:media/image44.png|570x223px]]
+'''Figure 30. Processor Crystals'''
 
 ==== 6.2.5 Reset Circuitry  ====
 
-'''Figure 31''' is the board reset circuitry. The initial power on reset is generated by the '''TPS65217C''' power management IC. It also handles the reset for the Real Time Clock.
+'''Figure 31''' is the board reset circuitry. The initial power on reset is generated by the'''TPS65217C''' power management IC. It also handles the reset for the Real Time Clock.
 
 The board reset is the SYS_RESETn signal. This is connected to the NRESET_INOUT pin of the processor. This pin can act as an input or an output. When the reset button is pressed, it sends a warm reset to the processor and to the system.
 
 On the revision A5D board, a change was made. On power up, the NRESET_INOUT signal can act as an output. In this instance it can cause the SYS_RESETn line to go high prematurely. In order to prevent this, the PORZn signal from the TPS65217C is connected to the SYS_RESETn line using an open drain buffer. These ensure that the line does not momentarily go high on power up.
 
-[[media/image45.png|568x333px]]
+[[File:media/image45.png|568x333px]]
 
 ====== Figure 31. Board Reset Circuitry  ======
 
@@ -1322,7 +1322,7 @@ This change is also in all revisions after A5D.
 
 DDR3L Memory
 
-The BeagleBone Black uses a single MT41K256M16HA-125 512MB DDR3L device from Micron that interfaces to the processor over 16 data lines, 16 address lines, and 14 control lines. On rev C we added the Kingston '''KE4CN2H5A-A58''' device as a source for the DDR3L device'''. '''
+The BeagleBone Black uses a single MT41K256M16HA-125 512MB DDR3L device from Micron that interfaces to the processor over 16 data lines, 16 address lines, and 14 control lines. On rev C we added the Kingston '''KE4CN2H5A-A58''' device as a source for the DDR3L device'''.'''
 
 The following sections provide more details on the design.
 
@@ -1336,37 +1336,37 @@ The design supports the standard DDR3 and DDR3L x16 devices and is built using t
 
 '''Figure 32''' is the schematic for the DDR3L memory device. Each of the groups of signals is described in the following lines.
 
-'''''Address Lines:''''' Provide the row address for ACTIVATE commands, and the column address and auto pre-charge bit (A10) for READ/WRITE commands, to select one location out of the memory array in the respective bank. A10 sampled during a
+''Address Lines:'' Provide the row address for ACTIVATE commands, and the column address and auto pre-charge bit (A10) for READ/WRITE commands, to select one location out of the memory array in the respective bank. A10 sampled during a
 
 PRECHARGE command determines whether the PRECHARGE applies to one bank (A10 LOW, bank selected by BA[2:0]) or all banks (A10 HIGH). The address inputs also provide the op-code during a LOAD MODE command. Address inputs are referenced to VREFCA. A12/BC#: When enabled in the mode register (MR), A12 is sampled during READ and WRITE commands to determine whether burst chop (on-the-fly) will be performed (HIGH = BL8 or no burst chop, LOW = BC4 burst chop).
 
-'''''Bank Address Lines:''''' BA[2:0] define the bank to which an ACTIVATE, READ, WRITE, or PRECHARGE command is being applied. BA[2:0] define which mode register (MR0, MR1, MR2, or MR3) is loaded during the LOAD MODE command. BA[2:0] are referenced to VREFCA.
+''Bank Address Lines:'' BA[2:0] define the bank to which an ACTIVATE, READ, WRITE, or PRECHARGE command is being applied. BA[2:0] define which mode register (MR0, MR1, MR2, or MR3) is loaded during the LOAD MODE command. BA[2:0] are referenced to VREFCA.
 
-'''''CK and CK# Lines:''''' are differential clock inputs. All address and control input signals are sampled on the crossing of the positive edge of CK and the negative edge of CK#. Output data strobe (DQS, DQS#) is referenced to the crossings of CK and CK#.
+''CK and CK# Lines:'' are differential clock inputs. All address and control input signals are sampled on the crossing of the positive edge of CK and the negative edge of CK#. Output data strobe (DQS, DQS#) is referenced to the crossings of CK and CK#.
 
-'''''Clock Enable Line:''''' CKE enables (registered HIGH) and disables (registered LOW) internal circuitry and clocks on the DRAM. The specific circuitry that is enabled/disabled is dependent upon the DDR3 SDRAM configuration and operating mode. Taking CKE LOW provides PRECHARGE power-down and SELF REFRESH operations (all banks idle) or active power-down (row active in any bank). CKE is synchronous for powerdown entry and exit and for self refresh entry. CKE is asynchronous for self refresh exit. Input buffers (excluding CK, CK#, CKE, RESET#, and ODT) are disabled during powerdown. Input buffers (excluding CKE and RESET#) are disabled during SELF REFRESH. CKE is referenced to VREFCA.
+''Clock Enable Line:'' CKE enables (registered HIGH) and disables (registered LOW) internal circuitry and clocks on the DRAM. The specific circuitry that is enabled/disabled is dependent upon the DDR3 SDRAM configuration and operating mode. Taking CKE LOW provides PRECHARGE power-down and SELF REFRESH operations (all banks idle) or active power-down (row active in any bank). CKE is synchronous for powerdown entry and exit and for self refresh entry. CKE is asynchronous for self refresh exit. Input buffers (excluding CK, CK#, CKE, RESET#, and ODT) are disabled during powerdown. Input buffers (excluding CKE and RESET#) are disabled during SELF REFRESH. CKE is referenced to VREFCA.
 
-[[media/image46.png|566x525px]]
+[[File:media/image46.png|566x525px]]
 
 ====== Figure 32. DDR3L Memory Design  ======
 
-'''''Chip Select Line:''''' CS# enables (registered LOW) and disables (registered HIGH) the command decoder. All commands are masked when CS# is registered HIGH. CS# provides for external rank selection on systems with multiple ranks. CS# is considered part of the command code. CS# is referenced to VREFCA.
+''Chip Select Line:'' CS# enables (registered LOW) and disables (registered HIGH) the command decoder. All commands are masked when CS# is registered HIGH. CS# provides for external rank selection on systems with multiple ranks. CS# is considered part of the command code. CS# is referenced to VREFCA.
 
-'''''Input Data Mask Line:''''' DM is an input mask signal for write data. Input data is masked when DM is sampled HIGH along with the input data during a write access. Although the DM ball is input-only, the DM loading is designed to match that of the DQ and DQS balls. DM is referenced to VREFDQ.
+''Input Data Mask Line:'' DM is an input mask signal for write data. Input data is masked when DM is sampled HIGH along with the input data during a write access. Although the DM ball is input-only, the DM loading is designed to match that of the DQ and DQS balls. DM is referenced to VREFDQ.
 
-'''''On-die Termination Line:''''' ODT enables (registered HIGH) and disables (registered LOW) termination resistance internal to the DDR3L SDRAM. When enabled in normal operation, ODT is only applied to each of the following balls: DQ[7:0], DQS, DQS#, and DM for the x8; DQ[3:0], DQS, DQS#, and DM for the x4. The ODT input is ignored if disabled via the LOAD MODE command. ODT is referenced to VREFCA.
+''On-die Termination Line:'' ODT enables (registered HIGH) and disables (registered LOW) termination resistance internal to the DDR3L SDRAM. When enabled in normal operation, ODT is only applied to each of the following balls: DQ[7:0], DQS, DQS#, and DM for the x8; DQ[3:0], DQS, DQS#, and DM for the x4. The ODT input is ignored if disabled via the LOAD MODE command. ODT is referenced to VREFCA.
 
 ==== 6.2.8 Power Rails  ====
 
-The '''DDR3L''' memory device and the DDR3 rails on the processor are supplied by the '''TPS65217C'''. Default voltage is 1.5V but can be scaled down to 1.35V if desired.
+The '''DDR3L''' memory device and the DDR3 rails on the processor are supplied by the'''TPS65217C'''. Default voltage is 1.5V but can be scaled down to 1.35V if desired.
 
 ==== 6.2.9 VREF  ====
 
-The '''VREF''' signal is generated from a voltage divider on the '''VDDS_DDR''' rail that powers the processor DDR rail and the DDR3L device itself. '''Figure 33''' below shows the configuration of this signal and the connection to the DDR3L memory device and the processor.
+The '''VREF''' signal is generated from a voltage divider on the'''VDDS_DDR''' rail that powers the processor DDR rail and the DDR3L device itself. '''Figure 33''' below shows the configuration of this signal and the connection to the DDR3L memory device and the processor.
 
-[[media/image47.jpg|376x269px]]
+[[File:media/image47.jpg|376x269px]]
 
-'''Figure 33. DDR3L VREF Design '''
+'''Figure 33. DDR3L VREF Design'''
 
 === 6.3 4GB eMMC Memory  ===
 
@@ -1393,17 +1393,17 @@ The device runs at 3.3V both internally and the external I/O rails. The VCCI is 
 
 Pullup resistors are used to increase the rise time on the signals to compensate for any capacitance on the board.
 
-[[media/image48.png|542x224px]]
+[[File:media/image48.png|542x224px]]
 
-'''Figure 34. eMMC Memory Design '''
+'''Figure 34. eMMC Memory Design'''
 
 The pins used by the eMMC1 in the boot mode are listed below in '''Table 6'''.
 
 ======  Table 6. eMMC Boot Pins  ======
 
-[[media/image49.png|528x112px]]
+[[File:media/image49.png|528x112px]]
 
-For eMMC devices the ROM will only support raw mode. The ROM Code reads out raw sectors from image or the booting file within the file system and boots from it. In raw mode the booting image can be located at one of the four consecutive locations in the main area: offset 0x0 / 0x20000 (128 KB) / 0x40000 (256 KB) / 0x60000 (384 KB). For this reason, a booting image shall not exceed 128KB in size. However it is possible to flash a device with an image greater than 128KB starting at one of the aforementioned locations. Therefore the ROM Code does not check the image size. The only drawback is that the image will cross the subsequent image boundary. The raw mode is detected by reading sectors #0, #256, #512, #768. The content of these sectors is then verified for presence of a TOC structure. In the case of a '''GP Device''', a Configuration Header (CH) '''must''' be located in the first sector followed by a '''GP header'''. The CH might be void (only containing a CHSETTINGS item for which the Valid field is zero).
+For eMMC devices the ROM will only support raw mode. The ROM Code reads out raw sectors from image or the booting file within the file system and boots from it. In raw mode the booting image can be located at one of the four consecutive locations in the main area: offset 0x0 / 0x20000 (128 KB) / 0x40000 (256 KB) / 0x60000 (384 KB). For this reason, a booting image shall not exceed 128KB in size. However it is possible to flash a device with an image greater than 128KB starting at one of the aforementioned locations. Therefore the ROM Code does not check the image size. The only drawback is that the image will cross the subsequent image boundary. The raw mode is detected by reading sectors #0, #256, #512, #768. The content of these sectors is then verified for presence of a TOC structure. In the case of a '''GP Device''', a Configuration Header (CH)'''must''' be located in the first sector followed by a '''GP header'''. The CH might be void (only containing a CHSETTINGS item for which the Valid field is zero).
 
 The ROM only supports the 4-bit mode. After the initial boot, the switch can be made to 8-bit mode for increasing the overall performance of the eMMC interface.
 
@@ -1414,32 +1414,32 @@ The BeagleBone is equipped with a single 32Kbit(4KB) 24LC32AT-I/OT EEPROM to all
 ======  Table 7. EEPROM Contents  ======
 
 {|
-! '''Name '''
+! '''Name'''
 !
-'''Size (bytes) '''
-! '''Contents '''
+'''Size (bytes)'''
+! '''Contents'''
 |-
-| '''Header '''
-| '''4 '''
-| '''0xAA, 0x55, 0x33, EE '''
+| '''Header'''
+| '''4'''
+| '''0xAA, 0x55, 0x33, EE'''
 |-
-| '''Board Name '''
-| '''8 '''
-| '''Name for board in ASCII: A335BNLT '''
+| '''Board Name'''
+| '''8'''
+| '''Name for board in ASCII: A335BNLT'''
 |-
-| '''Version '''
-| '''4 '''
+| '''Version'''
+| '''4'''
 |
-'''Hardware version code for board in ASCII: '''
+'''Hardware version code for board in ASCII:'''
 <br>
 '''00A3 for Rev A3, 00A4 for Rev A4, 00A5 for Rev A5,'''
 <br>
 '''00A6 for Rev A6,00B0 for Rev B, and 00C0 for Rev C.'''
 |-
-| '''Serial Number '''
-| '''12 '''
+| '''Serial Number'''
+| '''12'''
 |
-'''Serial number of the board. This is a 12 character string which is: '''
+'''Serial number of the board. This is a 12 character string which is:'''
 <br>
 '''WWYY4P16nnnn'''
 <br>
@@ -1449,33 +1449,33 @@ The BeagleBone is equipped with a single 32Kbit(4KB) 24LC32AT-I/OT EEPROM to all
 <br>
 '''BBBK = BeagleBone Black nnnn = incrementing board number'''
 |-
-| '''Configuration Option '''
-| '''32 '''
+| '''Configuration Option'''
+| '''32'''
 |
-'''Codes to show the configuration setup on this board. '''
+'''Codes to show the configuration setup on this board.'''
 <br>
-'''All FF '''
+'''All FF'''
 |-
-| '''RSVD '''
-| '''6 '''
-| '''FF FF FF FF FF FF '''
+| '''RSVD'''
+| '''6'''
+| '''FF FF FF FF FF FF'''
 |-
-| '''RSVD '''
-| '''6 '''
-| '''FF FF FF FF FF FF '''
+| '''RSVD'''
+| '''6'''
+| '''FF FF FF FF FF FF'''
 |-
-| '''RSVD '''
-| '''6 '''
-| '''FF FF FF FF FF FF '''
+| '''RSVD'''
+| '''6'''
+| '''FF FF FF FF FF FF'''
 |-
-| '''Available '''
-| '''4018 '''
-| '''Available space for other non-volatile codes/data '''
+| '''Available'''
+| '''4018'''
+| '''Available space for other non-volatile codes/data'''
 |}
 
 '''Figure 35''' shows the new design on the EEPROM interface'''.'''
 
-[[media/image50.png|473x194px]]
+[[File:media/image50.png|473x194px]]
 
 ====== Figure 35. EEPROM Design Rev A5  ======
 
@@ -1491,7 +1491,7 @@ The microSD connector on the board will support a microSD card that can be used 
 
 '''Figure 36''' below is the design of the microSD interface on the board.
 
-[[media/image51.png|550x216px]]
+[[File:media/image51.png|550x216px]]
 
 ======= Figure 36. microSD Design  =======
 
@@ -1501,7 +1501,7 @@ The '''MMC0_CLK''' signal clocks the data in and out of the microSD card.
 
 The '''MMCO_CMD''' signal indicates that a command versus data is being sent.
 
-There is no separate card detect pin in the microSD specification. It uses '''MMCO_DAT3''' for that function. However, most microSD connectors still supply a CD function on the connectors. In the BeagleBone Black design, this pin is connected to the '''MMC0_SDCD''' pin for use by the processor. You can also change the pin to '''GPIO0_6''', which is able to wake up the processor from a sleep mode when an microSD card is inserted into the connector.
+There is no separate card detect pin in the microSD specification. It uses '''MMCO_DAT3''' for that function. However, most microSD connectors still supply a CD function on the connectors. In the BeagleBone Black design, this pin is connected to the'''MMC0_SDCD''' pin for use by the processor. You can also change the pin to '''GPIO0_6''', which is able to wake up the processor from a sleep mode when an microSD card is inserted into the connector.
 
 Pullup resistors are provided on the signals to increase the rise times of the signals to overcome PCB capacitance.
 
@@ -1511,7 +1511,7 @@ Power is provided from the '''VDD_3V3B''' rail and a 10uF capacitor is provided 
 
 There are four user LEDs on the BeagleBone Black. These are connected to GPIO pins on the processor. '''Figure 37''' shows the interfaces for the user LEDs.
 
-[[media/image52.png|570x290px]]
+[[File:media/image52.png|570x290px]]
 
 ======= Figure 37. User LEDs  =======
 
@@ -1522,9 +1522,9 @@ Resistors R71-R74 were changed to 4.75K on the revision A5B and later boards.
 =======  Table 8. User LED Control Signals/Pins  =======
 
 {|
-! '''LED '''
-! '''GPIO SIGNAL '''
-! '''PROC PIN '''
+! '''LED'''
+! '''GPIO SIGNAL'''
+! '''PROC PIN'''
 |-
 | USR0
 |
@@ -1559,7 +1559,7 @@ In most applications, including those that use the provided demo distributions a
 
 '''Figure 38''' shows the circuitry that is involved in the boot configuration process. On power up, these pins are read by the processor to determine the boot order. S2 is used to change the level of one bit from HI to LO which changes the boot order.
 
-[[media/image53.png|448x367px]]
+[[File:media/image53.png|448x367px]]
 
 ======= Figure 38. Processor Boot Configuration Design  =======
 
@@ -1569,7 +1569,7 @@ It is possible to override these setting via the expansion headers. But be caref
 
 Based on the selected option found in '''Figure 39''' below, each of the boot sequences for each of the two settings is shown.
 
-[[media/image54.jpg|601x130px]]
+[[File:media/image54.jpg|601x130px]]
 
 ======= Figure 39. Processor Boot Configuration  =======
 
@@ -1585,7 +1585,7 @@ The BeagleBone Black is equipped with a 10/100 Ethernet interface. It uses the s
 
 '''Figure 40''' shows the connections between the processor and the PHY. The interface is in the MII mode of operation.
 
-[[media/image55.png|448x312px]]
+[[File:media/image55.png|448x312px]]
 
 ======= Figure 40. Ethernet Processor Interface  =======
 
@@ -1595,7 +1595,7 @@ This is the same interface as is used on the BeagleBone. No changes were made in
 
 The off board side of the PHY connections are shown in '''Figure 41''' below.
 
-[[media/image56.png|570x347px]]
+[[File:media/image56.png|570x347px]]
 
 ======= Figure 41. Ethernet Connector Interface  =======
 
@@ -1603,15 +1603,15 @@ This is the same interface as is used on the BeagleBone. No changes were made in
 
 ==== 6.9.3 Ethernet PHY Power, Reset, and Clocks  ====
 
-'''Figure 42''' shows the power, reset, and lock connections to the '''LAN8710A''' PHY. Each of these areas is discussed in more detail in the following sections.
+'''Figure 42''' shows the power, reset, and lock connections to the'''LAN8710A''' PHY. Each of these areas is discussed in more detail in the following sections.
 
-[[media/image57.png|570x367px]]
+[[File:media/image57.png|570x367px]]
 
 ======= Figure 42. Ethernet PHY, Power, Reset, and Clocks  =======
 
 ========  ''6.9.3.1 VDD_3V3B Rail '' ========
 
-The VDD_3V3B rail is the main power rail for the '''LAN8710A'''. It originates at the VD_3V3B regulator and is the primary rail that supports all of the peripherals on the board. This rail also supplies the VDDIO rails which set the voltage levels for all of the I/O signals between the processor and the '''LAN8710A'''.
+The VDD_3V3B rail is the main power rail for the '''LAN8710A'''. It originates at the VD_3V3B regulator and is the primary rail that supports all of the peripherals on the board. This rail also supplies the VDDIO rails which set the voltage levels for all of the I/O signals between the processor and the'''LAN8710A'''.
 
 ========  ''6.9.3.2 VDD_PHYA Rail '' ========
 
@@ -1633,7 +1633,7 @@ A crystal is used to create the clock for the LAN8710A. The processor uses the '
 
 There are mode pins on the LAN8710A that sets the operational mode for the PHY when coming out of reset. These signals are also used to communicate between the processor and the LAN8710A. As a result, these signals can be driven by the processor which can cause the PHY not to be initialized correctly. To ensure that this does not happen, three low value pull up resistors are used. '''Figure 43''' below shows the three mode pin resistors.
 
-'''Figure 43. Ethernet PHY Mode Pins '''
+'''Figure 43. Ethernet PHY Mode Pins'''
 
 This will set the mode to be 111, which enables all modes and enables auto-negotiation.
 
@@ -1736,19 +1736,19 @@ This device provides additional embedded features like CEC (Consumer Electronic 
 
 ==== 6.10.3 HDMI Video Processor Interface  ====
 
-The '''Figure 44''' shows the connections between the processor and the HDMI framer device. There are 16 bits of display data, 5-6-5 that is used to drive the framer. The reason for 16 bits is that allows for compatibility with display and LCD capes already available on the original BeagleBone. The unused bits on the '''TDA19988''' are tied low. In addition to the data signals are the VSYNC, HSYNC, DE, and PCLK signals that round out the video interface from the processor.
+The '''Figure 44''' shows the connections between the processor and the HDMI framer device. There are 16 bits of display data, 5-6-5 that is used to drive the framer. The reason for 16 bits is that allows for compatibility with display and LCD capes already available on the original BeagleBone. The unused bits on the'''TDA19988''' are tied low. In addition to the data signals are the VSYNC, HSYNC, DE, and PCLK signals that round out the video interface from the processor.
 
-[[media/image58.png|449x481px]]
+[[File:media/image58.png|449x481px]]
 
 ======= Figure 44. HDMI Framer Processor Interface  =======
 
 ==== 6.10.4 HDMI Control Processor Interface  ====
 
-In order to use the '''TDA19988''', the processor needs to setup the device. This is done via the I2C interface between the processor and the '''TDA19988'''. There are two signals on the '''TDA19988''' that could be used to set the address of the '''TDA19988'''. In this design they are both tied low. The I2C interface supports both 400kHz and 100KhZ operation. '''Table 10''' shows the I2C address.
+In order to use the '''TDA19988''', the processor needs to setup the device. This is done via the I2C interface between the processor and the'''TDA19988'''. There are two signals on the '''TDA19988''' that could be used to set the address of the '''TDA19988'''. In this design they are both tied low. The I2C interface supports both 400kHz and 100KhZ operation. '''Table 10''' shows the I2C address.
 
 =======  Table 10. TDA19988 I2C Address  =======
 
-[[media/image59.png|572x72px]]
+[[File:media/image59.png|572x72px]]
 
 ==== 6.10.5 Interrupt Signal  ====
 
@@ -1756,23 +1756,23 @@ There is a HDMI_INT signal that connects from the TDA19988 to the processor. Thi
 
 ==== 6.10.6 Audio Interface  ====
 
-There is an I2S audio interface between the processor and the '''TDA19988'''. Stereo audio can be transported over the HDMI interface to an audio equipped display. In order to create the required clock frequencies, and external 24.576MHz oscillator, '''Y4''', is used. From this clock, the processor generates the required clock frequencies for the '''TDA19988'''.
+There is an I2S audio interface between the processor and the '''TDA19988'''. Stereo audio can be transported over the HDMI interface to an audio equipped display. In order to create the required clock frequencies, and external 24.576MHz oscillator,'''Y4''', is used. From this clock, the processor generates the required clock frequencies for the '''TDA19988'''.
 
-There are three signals used to pass data from the processor to the '''TDA19988'''. SCLK is the serial clock. SPI1_CS0 is the data pin to the '''TDA199888'''. SPI1_D0 is the word sync pin. These signals are configured as I2S interfaces.
+There are three signals used to pass data from the processor to the '''TDA19988'''. SCLK is the serial clock. SPI1_CS0 is the data pin to the'''TDA199888'''. SPI1_D0 is the word sync pin. These signals are configured as I2S interfaces.
 
 Audio is limited to CEA supported resolutions. LCD panels only activate the audio in CEA modes. This is a function of the specification and is not something that can be fixed on the board via a hardware change or a software change.
 
-In order to create the correct clock frequencies, we had to add an external '''24.576MHZ''' oscillator. Unfortunately this had to be input into the processor using the pin previously used for '''GPIO3_21'''. In order to keep GPIO3_21 functionality, we provided a way to disable the oscillator if the need was there to use the pin on the expansion header. '''Figure 45''' shows the oscillator circuitry.
+In order to create the correct clock frequencies, we had to add an external '''24.576MHZ''' oscillator. Unfortunately this had to be input into the processor using the pin previously used for'''GPIO3_21'''. In order to keep GPIO3_21 functionality, we provided a way to disable the oscillator if the need was there to use the pin on the expansion header. '''Figure 45''' shows the oscillator circuitry.
 
-[[media/image60.png|575x169px]]
+[[File:media/image60.png|575x169px]]
 
 ======= Figure 45. 24.576MHZ Oscillator  =======
 
 ==== 6.10.7 Power Connections  ====
 
-'''Figure 46''' shows the power connections to the '''TDA19988''' device. All voltage rails for the device are at 1.8V. A filter is provided to minimize any noise from the 1.8V rail getting back into the device.
+'''Figure 46''' shows the power connections to the'''TDA19988''' device. All voltage rails for the device are at 1.8V. A filter is provided to minimize any noise from the 1.8V rail getting back into the device.
 
-[[media/image64.png|550x315px]]
+[[File:media/image64.png|550x315px]]
 
 ======= Figure 46. HDMI Power Connections  =======
 
@@ -1782,7 +1782,7 @@ All of the interfaces between the processor and the '''TDA19988''' are 3.3V tole
 
 '''Figure 47''' shows the design of the interface between the HDMI Framer and the connector.
 
-[[media/image65.png|521x430px]]
+[[File:media/image65.png|521x430px]]
 
 ======= Figure 47. Connector Interface Circuitry  =======
 
@@ -1792,11 +1792,11 @@ The connector for the HDMI interface is a microHDMI. It should be noted that thi
 
 The board is equipped with a single USB host interface accessible from a single USB Type A female connector. '''Figure 48''' is the design of the USB Host circuitry.
 
-[[media/image66.png|570x205px]]
+[[File:media/image66.png|570x205px]]
 
 ==== 6.11.1 Power Switch  ====
 
-'''U8''' is a switch that allows the power to the connector to be turned on or off by the processor. It also has an over current detection that can alert the processor if the current gets too high via the '''USB1_OC''' signal. The power is controlled by the '''USB1_DRVBUS''' signal from the processor.
+'''U8''' is a switch that allows the power to the connector to be turned on or off by the processor. It also has an over current detection that can alert the processor if the current gets too high via the'''USB1_OC''' signal. The power is controlled by the '''USB1_DRVBUS''' signal from the processor.
 
 ==== 6.11.2 ESD Protection  ====
 
@@ -1804,7 +1804,7 @@ The board is equipped with a single USB host interface accessible from a single 
 
 ==== 6.11.3 Filter Options  ====
 
-'''FB7''' and '''FB8''' were added to assist in passing the FCC emissions test. The '''USB1_VBUS''' signal is used by the processor to detect that the 5V is present on the connector. '''FB7''' is populated and '''FB8''' is replaced with a .1 ohm resistor.
+'''FB7''' and'''FB8''' were added to assist in passing the FCC emissions test. The '''USB1_VBUS''' signal is used by the processor to detect that the 5V is present on the connector. '''FB7''' is populated and '''FB8''' is replaced with a .1 ohm resistor.
 
 === 6.12 PRU-ICSS  ===
 
@@ -1834,7 +1834,7 @@ Two independent programmable real-time (PRU) cores:
 
 '''Figure 49''' is a high level block diagram of the PRU-ICSS.
 
-[[media/image67.png|427x275px]]
+[[File:media/image67.png|427x275px]]
 
 ======= Figure 49. PRU-ICSS Block Diagram  =======
 
@@ -1858,11 +1858,11 @@ PRU1
 {|
 !
 !
-'''PIN '''
+'''PIN'''
 !
-'''PROC '''
+'''PROC'''
 !
-'''NAME '''
+'''NAME'''
 !
 !
 !
@@ -1874,7 +1874,7 @@ PRU1
 GPIO1_13
 |
 |
-'''pr1_pru0_pru_r30_15 (Output) '''
+'''pr1_pru0_pru_r30_15 (Output)'''
 |
 |-
 |
@@ -1884,7 +1884,7 @@ GPIO1_13
 GPIO1_12
 |
 |
-'''pr1_pru0_pru_r30_14 (Output) '''
+'''pr1_pru0_pru_r30_14 (Output)'''
 | 
 |-
 | 
@@ -1893,7 +1893,7 @@ GPIO1_12
 |
 GPIO1_15
 | 
-| '''pr1_pru0_pru_r31_15 (Input) '''
+| '''pr1_pru0_pru_r31_15 (Input)'''
 | 
 |-
 | 
@@ -1902,7 +1902,7 @@ GPIO1_15
 |
 GPIO1_14
 | 
-| '''pr1_pru0_pru_r31_14 (Input) '''
+| '''pr1_pru0_pru_r31_14 (Input)'''
 |
 <br>
 |-
@@ -2156,7 +2156,7 @@ pr1_uart0_cts_n
 |
 UART1_TXD
 | pr1_uart0_txd
-| '''pr1_pru0_pru_r31_16 (Input) '''
+| '''pr1_pru0_pru_r31_16 (Input)'''
 |
 <br>
 |-
@@ -2166,8 +2166,8 @@ UART1_TXD
 <br>
 | A14
 | GPIO3_21<ref name="gpio3_21">GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.</ref>
-| '''pr1_pru0_pru_r30_5 (Output) '''
-| '''pr1_pru0_pru_r31_5((Input) '''
+| '''pr1_pru0_pru_r30_5 (Output)'''
+| '''pr1_pru0_pru_r31_5((Input)'''
 |
 <br>
 |-
@@ -2177,8 +2177,8 @@ UART1_TXD
 | D16
 |
 UART1_RXD
-| pr1_uart0_rxd '''pr1_pru0_pru_r30_7 (Output) '''
-| pr1_pru1_pru_r31_16 '''pr1_pru0_pru_r31_7 (Input) '''
+| pr1_uart0_rxd '''pr1_pru0_pru_r30_7 (Output)'''
+| pr1_pru1_pru_r31_16 '''pr1_pru0_pru_r31_7 (Input)'''
 |
 <br>
 |-
@@ -2201,8 +2201,8 @@ UART1_RXD
 | SPI1_CS0
 | eCAP2_in_PWM2_out
 |
-'''pr1_pru0_pru_r30_3 (Output) '''
-| '''pr1_pru0_pru_r31_3 (Input) '''
+'''pr1_pru0_pru_r30_3 (Output)'''
+| '''pr1_pru0_pru_r31_3 (Input)'''
 |-
 |
 <br>
@@ -2210,8 +2210,8 @@ UART1_RXD
 | B13
 | SPI1_D0
 |
-'''pr1_pru0_pru_r30_1 (Output) '''
-| '''pr1_pru0_pru_r31_1 (Input) '''
+'''pr1_pru0_pru_r30_1 (Output)'''
+| '''pr1_pru0_pru_r31_1 (Input)'''
 |
 <br>
 |-
@@ -2221,8 +2221,8 @@ UART1_RXD
 | D12
 | SPI1_D1
 |
-'''pr1_pru0_pru_r30_2 (Output) '''
-| '''pr1_pru0_pru_r31_2 (Input) '''
+'''pr1_pru0_pru_r30_2 (Output)'''
+| '''pr1_pru0_pru_r31_2 (Input)'''
 |
 <br>
 |-
@@ -2232,29 +2232,29 @@ UART1_RXD
 | A13
 | SPI1_SCLK
 |
-'''pr1_pru0_pru_r30_0 (Output) '''
-| '''pr1_pru0_pru_r31_0 (Input) '''
+'''pr1_pru0_pru_r30_0 (Output)'''
+| '''pr1_pru0_pru_r31_0 (Input)'''
 |
 <br>
 |}
 
-= '''7.0 Connectors ''' =
+= '''7.0 Connectors''' =
 
 This section describes each of the connectors on the board.
 
 === 7.1 Expansion Connectors  ===
 
-The expansion interface on the board is comprised of two 46 pin connectors. All signals on the expansion headers are '''''3.3V''''' unless otherwise indicated.
+The expansion interface on the board is comprised of two 46 pin connectors. All signals on the expansion headers are ''3.3V'' unless otherwise indicated.
 
-'''''NOTE: Do not connect 5V logic level signals to these pins or the board will be'' ''damaged.'' '''
+''NOTE: Do not connect 5V logic level signals to these pins or the board will be'' ''damaged.'' '''
 
-'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
+'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.'''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.'''
 
 '''Figure 50''' shows the location of the expansion connectors.
 
-[[media/image68.jpg|286x394px]]
+[[File:media/image68.jpg|286x394px]]
 
 ====== Figure 50. Expansion Connector Location  ======
 
@@ -2262,7 +2262,7 @@ The location and spacing of the expansion headers are the same as on the origina
 
 ==== 7.1.1 Connector P8  ====
 
-'''Table 12''' shows the pinout of the '''P8''' expansion header. Other signals can be connected to this connector based on setting the pin mux on the processor, but this is the default settings on power up. The SW is responsible for setting the default function of each pin. There are some signals that have not been listed here. Refer to the processor documentation for more information on these pins and detailed descriptions of all of the pins listed. In some cases there may not be enough signals to complete a group of signals that may be required to implement a total interface.
+'''Table 12''' shows the pinout of the'''P8''' expansion header. Other signals can be connected to this connector based on setting the pin mux on the processor, but this is the default settings on power up. The SW is responsible for setting the default function of each pin. There are some signals that have not been listed here. Refer to the processor documentation for more information on these pins and detailed descriptions of all of the pins listed. In some cases there may not be enough signals to complete a group of signals that may be required to implement a total interface.
 
 The '''PROC''' column is the pin number on the processor.
 
@@ -2270,21 +2270,21 @@ The '''PIN''' column is the pin number on the expansion header.
 
 The '''MODE''' columns are the mode setting for each pin. Setting each mode to align with the mode column will give that function on that pin.
 
-'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
+'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.'''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.'''
 
-'''Table 12. Expansion Header P8 Pinout '''
+'''Table 12. Expansion Header P8 Pinout'''
 
 {|
-! '''PIN '''
-! '''PROC '''
-! '''NAME '''
-! '''MODE0 '''
-! '''MODE1 '''
-! '''MODE2 '''
-! '''MODE3 '''
-! '''MODE4 '''
+! '''PIN'''
+! '''PROC'''
+! '''NAME'''
+! '''MODE0'''
+! '''MODE1'''
+! '''MODE2'''
+! '''MODE3'''
+! '''MODE4'''
 |-
 | 1,2
 | 
@@ -2689,7 +2689,7 @@ The '''MODE''' columns are the mode setting for each pin. Setting each mode to a
 
 ==== 7.1.2 Connector P9  ====
 
-'''Table 13''' lists the signals on connector '''P9'''. Other signals can be connected to this connector based on setting the pin mux on the processor, but this is the default settings on power up.
+'''Table 13''' lists the signals on connector'''P9'''. Other signals can be connected to this connector based on setting the pin mux on the processor, but this is the default settings on power up.
 
 There are some signals that have not been listed here. Refer to the processor documentation for more information on these pins and detailed descriptions of all of the pins listed. In some cases there may not be enough signals to complete a group of signals that may be required to implement a total interface.
 
@@ -2705,23 +2705,23 @@ In the table are the following notations:
 
 '''PWR_BUT''' is a 5V level as pulled up internally by the TPS65217C. It is activated by pulling the signal to GND.
 
-'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
+'''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.'''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.'''
 
-'''Table 13. Expansion Header P9 Pinout '''
+'''Table 13. Expansion Header P9 Pinout'''
 
 {|
-! '''PIN '''
-! '''PROC '''
-! '''NAME '''
-! '''MODE0 '''
-! '''MODE1 '''
-! '''MODE2 '''
-! '''MODE3 '''
-! '''MODE4 '''
-! '''MODE5 '''
-! '''MODE6 '''
+! '''PIN'''
+! '''PROC'''
+! '''NAME'''
+! '''MODE0'''
+! '''MODE1'''
+! '''MODE2'''
+! '''MODE3'''
+! '''MODE4'''
+! '''MODE5'''
+! '''MODE6'''
 |-
 | 1,2
 |
@@ -3098,7 +3098,7 @@ ehrpwm0_tripzone
 
 The DC power jack is located next to the RJ45 Ethernet connector as shown in '''Figure 51'''. This uses the same power connector as is used on the original BeagleBone. The connector has a 2.1mm diameter center post (5VDC) and a 5.5mm diameter outer dimension on the barrel (GND).
 
-[[media/image69.jpg|579x411px]]
+[[File:media/image69.jpg|579x411px]]
 
 ====== Figure 51. 5VDC Power Jack  ======
 
@@ -3108,7 +3108,7 @@ The board requires a regulated 5VDC +/-.25V supply at 1A. A higher current ratin
 
 The USB Client connector is accessible on the bottom side of the board under the row of four LEDs as shown in '''Figure 52'''. It uses a 5 pin miniUSB cable, the same as is used on the original BeagleBone. The cable is provided with the board. The cable can also be used to power the board.
 
-[[media/image71.jpg|633x454px]]
+[[File:media/image71.jpg|633x454px]]
 
 This port is a USB Client only interface and is intended for connection to a PC.
 
@@ -3116,7 +3116,7 @@ This port is a USB Client only interface and is intended for connection to a PC.
 
 There is a single USB Host connector on the board and is shown in '''Figure 53''' below.
 
-[[media/image71.jpg|593x387px]]
+[[File:media/image71.jpg|593x387px]]
 
 ====== Figure 53. USB Host Connector  ======
 
@@ -3126,13 +3126,13 @@ The port is USB 2.0 HS compatible and can supply up to 500mA of current. If more
 
 Each board has a debug serial interface that can be accessed by using a special serial cable that is plugged into the serial header as shown in '''Figure 54''' below.
 
-[[media/image71.jpg|527x351px]]
+[[File:media/image71.jpg|527x351px]]
 
 ====== Figure 54. Serial Debug Header  ======
 
 Two signals are provided, TX and RX on this connector. The levels on these signals are 3.3V. In order to access these signals, a FTDI USB to Serial cable is recommended as shown in '''Figure 55''' below.
 
-[[media/image73.jpg|428x162px]]
+[[File:media/image73.jpg|428x162px]]
 
 The cable can be purchased from several different places and must be the 3.3V version TTL-232R-3V3. Information on the cable itself can be found direct from FTDI at:
 
@@ -3157,46 +3157,46 @@ with the exception that only three pins are used on the board. The pin numbers a
 ! SIGNAL
 |-
 |
-'''1 '''
+'''1'''
 |
 Ground
 |-
 |
-'''4 '''
+'''4'''
 |
 Receive
 |-
 |
-'''5 '''
+'''5'''
 |
 Transmit
 |}
 
 '''Figure 56''' shows the pin location on the board.
 
-[[media/image75.jpg|373x374px]]
+[[File:media/image75.jpg|373x374px]]
 
-'''Figure 56. Serial Header '''
+'''Figure 56. Serial Header'''
 
 === 7.6 HDMI  ===
 
 Access to the HDMI interface is through the HDMI connector that is located on the bottom side of the board as shown in '''Figure 57''' below.
 
-[[media/image71.jpg|579x387px]]
+[[File:media/image71.jpg|579x387px]]
 
 ====== Figure 57. HDMI Connector  ======
 
 The connector is microHDMI connector. This was done due to the space limitations we had in finding a place to fit the connector. It requires a microHDMI to HDMI cable as shown in '''Figure 58''' below. The cable can be purchased from several different sources.
 
-[[media/image77.jpg|196x196px]]
+[[File:media/image77.jpg|196x196px]]
 
-'''Figure 58. HDMI Cable '''
+'''Figure 58. HDMI Cable'''
 
 === 7.7 microSD  ===
 
 A microSD connector is located on the back or bottom side of the board as shown in '''Figure 59''' below. The microSD card is not supplied with the board.
 
-[[media/image71.jpg|579x438px]]
+[[File:media/image71.jpg|579x438px]]
 
 ====== Figure 59. microSD Connector  ======
 
@@ -3208,9 +3208,9 @@ Do not pull the SD card out or you could damage the connector.
 
 The board comes with a single 10/100 Ethernet interface located next to the power jack as shown in '''Figure 60'''.
 
-[[media/image71.jpg|579x387px]]
+[[File:media/image71.jpg|579x387px]]
 
-'''Figure 60. Ethernet Connector '''
+'''Figure 60. Ethernet Connector'''
 
 The PHY supports AutoMDX which means either a straight or a swap cable can be used
 
@@ -3220,7 +3220,7 @@ A place for an optional 20 pin CTI JTAG header is provided on the board to facil
 
 If you need the JTAG connector you can solder it on yourself. No other components are needed. The connector is made by Samtec and the part number is FTR-110-03-G-D-06. You can purchase it from [http://www.digikey.com/ ''www.digikey.com''.]
 
-= '''8.0 Cape Board Support ''' =
+= '''8.0 Cape Board Support''' =
 
 The BeagleBone Black has the ability to accept up to four expansion boards or capes that can be stacked onto the expansion headers. The word cape comes from the shape of the board as it is fitted around the Ethernet connector on the main board. This notch acts as a key to ensure proper orientation of the cape.
 
@@ -3230,19 +3230,19 @@ This section is intended as a guideline for those wanting to create their own ca
 
 Over time, this specification will change and be updated, so please refer to the latest version of this manual prior to designing your own capes to get the latest information.
 
-'''DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN '''
+'''DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN'''
 
-'''POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
+'''POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.'''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.'''
 
-=== 8.1 BeagleBoneBlack Cape Compatibility  ===
+=== 8.1 BeagleBone Black Cape Compatibility  ===
 
 The main expansion headers are the same between the BeagleBone and BeagleBone Black. While the pins are the same, some of these pins are now used on the BeagleBone Black. The following sections discuss these pins.
 
 The Power Expansion header was removed from the BeagleBone Black and is not available.
 
-'''''''PAY VERY CLOSE ATTENTION TO THIS SECTION AND READ CAREFULLY!! '''''''
+''***PAY VERY CLOSE ATTENTION TO THIS SECTION AND READ CAREFULLY!!***''
 
 ==== 8.1.1 LCD Pins  ====
 
@@ -3251,11 +3251,11 @@ The LCD pins are used on the BeagleBone Black to drive the HDMI framer. These si
 ======  Table 15. P8 LCD Conflict Pins  ======
 
 {|
-! '''PIN '''
+! '''PIN'''
 !
-'''PROC '''
-! '''NAME '''
-! '''MODE0 '''
+'''PROC'''
+! '''NAME'''
+! '''MODE0'''
 |-
 |
 27
@@ -3394,7 +3394,7 @@ If you are using these pins for other functions, there are a few things to keep 
 * There are small filter caps on these signals which could also change the operation of these pins if used for other functions.
 * When used for other functions, the HDMI framer cannot be used.
 * There is no way to power off the framer as this would result in the framer being powered through these input pins which would not a be a good idea.
-* These pins are also the '''SYSBOOT''' pins. DO NOT drive them before the '''SYS_RESETN''' signal goes high. If you do, the board may not boot because you would be changing the boot order of the processor.
+* These pins are also the '''SYSBOOT''' pins. DO NOT drive them before the'''SYS_RESETN''' signal goes high. If you do, the board may not boot because you would be changing the boot order of the processor.
 
 In order to use these pins, the SW will need to reconfigure them to whatever function you need the pins to do. To keep power low, the HDMI framer should be put in a low power mode via the SW using the '''I2C0''' interface.
 
@@ -3410,11 +3410,11 @@ MODE2.
 
 {|
 !
-'''PIN '''
-! '''PROC '''
-! '''SIGNAL '''
+'''PIN'''
+! '''PROC'''
+! '''SIGNAL'''
 !
-'''MODE '''
+'''MODE'''
 |-
 |
 22
@@ -3493,7 +3493,7 @@ On power up, the eMMC is NOT reset. If you hold the Boot button down, this will 
 # Wipe the eMMC clean. This will cause the board to default to microSD boot. If you want to use the eMMC later, it can be reprogrammed.
 # You can also tie LCD_DATA2 low on the cape during boot. This will be the same as if you were holding the boot button. However, in order to prevent unforeseen issues, you need to gate this signal with RESET, when the data is sampled. After reset goes high, the signal should be removed from the pin.
 
-'''''BEFORE''''' the SW reinitializes the pins, it '''''MUST''''' put the eMMC in reset. This is done by taking eMMC_RSTn (GPIO1_20) LOW '''''''after''''''' the eMMC has been put into a mode to enable the reset line. This pin does not connect to the expansion header and is accessible only on the board.
+''BEFORE'' the SW reinitializes the pins, it ''MUST'' put the eMMC in reset. This is done by taking eMMC_RSTn (GPIO1_20) LOW ''**after**'' the eMMC has been put into a mode to enable the reset line. This pin does not connect to the expansion header and is accessible only on the board.
 
 '''DO NOT''' automatically drive any conflicting pins until the SW enables it. This puts the SW in control to ensure that the eMMC is in reset before the signals are used from the cape. You can use a GPIO pin for this. No, we will not designate a pin for this function. It will be determined on a cape by cape basis by the designer of the respective cape.
 
@@ -3505,7 +3505,7 @@ The address of the EEPROM will be set via either jumpers or a dipswitch on each 
 
 The EEPROM used is the same one as is used on the BeagleBone and the BeagleBone Black, a CAT24C256. The CAT24C256 is a 256 kb Serial CMOS EEPROM, internally organized as 32,768 words of 8 bits each. It features a 64-byte page write buffer and supports the Standard (100 kHz), Fast (400 kHz) and Fast-Plus (1 MHz) I2C protocol.
 
-[[media/image78.png|509x228px]]
+[[File:media/image78.png|509x228px]]
 
 ====== Figure 61. Expansion Board EEPROM Without Write Protect  ======
 
@@ -3517,7 +3517,7 @@ In order for each cape to have a unique address, a board ID scheme is used that 
 
 It is the responsibility of the user to set the proper address for each board and the position in the stack that the board occupies has nothing to do with which board gets first choice on the usage of the expansion bus signals. The process for making that determination and resolving conflicts is left up to the SW and, as of this moment in time, this method is a something of a mystery due to the new Device Tree methodology introduced in the 3.8 kernel.
 
-Address line A2 is always tied high. This sets the allowable address range for the expansion cards to '''0x54''' to '''0x57'''. All other I2C addresses can be used by the user in the design of their capes. But, these addresses must not be used other than for the board EEPROM information. This also allows for the inclusion of EEPROM devices on the cape if needed without interfering with this EEPROM. It requires that A2 be grounded on the EEPROM not used for cape identification.
+Address line A2 is always tied high. This sets the allowable address range for the expansion cards to '''0x54''' to'''0x57'''. All other I2C addresses can be used by the user in the design of their capes. But, these addresses must not be used other than for the board EEPROM information. This also allows for the inclusion of EEPROM devices on the cape if needed without interfering with this EEPROM. It requires that A2 be grounded on the EEPROM not used for cape identification.
 
 ==== 8.2.2 I2C Bus  ====
 
@@ -3537,7 +3537,7 @@ When not grounded, the pin is HI via pullup resistor R210 and therefore write pr
 
 VDD_3V3B
 
-[[media/image79.png|567x189px]]
+[[File:media/image79.png|567x189px]]
 
 ====== Figure 62. Expansion Board EEPROM Write Protect  ======
 
@@ -3548,143 +3548,147 @@ VDD_3V3B
 ======  Table 17. Expansion Board EEPROM  ======
 
 {|
-! '''Name '''
+! '''Name'''
 !
-'''Offset '''
-! '''Size (bytes) '''
-! '''Contents '''
+'''Offset'''
+! '''Size (bytes)'''
+! '''Contents'''
 |-
-| '''Header '''
-| '''0 '''
-| '''4 '''
-| '''0xAA, 0x55, 0x33, 0xEE '''
+| '''Header'''
+| '''0'''
+| '''4'''
+| '''0xAA, 0x55, 0x33, 0xEE'''
 |-
-| '''EEPROM Revision '''
-| '''4 '''
-| '''2 '''
-| '''Revision number of the overall format of this EEPROM in ASCII =A1 '''
+| '''EEPROM Revision'''
+| '''4'''
+| '''2'''
+| '''Revision number of the overall format of this EEPROM in ASCII =A1'''
 |-
-| '''Board Name '''
-| '''6 '''
-| '''32 '''
-| '''Name of board in ASCII so user can read it when the EEPROM is dumped. Up to developer of the board as to what they call the board.. '''
+| '''Board Name'''
+| '''6'''
+| '''32'''
+| '''Name of board in ASCII so user can read it when the EEPROM is dumped. Up to developer of the board as to what they call the board..'''
 |-
-| '''Version '''
-| '''38 '''
-| '''4 '''
+| '''Version'''
+| '''38'''
+| '''4'''
 |
-'''Hardware version code for board in ASCII. Version format is up to the developer. '''
-'''i.e. 02.1…00A1....10A0 '''
+'''Hardware version code for board in ASCII. Version format is up to the developer.'''
+'''i.e. 02.1…00A1....10A0'''
 |-
-| '''Manufacturer '''
-| '''42 '''
-| '''16 '''
-| '''ASCII name of the manufacturer. Company or individual’s name. '''
+| '''Manufacturer'''
+| '''42'''
+| '''16'''
+| '''ASCII name of the manufacturer. Company or individual’s name.'''
 |-
-| '''Part Number '''
-| '''58 '''
-| '''16 '''
-| '''ASCII Characters for the part number. Up to maker of the board. '''
+| '''Part Number'''
+| '''58'''
+| '''16'''
+| '''ASCII Characters for the part number. Up to maker of the board.'''
 |-
-| '''Number of Pins '''
-| '''74 '''
-| '''2 '''
-| '''Number of pins used by the daughter board including the power pins used. Decimal value of total pins 92 max, stored in HEX. '''
+| '''Number of Pins'''
+| '''74'''
+| '''2'''
+| '''Number of pins used by the daughter board including the power pins used. Decimal value of total pins 92 max, stored in HEX.'''
 |-
-| '''Serial Number '''
-| '''76 '''
-| '''12 '''
+| '''Serial Number'''
+| '''76'''
+| '''12'''
 |
-'''Serial number of the board. This is a 12 character string which is: '''
+'''Serial number of the board. This is a 12 character string which is:'''
 <br>
-'''WWYY&amp;&amp;&amp;&amp;nnnn '''
+'''WWYY&amp;&amp;&amp;&amp;nnnn'''
 <br>
-'''where: WW = 2 digit week of the year of production '''
+'''where: WW = 2 digit week of the year of production'''
 <br>
-'''YY = 2 digit year of production '''
+'''YY = 2 digit year of production'''
 <br>
-'''&amp;&amp;&amp;&amp;=Assembly code to let the manufacturer document the assembly number or product. A way to quickly tell from reading the serial number what the board is. Up to the developer to determine. '''
-'''nnnn = incrementing board number for that week of production '''
+'''&amp;&amp;&amp;&amp;=Assembly code to let the manufacturer document the assembly number or product. A way to quickly tell from reading the serial number what the board is. Up to the developer to determine.'''
+'''nnnn = incrementing board number for that week of production'''
 |-
-| '''Pin Usage '''
-| '''88 '''
-| '''148 '''
+| '''Pin Usage'''
+| '''88'''
+| '''148'''
 |
-'''''Two bytes'' for each configurable pins of the 74 pins on the expansion '''
+'''*Two bytes*''' '''for each configurable pins of the 74 pins on the expansion'''
 <br>
-'''connectors ''MSB'' ''LSB'' '''
+'''connectors''' '''*MSB LSB*'''
 <br>
-'''Bit order: 15 14 ……………1..0 '''
+'''Bit order: 15..14 ..... 1..0'''
 <br>
-'''Bit 15…………..Pin is used or not……..…...0=Unused by cape 1=Used by cape '''
+'''Bit 15....Pin is used or not...0=Unused by cape 1=Used by cape'''
 <br>
-'''Bit 14-13………Pin Direction…………...….1 0=Output 01=Input 11=BDIR '''
+'''Bit 14-13...Pin Direction.....1 0=Output 01=Input 11=BDIR'''
 <br>
-'''Bits 12-7………Reserved……………………should be all zeros '''
+'''Bits 12-7...Reserved........should be all zeros'''
 <br>
-'''Bit 6……….…..Slew Rate …………………..0=Fast 1=Slow '''
+'''Bit 6....Slew Rate .......0=Fast 1=Slow'''
 <br>
-'''Bit 5…….……..Rx Enable…………………..0=Disabled 1=Enabled '''
+'''Bit 5....Rx Enable.......0=Disabled 1=Enabled'''
 <br>
-'''Bit 4……….…..Pull Up/Dn Select…………..0=Pulldown 1=PullUp '''
+'''Bit 4....Pull Up/Dn Select....0=Pulldown 1=PullUp'''
 <br>
-'''Bit 3…………...Pull Up/DN enabled………..0=Enabled 1=Disabled '''
+'''Bit 3....Pull Up/DN enabled...0=Enabled 1=Disabled'''
 <br>
-'''Bits 2-0 ……….Mux Mode Selection………..Mode 0-7 '''
+'''Bits 2-0 ...Mux Mode Selection...Mode 0-7'''
 |-
-| '''VDD_3V3B Current '''
-| '''236 '''
-| '''2 '''
+| '''VDD_3V3B Current'''
+| '''236'''
+| '''2'''
 |
-'''Maximum current in milliamps. This is HEX value of the current in decimal '''
+'''Maximum current in milliamps. This is HEX value of the current in decimal'''
 <br>
-'''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
+'''1500mA=0x05 0xDC 325mA=0x01 0x45'''
 |-
-| '''VDD_5V Current '''
-| '''238 '''
-| '''2 '''
+| '''VDD_5V Current'''
+| '''238'''
+| '''2'''
 |
-'''Maximum current in milliamps. This is HEX value of the current in decimal '''
+'''Maximum current in milliamps. This is HEX value of the current in decimal'''
 <br>
-'''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
+'''1500mA=0x05 0xDC 325mA=0x01 0x45'''
 |-
-| '''SYS_5V Current '''
-| '''240 '''
-| '''2 '''
+| '''SYS_5V Current'''
+| '''240'''
+| '''2'''
 |
-'''Maximum current in milliamps. This is HEX value of the current in decimal '''
+'''Maximum current in milliamps. This is HEX value of the current in decimal'''
 <br>
-'''1500mA=0x05 0xDC 325mA=0x01 0x45 '''
+'''1500mA=0x05 0xDC 325mA=0x01 0x45'''
 |-
-| '''DC Supplied '''
-| '''242 '''
-| '''2 '''
+| '''DC Supplied'''
+| '''242'''
+| '''2'''
 |
-'''Indicates whether or not the board is supplying voltage on the VDD_5V rail and the current rating 000=No 1-0xFFFF is the current supplied storing the decimal '''
+'''Indicates whether or not the board is supplying voltage on the VDD_5V rail and the current rating 000=No 1-0xFFFF is the current supplied storing the decimal'''
 <br>
-'''equivalent in HEX format '''
+'''equivalent in HEX format'''
 |-
-| '''Available '''
-| '''244 '''
-| '''32543 '''
-| '''Available space for other non-volatile codes/data to be used as needed by the manufacturer or SW driver. Could also store presets for use by SW. '''
+| '''Available'''
+| '''244'''
+| '''32543'''
+| '''Available space for other non-volatile codes/data to be used as needed by the manufacturer or SW driver. Could also store presets for use by SW.'''
 |}
 
 ==== 8.2.5 Pin Usage  ====
 
-'''Table 18''' is the locations in the EEPROM to set the I/O pin usage for the cape. It contains the value to be written to the Pad Control Registers. Details on this can be found in section '''9.2.2''' of the '''AM3358 Technical Reference Manual''', The table is left blank as a convenience and can be printed out and used as a template for creating a custom setting for each cape. The 16 bit integers and all 16 bit fields are to be stored in Big Endian format.
+'''Table 18''' is the locations in the EEPROM to set the I/O pin usage for the cape. It contains the value to be written to the Pad Control Registers. Details on this can be found in section'''9.2.2''' of the '''AM3358 Technical Reference Manual''', The table is left blank as a convenience and can be printed out and used as a template for creating a custom setting for each cape. The 16 bit integers and all 16 bit fields are to be stored in Big Endian format.
 
-'''''Bit 15 PIN USAGE''''' is an indicator and should be a 1 if the pin is used or 0 if it is unused.
+'''**Bit 15 PIN USAGE**''' is an indicator and should be a 1 if the pin is used or 0 if it is unused.
 
-'''''Bits 14-7 RESERVED''''' is not to be used and left as 0.
+'''**Bits 14-7 RESERVED**''' is not to be used and left as 0.
 
-'''''Bit 6 SLEW CONTROL''''' 0=Fast 1=Slow '''''Bit 5 RX Enabled''''' 0=Disabled 1=Enabled '''''Bit 4 PU/PD''''' 0=Pulldown 1=Pullup.
+'''**Bit 6 SLEW CONTROL**''' 0=Fast 1=Slow
 
-'''''Bit 3 PULLUP/DN''''' 0=Pullup/pulldown enabled
+'''**Bit 5 RX Enabled**''' 0=Disabled 1=Enabled
+
+'''**Bit 4 PU/PD**''' 0=Pulldown 1=Pullup.
+
+'''**Bit 3 PULLUP/DN**''' 0=Pullup/pulldown enabled
 
 1= Pullup/pulldown disabled
 
-'''''Bit 2-0 MUX MODE SELECT''''' Mode 0-7. (refer to TRM)
+'''**Bit 2-0 MUX MODE SELECT**''' Mode 0-7. (refer to TRM)
 
 Refer to the TRM for proper settings of the pin MUX mode based on the signal selection to be used.
 
@@ -3699,41 +3703,41 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 !
 <br>
-! '''15 '''
+! '''15'''
 !
-'''14 '''
+'''14'''
 !
-'''13 '''
+'''13'''
 !
-'''12 '''
+'''12'''
 !
-'''11 '''
+'''11'''
 !
-'''10 '''
+'''10'''
 !
-'''9 '''
+'''9'''
 !
-'''8 '''
+'''8'''
 !
-'''7 '''
+'''7'''
 !
-'''6 '''
+'''6'''
 !
-'''5 '''
+'''5'''
 |-
-| '''Off set '''
+| '''Off set'''
 |
-'''Conn '''
-| '''Name '''
+'''Conn'''
+| '''Name'''
 |
-'''Pin '''
+'''Pin'''
 <br>
-'''Usage '''
+'''Usage'''
 |
-'''Type '''
+'''Type'''
 |
 <br>
-| '''Reserved '''
+| '''Reserved'''
 |
 <br>
 |
@@ -3745,11 +3749,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''E'''
 <br>
-'''W '''
+'''W'''
 |
 '''R'''
 <br>
-'''X '''
+'''X'''
 |
 '''P'''
 <br>
@@ -3759,7 +3763,7 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''P'''
 <br>
-'''D '''
+'''D'''
 |
 '''P'''
 <br>
@@ -3769,42 +3773,14 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''D E'''
 <br>
-'''N '''
-| '''Mux Mode '''
+'''N'''
+| '''Mux Mode'''
 |-
-| '''88 '''
+| '''88'''
 |
-'''P9-22 '''
+'''P9-22'''
 |
-'''UART2_RXD '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''90 '''
-|
-'''P9-21 '''
-|
-'''UART2_TXD '''
+'''UART2_RXD'''
 |
 <br>
 |
@@ -3828,37 +3804,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''92 '''
+| '''90'''
 |
-'''P9-18 '''
-| '''I2C1_SDA '''
+'''P9-21'''
 |
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''94 '''
-|
-'''P9-17 '''
-| '''I2C1_SCL '''
+'''UART2_TXD'''
 |
 <br>
 |
@@ -3882,38 +3832,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''96 '''
+| '''92'''
 |
-'''P9-42 '''
-| '''GPIO0_7 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''98 '''
-|
-'''P8-35 '''
-|
-'''UART4_CTSN '''
+'''P9-18'''
+| '''I2C1_SDA'''
 |
 <br>
 |
@@ -3937,39 +3859,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''100 '''
+| '''94'''
 |
-'''P8-33 '''
-|
-'''UART4_RTSN '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''102 '''
-|
-'''P8-31 '''
-|
-'''UART5_CTSN '''
+'''P9-17'''
+| '''I2C1_SCL'''
 |
 <br>
 |
@@ -3993,38 +3886,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''104 '''
+| '''96'''
 |
-'''P8-32 '''
-|
-'''UART5_RTSN '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''106 '''
-|
-'''P9-19 '''
-| '''I2C2_SCL '''
+'''P9-42'''
+| '''GPIO0_7'''
 |
 <br>
 |
@@ -4048,38 +3913,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''108 '''
+| '''98'''
 |
-'''P9-20 '''
-| '''I2C2_SDA '''
+'''P8-35'''
 |
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''110 '''
-|
-'''P9-26 '''
-|
-'''UART1_RXD '''
+'''UART4_CTSN'''
 |
 <br>
 |
@@ -4103,38 +3941,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''112 '''
+| '''100'''
 |
-'''P9-24 '''
+'''P8-33'''
 |
-'''UART1_TXD '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''114 '''
-|
-'''P9-41 '''
-| '''CLKOUT2 '''
+'''UART4_RTSN'''
 |
 <br>
 |
@@ -4158,39 +3969,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''116 '''
+| '''102'''
 |
-'''P8-19 '''
+'''P8-31'''
 |
-'''EHRPWM2A '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''118 '''
-|
-'''P8-13 '''
-|
-'''EHRPWM2B '''
+'''UART5_CTSN'''
 |
 <br>
 |
@@ -4214,37 +3997,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''120 '''
+| '''104'''
 |
-'''P8-14 '''
-| '''GPIO0_26 '''
+'''P8-32'''
 |
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''122 '''
-|
-'''P8-17 '''
-| '''GPIO0_27 '''
+'''UART5_RTSN'''
 |
 <br>
 |
@@ -4268,39 +4025,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''124 '''
+| '''106'''
 |
-'''P9-11 '''
-|
-'''UART4_RXD '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''126 '''
-|
-'''P9-13 '''
-|
-'''UART4_TXD '''
+'''P9-19'''
+| '''I2C2_SCL'''
 |
 <br>
 |
@@ -4324,37 +4052,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''128 '''
+| '''108'''
 |
-'''P8-25 '''
-| '''GPIO1_0 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''130 '''
-|
-'''P8-24 '''
-| '''GPIO1_1 '''
+'''P9-20'''
+| '''I2C2_SDA'''
 |
 <br>
 |
@@ -4378,9 +4079,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''132 '''
-| '''P8-5 '''
-| '''GPIO1_2 '''
+| '''110'''
+|
+'''P9-26'''
+|
+'''UART1_RXD'''
 |
 <br>
 |
@@ -4404,9 +4107,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''134 '''
-| '''P8-6 '''
-| '''GPIO1_3 '''
+| '''112'''
+|
+'''P9-24'''
+|
+'''UART1_TXD'''
 |
 <br>
 |
@@ -4430,37 +4135,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''136 '''
+| '''114'''
 |
-'''P8-23 '''
-| '''GPIO1_4 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''138 '''
-|
-'''P8-22 '''
-| '''GPIO1_5 '''
+'''P9-41'''
+| '''CLKOUT2'''
 |
 <br>
 |
@@ -4484,9 +4162,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''140 '''
-| '''P8-3 '''
-| '''GPIO1_6 '''
+| '''116'''
+|
+'''P8-19'''
+|
+'''EHRPWM2A'''
 |
 <br>
 |
@@ -4510,9 +4190,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''142 '''
-| '''P8-4 '''
-| '''GPIO1_7 '''
+| '''118'''
+|
+'''P8-13'''
+|
+'''EHRPWM2B'''
 |
 <br>
 |
@@ -4536,37 +4218,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''144 '''
+| '''120'''
 |
-'''P8-12 '''
-| '''GPIO1_12 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''146 '''
-|
-'''P8-11 '''
-| '''GPIO1_13 '''
+'''P8-14'''
+| '''GPIO0_26'''
 |
 <br>
 |
@@ -4590,37 +4245,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''148 '''
+| '''122'''
 |
-'''P8-16 '''
-| '''GPIO1_14 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''150 '''
-|
-'''P8-15 '''
-| '''GPIO1_15 '''
+'''P8-17'''
+| '''GPIO0_27'''
 |
 <br>
 |
@@ -4644,10 +4272,386 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''152 '''
+| '''124'''
 |
-'''P9-15 '''
-| '''GPIO1_16 '''
+'''P9-11'''
+|
+'''UART4_RXD'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''126'''
+|
+'''P9-13'''
+|
+'''UART4_TXD'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''128'''
+|
+'''P8-25'''
+| '''GPIO1_0'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''130'''
+|
+'''P8-24'''
+| '''GPIO1_1'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''132'''
+| '''P8-5'''
+| '''GPIO1_2'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''134'''
+| '''P8-6'''
+| '''GPIO1_3'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''136'''
+|
+'''P8-23'''
+| '''GPIO1_4'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''138'''
+|
+'''P8-22'''
+| '''GPIO1_5'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''140'''
+| '''P8-3'''
+| '''GPIO1_6'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''142'''
+| '''P8-4'''
+| '''GPIO1_7'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''144'''
+|
+'''P8-12'''
+| '''GPIO1_12'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''146'''
+|
+'''P8-11'''
+| '''GPIO1_13'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''148'''
+|
+'''P8-16'''
+| '''GPIO1_14'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''150'''
+|
+'''P8-15'''
+| '''GPIO1_15'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''152'''
+|
+'''P9-15'''
+| '''GPIO1_16'''
 |
 <br>
 |
@@ -4676,40 +4680,40 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 !  
 !  
 !  
-! '''15 '''
+! '''15'''
 !
-'''14 '''
+'''14'''
 !
-'''13 '''
+'''13'''
 !
-'''12 '''
+'''12'''
 !
-'''11 '''
+'''11'''
 !
-'''10 '''
+'''10'''
 !
-'''9 '''
+'''9'''
 !
-'''8 '''
+'''8'''
 !
-'''7 '''
+'''7'''
 !
-'''6 '''
+'''6'''
 !
-'''5 '''
+'''5'''
 |-
-| '''Off set '''
+| '''Off set'''
 |
-'''Conn '''
-| '''Name '''
+'''Conn'''
+| '''Name'''
 |
-'''Pin '''
+'''Pin'''
 <br>
-'''Usage '''
+'''Usage'''
 |
-'''Type '''
+'''Type'''
 |
-| '''Reserved '''
+| '''Reserved'''
 |
 |
 |
@@ -4719,11 +4723,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''E'''
 <br>
-'''W '''
+'''W'''
 |
 '''R'''
 <br>
-'''X '''
+'''X'''
 |
 '''P'''
 <br>
@@ -4733,7 +4737,7 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''P'''
 <br>
-'''D '''
+'''D'''
 |
 '''P'''
 <br>
@@ -4743,30 +4747,13 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''D E'''
 <br>
-'''N '''
-| '''Mux Mode '''
+'''N'''
+| '''Mux Mode'''
 |-
-| '''154 '''
+| '''154'''
 |
-'''P9-23 '''
-| '''GPIO1_17 '''
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-| 
-|-
-| '''156 '''
-|
-'''P9-14 '''
-|
-'''EHRPWM1A '''
+'''P9-23'''
+| '''GPIO1_17'''
 | 
 | 
 | 
@@ -4779,11 +4766,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''158 '''
+| '''156'''
 |
-'''P9-16 '''
+'''P9-14'''
 |
-'''EHRPWM1B '''
+'''EHRPWM1A'''
 | 
 | 
 | 
@@ -4796,10 +4783,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''160 '''
+| '''158'''
 |
-'''P9-12 '''
-| '''GPIO1_28 '''
+'''P9-16'''
+|
+'''EHRPWM1B'''
 | 
 | 
 | 
@@ -4812,10 +4800,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''162 '''
+| '''160'''
 |
-'''P8-26 '''
-| '''GPIO1_29 '''
+'''P9-12'''
+| '''GPIO1_28'''
 | 
 | 
 | 
@@ -4828,10 +4816,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''164 '''
+| '''162'''
 |
-'''P8-21 '''
-| '''GPIO1_30 '''
+'''P8-26'''
+| '''GPIO1_29'''
 | 
 | 
 | 
@@ -4844,10 +4832,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''166 '''
+| '''164'''
 |
-'''P8-20 '''
-| '''GPIO1_31 '''
+'''P8-21'''
+| '''GPIO1_30'''
 | 
 | 
 | 
@@ -4860,10 +4848,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''168 '''
+| '''166'''
 |
-'''P8-18 '''
-| '''GPIO2_1 '''
+'''P8-20'''
+| '''GPIO1_31'''
 | 
 | 
 | 
@@ -4876,9 +4864,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''170 '''
-| '''P8-7 '''
-| '''TIMER4 '''
+| '''168'''
+|
+'''P8-18'''
+| '''GPIO2_1'''
 | 
 | 
 | 
@@ -4891,36 +4880,24 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 | 
 | 
 |-
-| '''172 '''
-| '''P8-9 '''
-| '''TIMER5 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
+| '''170'''
+| '''P8-7'''
+| '''TIMER4'''
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| 
 |-
-| '''174 '''
-|
-'''P8-10 '''
-| '''TIMER6 '''
+| '''172'''
+| '''P8-9'''
+| '''TIMER5'''
 |
 <br>
 |
@@ -4944,9 +4921,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''176 '''
-| '''P8-8 '''
-| '''TIMER7 '''
+| '''174'''
+|
+'''P8-10'''
+| '''TIMER6'''
 |
 <br>
 |
@@ -4970,37 +4948,9 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''178 '''
-|
-'''P8-45 '''
-| '''GPIO2_6 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''180 '''
-|
-'''P8-46 '''
-| '''GPIO2_7 '''
+| '''176'''
+| '''P8-8'''
+| '''TIMER7'''
 |
 <br>
 |
@@ -5024,37 +4974,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''182 '''
+| '''178'''
 |
-'''P8-43 '''
-| '''GPIO2_8 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''184 '''
-|
-'''P8-44 '''
-| '''GPIO2_9 '''
+'''P8-45'''
+| '''GPIO2_6'''
 |
 <br>
 |
@@ -5078,37 +5001,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''186 '''
+| '''180'''
 |
-'''P8-41 '''
-| '''GPIO2_10 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''188 '''
-|
-'''P8-42 '''
-| '''GPIO2_11 '''
+'''P8-46'''
+| '''GPIO2_7'''
 |
 <br>
 |
@@ -5132,37 +5028,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''190 '''
+| '''182'''
 |
-'''P8-39 '''
-| '''GPIO2_12 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''192 '''
-|
-'''P8-40 '''
-| '''GPIO2_13 '''
+'''P8-43'''
+| '''GPIO2_8'''
 |
 <br>
 |
@@ -5186,39 +5055,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''194 '''
+| '''184'''
 |
-'''P8-37 '''
-|
-'''UART5_TXD '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''196 '''
-|
-'''P8-38 '''
-|
-'''UART5_RXD '''
+'''P8-44'''
+| '''GPIO2_9'''
 |
 <br>
 |
@@ -5242,39 +5082,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''198 '''
+| '''186'''
 |
-'''P8-36 '''
-|
-'''UART3_CTSN '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''200 '''
-|
-'''P8-34 '''
-|
-'''UART3_RTSN '''
+'''P8-41'''
+| '''GPIO2_10'''
 |
 <br>
 |
@@ -5298,37 +5109,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''202 '''
+| '''188'''
 |
-'''P8-27 '''
-| '''GPIO2_22 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''204 '''
-|
-'''P8-29 '''
-| '''GPIO2_23 '''
+'''P8-42'''
+| '''GPIO2_11'''
 |
 <br>
 |
@@ -5352,10 +5136,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
-| '''206 '''
+| '''190'''
 |
-'''P8-28 '''
-| '''GPIO2_24 '''
+'''P8-39'''
+| '''GPIO2_12'''
 |
 <br>
 |
@@ -5379,11 +5163,203 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |-
+| '''192'''
 |
-'''208 '''
+'''P8-40'''
+| '''GPIO2_13'''
 |
-'''P8-30 '''
-| '''GPIO2_25 '''
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''194'''
+|
+'''P8-37'''
+|
+'''UART5_TXD'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''196'''
+|
+'''P8-38'''
+|
+'''UART5_RXD'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''198'''
+|
+'''P8-36'''
+|
+'''UART3_CTSN'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''200'''
+|
+'''P8-34'''
+|
+'''UART3_RTSN'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''202'''
+|
+'''P8-27'''
+| '''GPIO2_22'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''204'''
+|
+'''P8-29'''
+| '''GPIO2_23'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''206'''
+|
+'''P8-28'''
+| '''GPIO2_24'''
 |
 <br>
 |
@@ -5408,145 +5384,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 |-
 |
-'''210 '''
+'''208'''
 |
-'''P9-29 '''
-| '''SPI1_D0 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''212 '''
-|
-'''P9-30 '''
-| '''SPI1_D1 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''214 '''
-|
-'''P9-28 '''
-| '''SPI1_CS0 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''216 '''
-|
-'''P9-27 '''
-| '''GPIO3_19 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''218 '''
-|
-'''P9-31 '''
-| '''SPI1_SCLK '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-| '''220 '''
-|
-'''P9-25 '''
-| '''GPIO3_21 '''
+'''P8-30'''
+| '''GPIO2_25'''
 |
 <br>
 |
@@ -5571,46 +5412,209 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 |-
 |
+'''210'''
+|
+'''P9-29'''
+| '''SPI1_D0'''
+|
+<br>
+|
+<br>
+|
 <br>
 |
 <br>
 |
 <br>
-| '''15 '''
 |
-'''14 '''
+<br>
 |
-'''13 '''
+<br>
 |
-'''12 '''
+<br>
 |
-'''11 '''
+<br>
 |
-'''10 '''
+<br>
 |
-'''9 '''
-|
-'''8 '''
-|
-'''7 '''
-|
-'''6 '''
-|
-'''5 '''
+<br>
 |-
-| '''Off set '''
+| '''212'''
 |
-'''Conn '''
-| '''Name '''
-|
-'''Pin '''
-<br>
-'''Usage '''
-|
-'''Type '''
+'''P9-30'''
+| '''SPI1_D1'''
 |
 <br>
-| '''Reserved '''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''214'''
+|
+'''P9-28'''
+| '''SPI1_CS0'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''216'''
+|
+'''P9-27'''
+| '''GPIO3_19'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''218'''
+|
+'''P9-31'''
+| '''SPI1_SCLK'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+| '''220'''
+|
+'''P9-25'''
+| '''GPIO3_21'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+|
+<br>
+|
+<br>
+|
+<br>
+| '''15'''
+|
+'''14'''
+|
+'''13'''
+|
+'''12'''
+|
+'''11'''
+|
+'''10'''
+|
+'''9'''
+|
+'''8'''
+|
+'''7'''
+|
+'''6'''
+|
+'''5'''
+|-
+| '''Off set'''
+|
+'''Conn'''
+| '''Name'''
+|
+'''Pin'''
+<br>
+'''Usage'''
+|
+'''Type'''
+|
+<br>
+| '''Reserved'''
 |
 <br>
 |
@@ -5622,11 +5626,11 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''E'''
 <br>
-'''W '''
+'''W'''
 |
 '''R'''
 <br>
-'''X '''
+'''X'''
 |
 '''P'''
 <br>
@@ -5636,7 +5640,7 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''P'''
 <br>
-'''D '''
+'''D'''
 |
 '''P'''
 <br>
@@ -5646,8 +5650,8 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 '''D E'''
 <br>
-'''N '''
-| '''Mux Mode '''
+'''N'''
+| '''Mux Mode'''
 |-
 |
 <br>
@@ -5658,58 +5662,30 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 |
 <br>
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
-| '''0 '''
+'''0'''
+| '''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |
-'''0 '''
+'''0'''
 |-
 |
-'''222 '''
+'''222'''
 |
-'''P9-39 '''
-| '''AIN0 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-|
-'''224 '''
-|
-'''P9-40 '''
-| '''AIN1 '''
+'''P9-39'''
+| '''AIN0'''
 |
 <br>
 |
@@ -5734,38 +5710,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 |-
 |
-'''226 '''
+'''224'''
 |
-'''P9-37 '''
-| '''AIN2 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-|
-'''228 '''
-|
-'''P9-38 '''
-| '''AIN3 '''
+'''P9-40'''
+| '''AIN1'''
 |
 <br>
 |
@@ -5790,38 +5738,10 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 |-
 |
-'''230 '''
+'''226'''
 |
-'''P9-33 '''
-| '''AIN4 '''
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|
-<br>
-|-
-|
-'''232 '''
-|
-'''P9-36 '''
-| '''AIN5 '''
+'''P9-37'''
+| '''AIN2'''
 |
 <br>
 |
@@ -5846,10 +5766,94 @@ The '''AIN0-6''' pins do not have a pin mux setting, but they need to be set to 
 <br>
 |-
 |
-'''234 '''
+'''228'''
 |
-'''P9-35 '''
-| '''AIN6 '''
+'''P9-38'''
+| '''AIN3'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+|
+'''230'''
+|
+'''P9-33'''
+| '''AIN4'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+|
+'''232'''
+|
+'''P9-36'''
+| '''AIN5'''
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|
+<br>
+|-
+|
+'''234'''
+|
+'''P9-35'''
+| '''AIN6'''
 |
 <br>
 |
@@ -5882,7 +5886,7 @@ This section covers things to watch for when hooking up to certain pins on the e
 
 There are 16 pins that control the boot mode of the processor that are exposed on the expansion headers. '''Figure 63''' below shows those signals as they appear on the BeagleBone Black.:
 
-[[media/image80.png|530x468px]]
+[[File:media/image80.png|530x468px]]
 
 If you plan to use any of these signals, then on power up, these pins should not be driven. If you do, it can affect the boot mode of the processor and could keep the processor from booting or working correctly.
 
@@ -5904,19 +5908,19 @@ The following sections describe how the connectors are to be implemented and use
 
 For non-stacking capes single configurations or where the cape can be the last board on the stack, the two 46 pin expansion headers use the same connectors. '''Figure 64''' is a picture of the connector. These are dual row 23 position 2.54mm x 2.54mm connectors.
 
-[[media/image81.jpg|65x90px]]
+[[File:media/image81.jpg|65x90px]]
 
 ====== Figure 64. Single Expansion Connector  ======
 
 The connector is typically mounted on the bottom side of the board as shown in '''Figure 65'''. These are very common connectors and should be easily located. You can also use two single row 23 pin headers for each of the dual row headers.
 
-[[media/image82.jpg|575x54px]]
+[[File:media/image82.jpg|575x54px]]
 
 ====== Figure 65. Single Cape Expansion Connector  ======
 
 It is allowed to only populate the pins you need. As this is a non-stacking configuration, there is no need for all headers to be populated. This can also reduce the overall cost of the cape. This decision is up to the cape designer.
 
-For convenience listed in '''Table 19''' are some possible choices for part numbers on this connector. They have varying pin lengths and some may be more suitable than others for your use. It should be noted, that the longer the pin and the further it is inserted into the BeagleBone Black connector, the harder it will be to remove due to the tension on 92 pins. This can be minimized by using shorter pins or removing those pins that are not used by your particular design. The first item in '''Table 18''' is on the edge and may not be the best solution. Overhang is the amount of the pin that goes past the contact point of the connector on the BeagleBone Black
+For convenience listed in '''Table 19''' are some possible choices for part numbers on this connector. They have varying pin lengths and some may be more suitable than others for your use. It should be noted, that the longer the pin and the further it is inserted into the BeagleBone Black connector, the harder it will be to remove due to the tension on 92 pins. This can be minimized by using shorter pins or removing those pins that are not used by your particular design. The first item in'''Table 18''' is on the edge and may not be the best solution. Overhang is the amount of the pin that goes past the contact point of the connector on the BeagleBone Black
 
 .
 
@@ -5924,13 +5928,13 @@ For convenience listed in '''Table 19''' are some possible choices for part numb
 
 {|
 !
-'''SUPPLIER '''
+'''SUPPLIER'''
 !
-'''PARTNUMBER '''
+'''PARTNUMBER'''
 !
-'''TAIL LENGTH(in) '''
+'''TAIL LENGTH(in)'''
 !
-'''OVERHANG(in) '''
+'''OVERHANG(in)'''
 |-
 |
 [http://www.mlelectronics.com/ ''Major League'' ]
@@ -5963,17 +5967,17 @@ The G in the part number is a plating option. Other options may be used as well 
 
 For stacking configuration, the two 46 pin expansion headers use the same connectors. '''Figure 66''' is a picture of the connector. These are dual row 23 position 2.54mm x 2.54mm connectors.
 
-[[media/image83.jpg|69x90px]]
+[[File:media/image83.jpg|69x90px]]
 
 ====== Figure 66. Expansion Connector  ======
 
 The connector is mounted on the top side of the board with longer tails to allow insertion into the BeagleBone Black. '''Figure 67''' is the connector configuration for the connector.
 
-[[media/image84.jpg|575x65px]]
+[[File:media/image84.jpg|575x65px]]
 
 ====== Figure 67. Stacked Cape Expansion Connector  ======
 
-For convenience listed in '''Table 18''' are some possible choices for part numbers on this connector. They have varying pin lengths and some may be more suitable than others for your use. It should be noted, that the longer the pin and the further it is inserted into the BeagleBone Black connector, the harder it will be to remove due to the tension on 92 pins. This can be minimized by using shorter pins. There are most likely other suppliers out there that will work for this connector as well. If anyone finds other suppliers of compatible connectors that work, let us know and they will be added to this document. The first item in '''Table 19''' is on the edge and may not be the best solution. Overhang is the amount of the pin that goes past the contact point of the connector on the BeagleBone Black.
+For convenience listed in '''Table 18''' are some possible choices for part numbers on this connector. They have varying pin lengths and some may be more suitable than others for your use. It should be noted, that the longer the pin and the further it is inserted into the BeagleBone Black connector, the harder it will be to remove due to the tension on 92 pins. This can be minimized by using shorter pins. There are most likely other suppliers out there that will work for this connector as well. If anyone finds other suppliers of compatible connectors that work, let us know and they will be added to this document. The first item in'''Table 19''' is on the edge and may not be the best solution. Overhang is the amount of the pin that goes past the contact point of the connector on the BeagleBone Black.
 
 The third part listed in '''Table 20''' will have insertion force issues.
 
@@ -5981,13 +5985,13 @@ The third part listed in '''Table 20''' will have insertion force issues.
 
 {|
 !
-'''SUPPLIER '''
+'''SUPPLIER'''
 !
-'''PARTNUMBER '''
+'''PARTNUMBER'''
 !
-'''TAIL LENGTH(in) '''
+'''TAIL LENGTH(in)'''
 !
-'''OVERHANG(in) '''
+'''OVERHANG(in)'''
 |-
 |
 [http://www.mlelectronics.com/ ''Major League'' ]
@@ -6019,7 +6023,7 @@ Other possible sources are Sullins and Samtec but make sure you select one that 
 
 '''Figure 68''' is the connector configuration for stackable capes that does not provide all of the signals upwards for use by other boards. This is useful if there is an expectation that other boards could interfere with the operation of your board by exposing those signals for expansion. This configuration consists of a combination of the stacking and nonstacking style connectors.
 
-[[media/image85.jpg|575x71px]]
+[[File:media/image85.jpg|575x71px]]
 
 ====== Figure 68. Stacked w/Signal Stealing Expansion Connector  ======
 
@@ -6033,7 +6037,7 @@ This section will attempt to describe the tradeoffs and things to consider when 
 
 '''Figure 69''' shows the key measurements used in calculating how much the pin extends past the contact point on the connector, what we call overhang.
 
-[[media/image86.jpg|552x314px]]
+[[File:media/image86.jpg|552x314px]]
 
 ====== Figure 69. Connector Pin Insertion Depth  ======
 
@@ -6051,9 +6055,9 @@ In '''Section 7.1''' of this document, the functions of the pins are defined as 
 
 Interoperability is up to the board suppliers and the user. This specification does not specify a fixed function on any pin and any pin can be used to the full extent of the functionality of that pin as enabled by the processor.
 
-'''DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
+'''DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.'''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.'''
 
 === 8.6 Cape Power  ===
 
@@ -6061,21 +6065,21 @@ This section describes the power rails for the capes and their usage.
 
 ==== 8.6.1 Main Board Power  ====
 
-The '''Table 1''' describes the voltages from the main board that are available on the expansion connectors and their ratings. All voltages are supplied by connector '''P9'''. The current ratings listed are per pin.
+The '''Table 1''' describes the voltages from the main board that are available on the expansion connectors and their ratings. All voltages are supplied by connector'''P9'''. The current ratings listed are per pin.
 
 ======  Table 21. Expansion Voltages  ======
 
 {|
 !
-'''Current '''
+'''Current'''
 !
-'''Name '''
+'''Name'''
 !
-! '''P9 '''
+! '''P9'''
 !
-'''Name '''
+'''Name'''
 !
-'''Current '''
+'''Current'''
 |-
 |
 |
@@ -6178,15 +6182,15 @@ A cape can have a jack or terminals to bring in whatever voltages may be needed 
 
 It is possible to provide 5V to the main board from an expansion board. By supplying a 5V signal into the '''VDD_5V''' rail, the main board can be supplied. This voltage must not exceed 5V. You should not supply any voltage into any other pin of the expansion connectors. Based on the board design, this rail is limited to 1A per pin to the BeagleBone Black.
 
-'''There are several precautions that need to be taken when working with the expansion headers to prevent damage to the board. '''
+'''There are several precautions that need to be taken when working with the expansion headers to prevent damage to the board.'''
 
-# '''Do not apply any voltages to any I/O pins when the board is not powered on. '''
-# '''Do not drive any external signals into the I/O pins until after the VDD_3V3B rail is up. '''
-# '''Do not apply any voltages that are generated from external sources. '''
-# '''If voltages are generated from the VDD_5V signal, those supplies must not become active until after the VDD_3V3B rail is up. '''
-# '''If you are applying signals from other boards into the expansion headers, make sure you power the board up after you power up the BeagleBone Black or make the connections after power is applied on both boards. '''
+# '''Do not apply any voltages to any I/O pins when the board is not powered on.'''
+# '''Do not drive any external signals into the I/O pins until after the VDD_3V3B rail is up.'''
+# '''Do not apply any voltages that are generated from external sources.'''
+# '''If voltages are generated from the VDD_5V signal, those supplies must not become active until after the VDD_3V3B rail is up.'''
+# '''If you are applying signals from other boards into the expansion headers, make sure you power the board up after you power up the BeagleBone Black or make the connections after power is applied on both boards.'''
 
-'''Powering the processor via its I/O pins can cause damage to the processor. '''
+'''Powering the processor via its I/O pins can cause damage to the processor.'''
 
 === 8.7 Mechanical  ===
 
@@ -6196,7 +6200,7 @@ This section provides the guidelines for the creation of expansion boards from a
 
 '''Figure 70''' is the outline of the standard cape. The dimensions are in inches.
 
-[[media/image87.jpg|575x369px]]
+[[File:media/image87.jpg|575x369px]]
 
 ====== Figure 70. Cape Board Dimensions  ======
 
@@ -6220,7 +6224,7 @@ The ability of these designs to handle all shapes and sizes of capes, especially
 
 If cape designers want to work together and align with one enclosure and work around it that is certainly acceptable. But we will not pick winners and we will not do anything that impedes the openness of the platform and the ability of enclosure designers and cape designers to innovate and create new concepts.
 
-= '''9.0 BeagleBone Black Mechanical ''' =
+= '''9.0 BeagleBone Black Mechanical''' =
 
 === 9.1 Dimensions and Weight  ===
 
@@ -6238,29 +6242,29 @@ Weight: 1.4 oz
 
 === 9.2 Silkscreen and Component Locations  ===
 
-[[media/image88.jpg|530x782px]]
+[[File:media/image88.jpg|530x782px]]
 
 ====== Figure 71. Board Dimensions  ======
 
-[[media/image89.jpg|493x818px]]
+[[File:media/image89.jpg|493x818px]]
 
 ====== Figure 72. Component Side Silkscreen  ======
 
-[[media/image90.jpg|501x772px]]
+[[File:media/image90.jpg|501x772px]]
 
-'''Figure 73. Circuit Side Silkscreen '''
+'''Figure 73. Circuit Side Silkscreen'''
 
-= '''10.0 Pictures ''' =
+= '''10.0 Pictures''' =
 
-[[media/image91.jpg|476x768px]]
+[[File:media/image91.jpg|476x768px]]
 
-'''Figure 74. Top Side '''
+'''Figure 74. Top Side'''
 
-[[media/image92.jpg|486x764px]]
+[[File:media/image92.jpg|486x764px]]
 
-'''Figure 75. Bottom Side '''
+'''Figure 75. Bottom Side'''
 
-= '''11.0 Support Information ''' =
+= '''11.0 Support Information''' =
 
 All support for this design is through the BeagleBoard.org community at:
 
@@ -6295,17 +6299,17 @@ It is a good idea to always use the latest software. Instructions for how to upd
 
 If you feel your board is defective or has issues, request an RMA by filling out the form at [http://beagleboard.org/support/rma ''http://beagleboard.org/support/rma''] . You will need the serial number and revision of the board. The serial numbers and revisions keep moving. Different boards can have different locations depending on when they were made. The following figures show the three locations of the serial and revision number.
 
-[[media/image93.jpg|518x308px]]
+[[File:media/image93.jpg|518x308px]]
 
 ====== Figure 76. Initial Serial Number and Revision Locations  ======
 
-[[media/image94.jpg|518x230px]]
+[[File:media/image94.jpg|518x230px]]
 
 ====== Figure 77. Second Phase Serial Number and Revision Location  ======
 
-[[media/image95.jpg|575x222px]]
+[[File:media/image95.jpg|575x222px]]
 
-'''Figure 78. Third Phase Serial Number and Revision Location '''
+'''Figure 78. Third Phase Serial Number and Revision Location'''
 
 === 11.4 Trouble Shooting HDMI Issues  ===
 
