@@ -995,12 +995,9 @@ System ground.
 
 There is no fuel gauge function provided by the '''TPS65217C'''. That would need to be added if that function was required. If you want to add a fuel gauge, and option is to use 1-wire SPI or I2C device. You will need to add this using the expansion headers and place it on an expansion board.
 
-{|
-|
 '''''NOTE: Refer to the TPS65217C documentation '''''
 <br>
 '''''before connecting anything to these pins. '''''
-|}
 
 ==== 6.1.7 Power Consumption  ====
 
@@ -1160,7 +1157,7 @@ The '''LDO_PGOOD''' signal is provided by the '''TPS65217C''' to the processor. 
 
 The first is the '''I2C0''' bus. This allows the processor to turn on and off rails and to set the voltage levels of each regulator to supports such things as voltage scaling.
 
-The second is the interrupt signal. This allows the T'''PS65217C''' to alert the processor when there is an event, such as when the power button is pressed. The interrupt is an open drain output which makes it easy to interface to 3.3V of the processor.
+The second is the interrupt signal. This allows the '''TPS65217C''' to alert the processor when there is an event, such as when the power button is pressed. The interrupt is an open drain output which makes it easy to interface to 3.3V of the processor.
 
 ==== 6.1.13 Low Power Mode Support  ====
 
@@ -1435,20 +1432,22 @@ The BeagleBone is equipped with a single 32Kbit(4KB) 24LC32AT-I/OT EEPROM to all
 |
 '''Hardware version code for board in ASCII: '''
 <br>
-'''00A3 for Rev A3, 00A4 for Rev A4, 00A5 for Rev A5, 00A6 for Rev A6,00B0 for Rev B, and 00C0 for Rev C. '''
+'''00A3 for Rev A3, 00A4 for Rev A4, 00A5 for Rev A5,'''
+<br>
+'''00A6 for Rev A6,00B0 for Rev B, and 00C0 for Rev C.'''
 |-
 | '''Serial Number '''
 | '''12 '''
 |
 '''Serial number of the board. This is a 12 character string which is: '''
 <br>
-'''WWYY4P16nnnn '''
+'''WWYY4P16nnnn'''
 <br>
-'''where: WW = 2 digit week of the year of production '''
+'''where: WW = 2 digit week of the year of production'''
 <br>
-'''YY = 2 digit year of production '''
+'''YY = 2 digit year of production'''
 <br>
-'''BBBK = BeagleBone Black nnnn = incrementing board number '''
+'''BBBK = BeagleBone Black nnnn = incrementing board number'''
 |-
 | '''Configuration Option '''
 | '''32 '''
