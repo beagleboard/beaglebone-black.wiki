@@ -1,12 +1,14 @@
+= BeagleBone Black System Reference Manual
+
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400]
 
 *BeagleBone Black*
 
 *System Reference Manual*
 
-*Revision C.x (on-line wiki edition)*
+*Revision C.2 (wiki to PDF snapshot)*
 
-*April 29, 2020*
+*Last PDF conversion: April 30, 2020*
 
 *Maintaining editor: Jason Kridner* _jkridner@beagleboard.org_
 
@@ -30,7 +32,7 @@ _For more information, see
 http://creativecommons.org/license/results-one?license_code=by-sa[http://creativecommons.org/license/resultsone?license_code=by-sa]_
 
 *Supply comments and errors via
-https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual*
+https://github.com/beagleboard/beaglebone-black/issues*
 
 *All information in this document is subject to change without notice.*
 
@@ -232,11 +234,10 @@ first.*
 
 All boards received without RMA approval will not be worked on.
 
-__TOC__
+:toc:
 
 [[introduction]]
-*1.0 Introduction*
-------------------
+== 1.0 Introduction
 
 This document is the *System Reference Manual* for the BeagleBone Black
 and covers its use and design. The board will primarily be referred to
@@ -251,105 +252,71 @@ experience. Software updates will be frequent and will be independent of
 the hardware revisions and as such not result in a change in the
 revision number.
 
-Make sure you check the support Wiki frequently for the most up to date
+Make sure you check the support Wikis frequently for the most up to date
 information.
 
-http://elinux.org/BeagleBoneBlack[_elinux.org/BeagleBoneBlack_]
+https://github.com/beagleboard/beaglebone-black/wiki
+
+https://elinux.org/Beagleboard:BeagleBoneBlack
 
 [[change-history]]
-*2.0 Change History*
---------------------
+== 2.0 Change History
 
 This section describes the change history of this document and board.
 Document changes are not always a result of a board change. A board
 change will always result in a document change.
 
 [[document-change-history]]
-2.1 Document Change History
-^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 2.1 Document Change History
 
-*Table 1. Change History*
-
-[cols=",,,",options="header",]
+[[table-1]]
+.Change History
+[cols="1,6,2,1",options="header",]
 |=======================================================================
 |*Rev* |*Changes* |*Date* |*By*
 |A4 |Preliminary |January 4, 2013 |GC
-
 |A5 |Production release |January 8.2013 |GC
-
-|A5.1 |1. +
-2. |Added information on Power button and the battery access points. +
-Final production released version. |April 1 2013
-
-|A5.2 |1. +
-2. |Edited version. +
-Added numerous pictures of the Rev A5A board. |April 23 2013
-
-|A5.3 |1. +
-2. +
-3. |Updated serial number locations. +
-Corrected the feature table for 4 UARTS +
-Corrected eMMC pin table to match other tables in the manual. |April 30,
-2013
-
-|A5.4 |1. +
-2. +
-3. +
-4. +
-5. +
-6. +
-7. |Corrected revision listed in section 2. Rev A5A is the initial
+|A5.1 |1.  Added information on Power button and the battery access points. +
+2.  Final production released version. |April 1 2013 |GC
+|A5.2 |1. Edited version. +
+2.  Added numerous pictures of the Rev A5A board. |April 23 2013 |GC
+|A5.3 |1. Updated serial number locations. +
+2.  Corrected the feature table for 4 UARTS +
+3.  Corrected eMMC pin table to match other tables in the manual. |April 30, 2013 |GC
+|A5.4 |1. Corrected revision listed in section 2. Rev A5A is the initial
 production release. +
-Added all the locations of the serial numbers Made additions to the
-compatibility list. +
-Corrected Table 7 for LED GPIO pins. +
-Fixed several typos. +
-Added some additional information about LDOs and StepDown converters. +
-Added short section on HDMI. |May 12, 2013
-
-|A5.5 |1. +
-2. +
-3. |Release of the A5B version. +
-The LEDS were dimmed by changing the resistors. +
-The serial termination mode was incorporated into the PCB. |May 20, 2013
-
-|A5.6 |1. +
-2. +
-3. +
-4. |Added information on Rev A5C +
-Added PRU/ICSS options to tables for P8 and P9. +
-Added section on USB Host Correct modes on Table 15. +
-Fixed a few typos |June 16, 2013
-
-|A5.7 |1. +
-2. +
-3. |Updated assembly revision to A6. +
-PCB change to add buffer to the reset line and ground the oscillator GND
+2. Added all the locations of the serial numbers +
+3. Made additions to the compatibility list. +
+4. Corrected <<table-7>> for LED GPIO pins. +
+5. Fixed several typos. +
+6. Added some additional information about LDOs and StepDown converters. +
+7. Added short section on HDMI. |May 12, 2013 |GC
+|A5.5 |1. Release of the A5B version. +
+2. The LEDS were dimmed by changing the resistors. +
+3. The serial termination mode was incorporated into the PCB. |May 20, 2013 |GC
+|A5.6 |1. Added information on Rev A5C +
+2. Added PRU/ICSS options to tables for P8 and P9. +
+3. Added section on USB Host Correct modes on <<table-15>>. +
+4. Fixed a few typos |June 16, 2013 |GC
+|A5.7 |1. Updated assembly revision to A6. +
+2. PCB change to add buffer to the reset line and ground the oscillator GND
 pin. +
-Added resistor on PCB for connection of OSC_GND to board GND. |August 9,
-2013
-
-|A6 |1. |Added Rev A6 changes. |October 11, 2013
-
-|A6A |1. |Added Rev A6A changes |December 17, 2013
-
-|B |1. |Changed the processor to the AM3358BZCZ |January 20, 2013
-
-|C |1. +
-2. |Changed the eMMC from 2GB to 4GB. +
-Added additional supplier to DDR2 and eMMC. |March 21,2014
-
-|C.1 |1. |Added note to recommend powering off the board with the power
-button. |March 22.2014
+3. Added resistor on PCB for connection of OSC_GND to board GND. |August 9,
+2013 |GC
+|A6 |1. Added Rev A6 changes. |October 11, 2013 |GC
+|A6A |1. Added Rev A6A changes |December 17, 2013 |GC
+|B |1. Changed the processor to the AM3358BZCZ |January 20, 2013 |GC
+|C |1. Changed the eMMC from 2GB to 4GB. +
+2. Added additional supplier to DDR2 and eMMC. |March 21,2014 |GC
+|C.1 |1. Added note to recommend powering off the board with the power |March 22, 2014 |GC
+|C.2 |Numerous community edits and format changes. New PDF baseline. |April 30, 2020 |JK
 |=======================================================================
 
 [[board-changes]]
-2.2 Board Changes
-^^^^^^^^^^^^^^^^^
+=== 2.2 Board Changes
 
 [[rev-c]]
-2.2.1 Rev C
-+++++++++++
+==== 2.2.1 Rev C
 
 * Changed the eMMC from 2GB to 4GB.
 
@@ -358,14 +325,12 @@ required us to move to 4GB. We now have two sources for the device. This
 will however, require an increase in the price of the board.
 
 [[rev-b]]
-2.2.2 Rev B
-+++++++++++
+==== 2.2.2 Rev B
 
 * Changed the processor to the AM3358BZCZ100.
 
 [[rev-a6a]]
-2.2.3 Rev A6A
-+++++++++++++
+==== 2.2.3 Rev A6A
 
 * Added connection from 32KHz OSC_GND to system ground and changed C106
 to 1uF.
@@ -374,8 +339,7 @@ boards where the board would not boot in 1 in 20 tries.
 * Change required PCB revision to B6.
 
 [[rev-a6]]
-2.2.4 Rev A6
-++++++++++++
+==== 2.2.4 Rev A6
 
 * In random instances there could be a glitch in the SYS_RESETn signal
 from the processor where the SYS_RESETn signal was taken high for a
@@ -388,8 +352,7 @@ resistor was added to connect the OSC_GND to the system ground.
 There are no new features added as a result of these changes.
 
 [[rev-a5c]]
-2.2.5 Rev A5C
-+++++++++++++
+==== 2.2.5 Rev A5C
 
 We were seeing some fallout in production test where we were seeing some
 jitter on the HDMI display test. It started showing up on out second
@@ -401,8 +364,7 @@ issue was caught in production test. No impact on features or
 functionality resulted from this change.
 
 [[rev-a5b]]
-2.2.6 Rev A5B
-+++++++++++++
+==== 2.2.6 Rev A5B
 
 There is no operational difference between the Rev A5A and the Rev A5B.
 There were two changes made to the A5B version.
@@ -419,15 +381,13 @@ was not a result of any hardware changes but only updated software. The
 A5A version also supports this resolution.
 
 [[rev-a5a]]
-2.2.7 Rev A5A
-+++++++++++++
+==== 2.2.7 Rev A5A
 
 This is the initial production release of the board. We will be tracking
 changes from this point forward.
 
 [[connecting-up-your-beaglebone-black]]
-*3.0 Connecting Up Your BeagleBone Black*
------------------------------------------
+== 3.0 Connecting Up Your BeagleBone Black
 
 This section provides instructions on how to hook up your board. Two
 scenarios will be discussed:
@@ -436,10 +396,9 @@ scenarios will be discussed:
 2.  As a standalone development platform in a desktop PC configuration.
 
 [[whats-in-the-box]]
-3.1 What’s In the Box
-^^^^^^^^^^^^^^^^^^^^^
+=== 3.1 What’s In the Box
 
-In the box you will find three main items as shown in *Figure 1*.
+In the box you will find three main items as shown in <<figure-1>>.
 
 * BeagleBone Black
 * miniUSB to USB Type A Cable
@@ -449,13 +408,12 @@ This is sufficient for the tethered scenario and creates an out of box
 experience where the board can be used immediately with no other
 equipment needed.
 
+[[figure-1]]
+.In The Box
 image:media/image7.jpg[media/image7.jpg,title="media/image7.jpg",width=574,height=399]
 
-*Figure 1. In The Box*
-
 [[main-connection-scenarios]]
-3.2 Main Connection Scenarios
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 3.2 Main Connection Scenarios
 
 This section will describe how to connect the board for use. This
 section is basically a slightly more detailed description of the Quick
@@ -481,8 +439,7 @@ For an up-to-date list of confirmed working accessories please go to
 http://elinux.org/BeagleBone_Black_Accessories[_http://elinux.org/BeagleBone_Black_Accessories_]
 
 [[tethered-to-a-pc]]
-3.3 Tethered To A PC
-^^^^^^^^^^^^^^^^^^^^
+=== 3.3 Tethered To A PC
 
 In this configuration, the board is powered by the PC via the provided
 USB cable--no other cables are required. The board is accessed either as
@@ -490,10 +447,9 @@ a USB storage drive or via the browser on the PC. You need to use either
 Firefox or Chrome on the PC, IEx will not work properly. *Figure 2*
 shows this configuration.
 
+[[figure-2]]
+.Tethered Configuration
 image:media/image8.jpg[media/image8.jpg,title="media/image8.jpg",width=632,height=166]
-
-[[figure-2.-tethered-configuration]]
-Figure 2. Tethered Configuration
 
 All the power for the board is provided by the PC via the USB cable. In
 some instances, the PC may not be able to supply sufficient power for
@@ -501,20 +457,18 @@ the board. In that case, an external 5VDC power supply can be used, but
 this should rarely be necessary.
 
 [[connect-the-cable-to-the-board]]
-3.3.1 Connect the Cable to the Board
-++++++++++++++++++++++++++++++++++++
+==== 3.3.1 Connect the Cable to the Board
 
-\1. Connect the small connector on the USB cable to the board as shown
-in *Figure 3*. The connector is on the bottom side of the board.
+1. Connect the small connector on the USB cable to the board as shown
+in <<figure-3>>. The connector is on the bottom side of the board.
 
+[[figure-3]]
+.USB Connection to the Board
 image:media/image9.jpg[media/image9.jpg,title="media/image9.jpg",width=451,height=206]
 
-[[figure-3.-usb-connection-to-the-board]]
-Figure 3. USB Connection to the Board
-
-1.  Connect the large connector of the USB cable to your PC or laptop
+2.  Connect the large connector of the USB cable to your PC or laptop
 USB port.
-2.  The board will power on and the power LED will be on as shown in
+3.  The board will power on and the power LED will be on as shown in
 *Figure 4* below.
 
 image:media/image10.jpg[media/image10.jpg,title="media/image10.jpg",width=401,height=267]
@@ -522,7 +476,7 @@ image:media/image10.jpg[media/image10.jpg,title="media/image10.jpg",width=401,he
 [[figure-4.-board-power-led]]
 Figure 4. Board Power LED
 
-\4. When the board starts to the booting process started by the process
+4. When the board starts to the booting process started by the process
 of applying power, the LEDs will come on in sequence as shown in *Figure
 5* below. It will take a few seconds for the status LEDs to come on, so
 be patient. The LEDs will be flashing in an erratic manner as it begins
@@ -825,10 +779,10 @@ This section covers the specifications and features of the board and
 provides a high level description of the major components and interfaces
 that make up the board.
 
-*Table 2* provides a list of the features.
+<<table-2>> provides a list of the features.
 
-======= Table 2. BeagleBone Black Features =======
-
+[[table-2]]
+.BeagleBone Black Features
 [cols=",",options="header",]
 |=======================================================================
 | |*Feature*
@@ -1426,8 +1380,7 @@ just wire a battery into the pads. In addition they could provide access
 via a cape if desired. The four signals are listed below in**Table 3**.
 
 [[table-3.-beaglebone-black-battery-pins]]
-Table 3. BeagleBone Black Battery Pins
-
+.Table 3. BeagleBone Black Battery Pins
 [cols=",,",options="header",]
 |=======================================================================
 |*PIN* |*DESIGNATION* |*FUNCTION*
@@ -1470,8 +1423,7 @@ following configuration:
 various scenarios.
 
 [[table-4.-beaglebone-black-power-consumptionma5v]]
-Table 4. BeagleBone Black Power Consumption(mA@5V)
-
+.Table 4. BeagleBone Black Power Consumption(mA@5V)
 [cols=",,,",options="header",]
 |============================================
 |*MODE* |*USB* |*DC* |*DC+USB*
@@ -1756,8 +1708,7 @@ Figure 29. Sitara AM3358BZCZ Block Diagram
 processor.
 
 [[table-5.-processor-features]]
-Table 5. Processor Features
-
+.Table 5. Processor Features
 [cols=",,,",]
 |=======================================================================
 |Operating Systems |Linux, Android, Windows Embedded CE,QNX, +
@@ -2043,8 +1994,7 @@ EEPROM to allow the SW to identify the board. *Table 7* below defined
 the contents of the EEPROM.
 
 [[table-7.-eeprom-contents]]
-Table 7. EEPROM Contents
-
+.Table 7. EEPROM Contents
 [cols=",,",options="header",]
 |=======================================================================
 |*Name* |*Size (bytes)* |*Contents*
@@ -2150,8 +2100,7 @@ boards.
 *Table 8* shows the signals used to control the four LEDs from the
 processor.
 
-======= Table 8. User LED Control Signals/Pins =======
-
+.Table 8. User LED Control Signals/Pins
 [cols=",,",options="header",]
 |================================
 |*LED* |*GPIO SIGNAL* |*PROC PIN*
@@ -2347,25 +2296,24 @@ shown to work on at least one monitor. EDID is supported on the
 BeagleBone Black. Based on the EDID reading from the connected monitor,
 the highest compatible resolution is selected.
 
-======= Table 9. HDMI Supported Monitor Resolutions =======
-
+.Table 9. HDMI Supported Monitor Resolutions
 [cols=",",options="header",]
 |=======================
 |RESOLUTION |AUDIO
-|800 x 600 @60Hz | |
-|800 x 600 @56Hz | |
-|640 x 480 @75Hz | |
-|640 x 480 @60Hz |YES |
-|720 x 400 @70Hz | |
-|1280 x 1024 @75Hz | |
-|1024 x 768 @75Hz | |
-|1024 x 768 @70Hz | |
-|1024 x 768 @60Hz | |
-|800 x 600 @75Hz | |
-|800 x 600 @72Hz | |
-|720 x 480 @60Hz |YES |
-|1280 x 720 @60Hz |YES |
-|1920x1080@24Hz |YES |
+|800 x 600 @60Hz | 
+|800 x 600 @56Hz | 
+|640 x 480 @75Hz | 
+|640 x 480 @60Hz |YES 
+|720 x 400 @70Hz | 
+|1280 x 1024 @75Hz | 
+|1024 x 768 @75Hz | 
+|1024 x 768 @70Hz | 
+|1024 x 768 @60Hz | 
+|800 x 600 @75Hz | 
+|800 x 600 @72Hz | 
+|720 x 480 @60Hz |YES 
+|1280 x 720 @60Hz |YES 
+|1920x1080@24Hz |YES 
 |=======================
 
 NOTE: The updated software image used on the Rev A5B and later boards
@@ -2599,96 +2547,59 @@ PRU1
 BeagleBone Black and on which connector and pins they are accessible
 from. Some signals are accessible on the same pins.
 
-======= Table 11. PRU0 and PRU1 Access =======
-
-[cols=",,,,,,",options="header",]
+.Table 11. PRU0 and PRU1 Access
+[cols="1,1,1,2,4,4,4",options="header",stripes=even]
 |=======================================================================
 | |*PIN* |*PROC* |*NAME* | | |
 |P8 |11 |R12 |GPIO1_13 | |*pr1_pru0_pru_r30_15 (Output)* |
-
 | |12 |T12 |GPIO1_12 | |*pr1_pru0_pru_r30_14 (Output)* |
-
 | |15 |U13 |GPIO1_15 | |*pr1_pru0_pru_r31_15 (Input)* |
-
-| |16 |V13 |GPIO1_14 | |*pr1_pru0_pru_r31_14 (Input)* | +
-
-| + |20 |V9 |GPIO1_31 |pr1_pru1_pru_r30_13 (Output) |pr1_pru1_pru_r31_13
-(INPUT) | +
-
-| + |21 |U9 |GPIO1_30 |pr1_pru1_pru_r30_12 (Output) |pr1_pru1_pru_r31_12
-(INPUT) | +
-
-| + |27 |U5 |GPIO2_22 |pr1_pru1_pru_r30_8 (Output) |pr1_pru1_pru_r31_8
-(INPUT) | +
-
-| + |28 |V5 |GPIO2_24 |pr1_pru1_pru_r30_10 (Output) |pr1_pru1_pru_r31_10
-(INPUT) | +
-
-| + |29 |R5 |GPIO2_23 |pr1_pru1_pru_r30_9 (Output) |pr1_pru1_pru_r31_9
-(INPUT) | +
-
-| + |39 |T3 |GPIO2_12 |pr1_pru1_pru_r30_6 (Output) |pr1_pru1_pru_r31_6
-(INPUT) | +
-
-| + |40 |T4 |GPIO2_13 |pr1_pru1_pru_r30_7 (Output) |pr1_pru1_pru_r31_7
-(INPUT) | +
-
-| + |41 |T1 |GPIO2_10 |pr1_pru1_pru_r30_4 (Output) |pr1_pru1_pru_r31_4
-(INPUT) | +
-
-| + |42 |T2 |GPIO2_11 |pr1_pru1_pru_r30_5 (Output) |pr1_pru1_pru_r31_5
-(INPUT) | +
-
-| + |43 |R3 |GPIO2_8 |pr1_pru1_pru_r30_2 (Output) |pr1_pru1_pru_r31_2
-(INPUT) | +
-
-| + |44 |R4 |GPIO2_9 |pr1_pru1_pru_r30_3 (Output) |pr1_pru1_pru_r31_3
-(INPUT) | +
-
-| + |45 |R1 |GPIO2_6 |pr1_pru1_pru_r30_0 (Output) |pr1_pru1_pru_r31_0
-(INPUT) | +
-
-| + |46 |R2 |GPIO2_7 |pr1_pru1_pru_r30_1 (Output) |pr1_pru1_pru_r31_1
-(INPUT) | +
-
-| + | + | + | + | + | + | +
-
-|P9 |17 |A16 |I2C1_SCL |pr1_uart0_txd | + | +
-
-| + |18 |B16 |I2C1_SDA |pr1_uart0_rxd | + | +
-
-| + |19 |D17 |I2C2_SCL |pr1_uart0_rts_n | + | +
-
-| + |20 |D18 |I2C2_SDA |pr1_uart0_cts_n | + | +
-
-| + |21 |B17 |UART2_TXD |pr1_uart0_rts_n | + | +
-
-| + |22 |A17 |UART2_RXD |pr1_uart0_cts_n | + | +
-
-| + |24 |D15 |UART1_TXD |pr1_uart0_txd |*pr1_pru0_pru_r31_16 (Input)*
-| +
-
-| + | + |A14 |GPIO3_21footnote:[GPIO3_21 is also the 24.576MHZ clock
+| |16 |V13 |GPIO1_14 | |*pr1_pru0_pru_r31_14 (Input)* | 
+| |20 |V9 |GPIO1_31 |pr1_pru1_pru_r30_13 (Output) |pr1_pru1_pru_r31_13
+(INPUT) | 
+| |21 |U9 |GPIO1_30 |pr1_pru1_pru_r30_12 (Output) |pr1_pru1_pru_r31_12
+(INPUT) | 
+| |27 |U5 |GPIO2_22 |pr1_pru1_pru_r30_8 (Output) |pr1_pru1_pru_r31_8
+(INPUT) | 
+| |28 |V5 |GPIO2_24 |pr1_pru1_pru_r30_10 (Output) |pr1_pru1_pru_r31_10
+(INPUT) |
+| |29 |R5 |GPIO2_23 |pr1_pru1_pru_r30_9 (Output) |pr1_pru1_pru_r31_9
+(INPUT) |
+| |39 |T3 |GPIO2_12 |pr1_pru1_pru_r30_6 (Output) |pr1_pru1_pru_r31_6
+(INPUT) |
+| |40 |T4 |GPIO2_13 |pr1_pru1_pru_r30_7 (Output) |pr1_pru1_pru_r31_7
+(INPUT) |
+| |41 |T1 |GPIO2_10 |pr1_pru1_pru_r30_4 (Output) |pr1_pru1_pru_r31_4
+(INPUT) |
+| |42 |T2 |GPIO2_11 |pr1_pru1_pru_r30_5 (Output) |pr1_pru1_pru_r31_5
+(INPUT) |
+| |43 |R3 |GPIO2_8 |pr1_pru1_pru_r30_2 (Output) |pr1_pru1_pru_r31_2
+(INPUT) |
+| |44 |R4 |GPIO2_9 |pr1_pru1_pru_r30_3 (Output) |pr1_pru1_pru_r31_3
+(INPUT) |
+| |45 |R1 |GPIO2_6 |pr1_pru1_pru_r30_0 (Output) |pr1_pru1_pru_r31_0
+(INPUT) |
+| |46 |R2 |GPIO2_7 |pr1_pru1_pru_r30_1 (Output) |pr1_pru1_pru_r31_1
+(INPUT) |
+| | | | | | |
+|P9 |17 |A16 |I2C1_SCL |pr1_uart0_txd | |
+| |18 |B16 |I2C1_SDA |pr1_uart0_rxd | | 
+| |19 |D17 |I2C2_SCL |pr1_uart0_rts_n | | 
+| |20 |D18 |I2C2_SDA |pr1_uart0_cts_n | | 
+| |21 |B17 |UART2_TXD |pr1_uart0_rts_n | | 
+| |22 |A17 |UART2_RXD |pr1_uart0_cts_n | | 
+| |24 |D15 |UART1_TXD |pr1_uart0_txd |*pr1_pru0_pru_r31_16 (Input)* | 
+| | |A14 |GPIO3_21footnote:[GPIO3_21 is also the 24.576MHZ clock
 input to the processor to enable HDMI audio. To use this pin the
 oscillator must be disabled.] |*pr1_pru0_pru_r30_5 (Output)*
-|*pr1_pru0_pru_r31_5((Input)* | +
-
-| + |26 |D16 |UART1_RXD |pr1_uart0_rxd *pr1_pru0_pru_r30_7 (Output)*
-|pr1_pru1_pru_r31_16 *pr1_pru0_pru_r31_7 (Input)* | +
-
-| + |27 |C13 |GPIO3_19 | + | + | +
-
-| + |28 |C12 |SPI1_CS0 |eCAP2_in_PWM2_out |*pr1_pru0_pru_r30_3 (Output)*
-|*pr1_pru0_pru_r31_3 (Input)*
-
-| + |29 |B13 |SPI1_D0 |*pr1_pru0_pru_r30_1 (Output)*
-|*pr1_pru0_pru_r31_1 (Input)* | +
-
-| + |30 |D12 |SPI1_D1 |*pr1_pru0_pru_r30_2 (Output)*
-|*pr1_pru0_pru_r31_2 (Input)* | +
-
-| + |31 |A13 |SPI1_SCLK |*pr1_pru0_pru_r30_0 (Output)*
-|*pr1_pru0_pru_r31_0 (Input)* | +
+|*pr1_pru0_pru_r31_5((Input)* | 
+| |26 |D16 |UART1_RXD |pr1_uart0_rxd *pr1_pru0_pru_r30_7 (Output)*
+|pr1_pru1_pru_r31_16 *pr1_pru0_pru_r31_7 (Input)* |
+| |27 |C13 |GPIO3_19 | | | 
+| |28 |C12 |SPI1_CS0 |eCAP2_in_PWM2_out |*pr1_pru0_pru_r30_3 (Output)* |*pr1_pru0_pru_r31_3 (Input)*
+| |29 |B13 |SPI1_D0 |*pr1_pru0_pru_r30_1 (Output)* |*pr1_pru0_pru_r31_1 (Input)* |
+| |30 |D12 |SPI1_D1 |*pr1_pru0_pru_r30_2 (Output)* |*pr1_pru0_pru_r31_2 (Input)* |
+| |31 |A13 |SPI1_SCLK |*pr1_pru0_pru_r30_0 (Output)* |*pr1_pru0_pru_r31_0 (Input)* |
 |=======================================================================
 
 [[connectors]]
@@ -2727,7 +2638,7 @@ original BeagleBone.
 7.1.1 Connector P8
 ++++++++++++++++++
 
-*Table 12* shows the pinout of the**P8** expansion header. Other signals
+*Table 11* shows the pinout of the**P8** expansion header. Other signals
 can be connected to this connector based on setting the pin mux on the
 processor, but this is the default settings on power up. The SW is
 responsible for setting the default function of each pin. There are some
