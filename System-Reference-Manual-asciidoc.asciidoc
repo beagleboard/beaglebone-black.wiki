@@ -274,7 +274,7 @@ change will always result in a document change.
 
 [[table-1]]
 .Change History
-[cols="1,6,2,1",options="header",]
+[cols="1,7,2,1",options="header",]
 |=======================================================================
 |*Rev* |*Changes* |*Date* |*By*
 |A4 |Preliminary |January 4, 2013 |GC
@@ -429,11 +429,13 @@ The board can be configured in several different ways, but we will
 discuss the two most common scenarios as described in the Quick Start
 Guide card that comes in the box.
 
-* Tethered to a PC via the USB cable o Board is accessed as a storage
-drive o Or a RNDIS Ethernet connection.
-* Standalone desktop o Display o Keyboard and mouse
-
-o External 5V power supply
+* Tethered to a PC via the USB cable
+** Board is accessed as a storage drive 
+** Or a RNDIS Ethernet connection.
+* Standalone desktop 
+** Display
+** Keyboard and mouse
+** External 5V power supply
 
 Each of these configurations is discussed in general terms in the
 following sections.
@@ -464,35 +466,30 @@ this should rarely be necessary.
 
 1. Connect the small connector on the USB cable to the board as shown
 in <<figure-3>>. The connector is on the bottom side of the board.
-
-[[figure-3]]
++
+[[figure-3, Figure 3]]
 .USB Connection to the Board
 image:media/image9.jpg[media/image9.jpg,title="media/image9.jpg",width=451,height=206]
-
 2.  Connect the large connector of the USB cable to your PC or laptop
 USB port.
 3.  The board will power on and the power LED will be on as shown in
-*Figure 4* below.
-
+<<figure-4>> below.
++
+[[figure-4,Figure 4]]
+.Board Power LED
 image:media/image10.jpg[media/image10.jpg,title="media/image10.jpg",width=401,height=267]
-
-[[figure-4.-board-power-led]]
-Figure 4. Board Power LED
-
 4. When the board starts to the booting process started by the process
-of applying power, the LEDs will come on in sequence as shown in *Figure
-5* below. It will take a few seconds for the status LEDs to come on, so
+of applying power, the LEDs will come on in sequence as shown in <<figure-5>>
+below. It will take a few seconds for the status LEDs to come on, so
 be patient. The LEDs will be flashing in an erratic manner as it begins
 to boot the Linux kernel.
-
++
+[[figure-5,Figure 5]]
+.Board Boot Status
 image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
 
-[[figure-5.-board-boot-status]]
-Figure 5. Board Boot Status
-
 [[accessing-the-board-as-a-storage-drive]]
-3.3.2 Accessing the Board as a Storage Drive
-++++++++++++++++++++++++++++++++++++++++++++
+==== 3.3.2 Accessing the Board as a Storage Drive
 
 The board will appear around a USB Storage drive on your PC after the
 kernel has booted, which will take a round 10 seconds. The kernel on the
@@ -2546,12 +2543,13 @@ PRU1
 * 13 outputs or 14 inputs
 * UART0_TXD, UART0_RXD, UART0_CTS, UART0_RTS
 
-*Table 11* below shows which PRU-ICSS signals can be accessed on the
+<<table-11>> below shows which PRU-ICSS signals can be accessed on the
 BeagleBone Black and on which connector and pins they are accessible
 from. Some signals are accessible on the same pins.
 
+[[table-11]]
 .Table 11. PRU0 and PRU1 Access
-[cols="1,1,1,2,4,4,4",options="header",stripes=even]
+[cols="2,2,3,4,8,8,8",options="header",stripes=even]
 |=======================================================================
 | |*PIN* |*PROC* |*NAME* | | |
 |P8 |11 |R12 |GPIO1_13 | |*pr1_pru0_pru_r30_15 (Output)* |
