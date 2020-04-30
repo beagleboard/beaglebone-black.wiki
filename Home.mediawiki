@@ -48,7 +48,7 @@ List of frequently asked questions concerning the BeagleBone Black. It will be u
 
 UPDATED INFORMATION
 
-You may use the Beaglebone Black design materials as you choose. There are no licences involved in the usage of the BeagleBone Black design materials. We do not encourage the use of the board that we manufacture under the BeagleBoard.org logo in commercial products. We are not able to schedule parts and arrange for production for orders that we cannot see. Meeting demand is difficult as a result.<br>
+You may use the Beaglebone Black design materials as you choose. We do not encourage the use of the board that we manufacture under the BeagleBoard.org logo in commercial products. We are not able to schedule parts and arrange for production for orders that we cannot see. Meeting demand is difficult as a result.<br>
 In addition, we will make revisions to the board as we find necessary and we will not continue to make older revisions. This can result in supply and compatibility issues for those using them in a product.<br>
 When used in a product, the end customer is responsible for its use in their product. BeagleBoard.org does not guarantee that it will work in any particular application or use case.<br>
 Changes in components used on the production of these boards such as memory devices, may affect operation of the board, either positively or negatively.<br> 
@@ -60,7 +60,7 @@ Changes in components used on the production of these boards such as memory devi
  171 Second Street, Suite 300
  San Francisco, California, 94105, USA.<br>
 
- All derivative works released back into the public domain are to be attributed as based on the
+ All derivative works released publicly are to be attributed as based on the
  work created by Gerald Coley of BeagleBoard.org.<br>
 
  For more information, see [http://creativecommons.org/license/results-one?license_code=by-sa Creative Commons Attribution-ShareAlike 3.0 Unported License] <br>
@@ -391,7 +391,7 @@ Mentor has also recently released a PADS version of the board at [http://www.pad
 
 Upverter has a version uploaded (unverififed) [https://upverter.com/Beagle/afdfe0be7c0bcec5/BeagleBoneBlack/ Upverter BeagleBone Black].<br>
 
-You can find the Solid Works and 3D PDF files provided AS-IS at [https://github.com/lgxlogic 3D Models]<br>
+You can find the Solid Works and 3D PDF files provided AS-IS at [https://github.com/jadonk/BeagleBoneBlack-3D-Model 3D Models]<br>
 
 A GitHub repo is available with all revisions of the documentation - https://github.com/beagleboard/BeagleBone-Black
 
