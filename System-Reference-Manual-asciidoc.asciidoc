@@ -2558,9 +2558,9 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 [[table-12,Table 12]]
 .Table 12. Expansion Header P8 Pinout
-[orientation=landscape,cols="1,1,2,2,2,2,2,2",options="header",]
+[orientation=landscape,cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
 |=======================================================================
-|*PIN* |*PROC* |*NAME* |*MODE0* |*MODE1* |*MODE2* |*MODE3* |*MODE4*
+| *PIN* | *PROC* | *NAME* | *MODE0* | *MODE1* | *MODE2* | *MODE3* | *MODE4* | *MODE5* | *MODE6* | *MODE7*
 |1,2 | |*GND*
 
 |3 |R9 |GPIO1_6 |gpmc_ad6 |mmc1_dat6 | | |
