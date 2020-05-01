@@ -5,24 +5,31 @@
 :toclevels: 3
 :toc-placement!:
 
+___________________
+*Reference Manual *
+___________________
+
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400,align="center"]
 
-[.text-center]
+_________________________
 *BeagleBone Black*
 
-[.text-center]
 *System Reference Manual*
+_________________________
+
 
 *Revision C.2 (wiki to PDF snapshot)*
 
 *Last PDF conversion: April 30, 2020*
 
+______________________________________________________________________________________________________________________________________________________
 *Maintaining editor: Jason Kridner* _jkridner@beagleboard.org_
 
 *Original author (latest May 22, 2014): Gerald Coley*
 _gcoley1@emprodesign.com_
 
 *Contributing Editor: Robert P J Day*
+______________________________________________________________________________________________________________________________________________________
 
 == THIS DOCUMENT
 

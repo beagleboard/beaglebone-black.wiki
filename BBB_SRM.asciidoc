@@ -1,13 +1,13 @@
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image3.jpeg[image,width=568,height=346]
+image:media2/media/image3.jpeg[image,width=568,height=346]
 
 *BeagleBone Black*
 
@@ -19,16 +19,16 @@ _________________________
 Revision C.1 May 22, 2014
 +++++++++++++++++++++++++
 
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 *Author: Gerald Coley gerald@beagleboard.org*
 
 *Contributing Editor: Robert P J Day*
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 
 *THIS DOCUMENT*
 
@@ -69,7 +69,7 @@ _________________________________________________
 http://circuitco.com/support/index.php?title=BeagleBoneBlack&LATEST_PRODUCTION_FILES_.28A5A.29[TION_FILES_.28A5A.29]*
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
@@ -101,9 +101,9 @@ meet your requirements.
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-1]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -161,9 +161,9 @@ l’autorité de l'utilisateur pour actionner l'équipement.
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-2]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -243,9 +243,9 @@ not in_
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-3]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -284,8 +284,7 @@ needed, the customer will pay all shipping costs_.
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[before-returning-the-board-please-visit-beagleboard.orgsupport]]
-Before returning the board, please visit BeagleBoard.org/support
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+=== Before returning the board, please visit BeagleBoard.org/support
 
 _________________________________________________________________________________________________________________________________________
 For up to date SW images and technical information refer to
@@ -307,9 +306,9 @@ All boards received without RMA approval will not be worked on.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-4]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 *Reference Manual *
 
@@ -395,13 +394,12 @@ link:#_bookmark122[Figure 36. microSD Design 65]
 _________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-5]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 [[reference-manual]]
- Reference Manual
-++++++++++++++++++
+=== Reference Manual
 
 ___________________________________________________________________________________
 link:#_bookmark124[Figure 37. User LEDs 66]
@@ -495,9 +493,9 @@ Location 124]
 ___________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-6]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 *Reference Manual *
 
@@ -550,9 +548,9 @@ link:#_bookmark229[Table 21. Expansion Voltages 112]
 ________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-7]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -589,9 +587,9 @@ change will always result in a document change.
 _________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-8]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -971,9 +969,9 @@ __
 |=======================================================================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-9]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1028,9 +1026,9 @@ functionality resulted from this change.
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-10]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1064,9 +1062,9 @@ changes from this point forward.
 _________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-11]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1102,16 +1100,16 @@ experience where the board can be used immediately with no other
 equipment needed.
 _________________________________________________________________________________________________________________________________________________________
 
-image:media/image4.jpeg[image,width=564,height=399]
+image:media2/media/image4.jpeg[image,width=564,height=399]
 
 _______________________________________
 [[_bookmark16]]**Figure 1. In The Box**
 _______________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-12]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1162,16 +1160,16 @@ Firefox or Chrome on the PC, IEx will not work properly. *Figure 2*
 shows this configuration.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image5.jpeg[image,width=626,height=166]
+image:media2/media/image5.jpeg[image,width=626,height=166]
 
 ___________________________________________________
 [[_bookmark19]]**Figure 2. Tethered Configuration**
 ___________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-13]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -1186,7 +1184,7 @@ ________________________________________________________________________________
 1.  Connect the small connector on the USB cable to the board as shown
 in *Figure 4*. The connector is on the bottom side of the board.
 
-image:media/image6.jpeg[image,width=450,height=206]
+image:media2/media/image6.jpeg[image,width=450,height=206]
 
 ________________________________________________________
 [[_bookmark21]]**Figure 3. USB Connection to the Board**
@@ -1201,16 +1199,16 @@ ______
 below.
 ______
 
-image:media/image7.jpeg[image,width=399,height=256]
+image:media2/media/image7.jpeg[image,width=399,height=256]
 
 ____________________________________________
 [[_bookmark22]]**Figure 4. Board Power LED**
 ____________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-14]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1222,7 +1220,7 @@ of applying power, the LEDs will come on in sequence as shown in *Figure
 be patient. The LEDs will be flashing in an erratic manner as it begins
 to boot the Linux kernel.
 
-image:media/image8.jpeg[image,width=538,height=245]
+image:media2/media/image8.jpeg[image,width=538,height=245]
 
 ______________________________________________
 [[_bookmark23]]**Figure 5. Board Boot Status**
@@ -1246,9 +1244,9 @@ a display showing the Quick Start Guide.
 screen.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-15]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1266,7 +1264,7 @@ however require certain common PC accessories. These accessories and
 instructions are described in the following section.
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image9.jpeg[image,width=353,height=402]
+image:media2/media/image9.jpeg[image,width=353,height=402]
 
 _________________________________________________________________
 [[_bookmark26]]**Figure 6. Desktop Configuration**
@@ -1290,9 +1288,9 @@ audio capability).
 may need to use a USB Hub if your keyboard and mouse requires two ports.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-16]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -1307,7 +1305,7 @@ HDMI monitor. Refer to your monitor Owner’s Manual for the location of
 your HDMI port. If you have a DVI-D Monitor go to *Step 3*, otherwise
 proceed to *Step 4.*
 
-image:media/image10.jpeg[image,width=251,height=88]
+image:media2/media/image10.jpeg[image,width=251,height=88]
 
 ___________________________________________________________________
 [[_bookmark29]]**Figure 7. Connect microHDMI Cable to the Monitor**
@@ -1318,32 +1316,32 @@ addition to your HDMI cable. An example is shown in *Figure 8* below
 from two perspectives. If you use this configuration, you will not have
 audio support.
 
-__________________________________________________
-image:media/image11.jpeg[image]To the Monitor
+____________________________________________________
+image:media2/media/image11.jpeg[image]To the Monitor
 
 [[_bookmark30]]**Figure 8. DVI-D to HDMI Adapter**
-__________________________________________________
+____________________________________________________
 
 1.  If you have a single wireless keyboard and mouse combination such as
 seen in Figure *9* below, you need to plug the receiver in the USB host
 port of the board as shown in *Figure 10*.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-17]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image12.jpeg[image,width=236,height=108]
+image:media2/media/image12.jpeg[image,width=236,height=108]
 
 [[_bookmark31]]**Figure 9. Wireless Keyboard and Mouse Combo**
 
-____________________________________________________
-image:media/image13.jpeg[image,width=266,height=221]
-____________________________________________________
+___________________________________________________________
+image:media2/media/image13.jpeg[image,width=266,height=221]
+___________________________________________________________
 
 [[_bookmark32]]**Figure 10. Connect Keyboard and Mouse Receiver to the
 Board**
@@ -1356,7 +1354,7 @@ supply up to 500mA, so if you plan to load it down, it will need to be
 externally powered.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image14.jpeg[image]
+image:media2/media/image14.jpeg[image]
 
 _____________________________________________________
 [[_bookmark33]]**Figure 11. Keyboard and Mouse Hubs**
@@ -1372,15 +1370,15 @@ work.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-18]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image17.jpeg[image,width=431,height=256]
+image:media2/media/image17.jpeg[image,width=431,height=256]
 
 _______________________________________________________
 [[_bookmark34]]**Figure 12. Ethernet Cable Connection**
@@ -1394,7 +1392,7 @@ shown in
 
 *Figure 13* below.
 
-image:media/image18.jpeg[image,width=618,height=298]
+image:media2/media/image18.jpeg[image,width=618,height=298]
 
 [[_bookmark36]]**Figure 13. External DC Power**
 _________________________________________________________________________________
@@ -1405,15 +1403,15 @@ connector is on the bottom side of the board as shown in *Figure 14*
 below.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-19]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image19.jpeg[image,width=540,height=227]
+image:media2/media/image19.jpeg[image,width=540,height=227]
 
 ____________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark37]]**Figure 14. Connect microHDMI Cable to the Board**
@@ -1433,7 +1431,7 @@ the status LEDs to come on, so be patient. The LEDs will be flashing in
 an erratic manner as it boots the Linux kernel.
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image8.jpeg[image,width=538,height=245]
+image:media2/media/image8.jpeg[image,width=538,height=245]
 
 ______________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark38]]**Figure 15. Board Boot Status**
@@ -1444,9 +1442,9 @@ once the Linux kernel has booted.
 ______________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-20]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1473,7 +1471,7 @@ the one in the figure, but it will be very similar.
 4.  And at this point you are ready to go! *Figure 16* shows the desktop
 after booting.
 
-image:media/image20.jpeg[image,width=511,height=288]
+image:media2/media/image20.jpeg[image,width=511,height=288]
 
 ____________________________________________
 [[_bookmark39]]**Figure 16. Desktop Screen**
@@ -1486,9 +1484,9 @@ ____________________________________________
 3.  Remove the power jack.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-21]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1539,9 +1537,9 @@ DigiKey, and Circuitco.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-22]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1602,9 +1600,9 @@ function.
 * GPIO3_21 has a 24.576 MHZ clock on it.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-23]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1619,9 +1617,9 @@ the clock. While this disables audio to the HDMI, the fact that you want
 to use this pin for something else, does the same thing.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-24]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1882,9 +1880,9 @@ ______________________
 |=======================================================================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-25]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1902,13 +1900,13 @@ ________________________________________________________________________________
 
 1.  [[_bookmark45]][[bookmark45]]**Connectors, LEDs, and Switches**
 
-_________________________________________________________________________________________________________________________________________________________________
-image:media/image21.jpeg[image,width=492,height=323]**Figure 17** below
-shows the locations of the connectors, LEDs, and switches on the PCB
-layout of the board.
+________________________________________________________________________________________________________________________________________________________________________
+image:media2/media/image21.jpeg[image,width=492,height=323]**Figure 17**
+below shows the locations of the connectors, LEDs, and switches on the
+PCB layout of the board.
 
 [[_bookmark46]]**Figure 17. Connectors, LEDs and Switches**
-_________________________________________________________________________________________________________________________________________________________________
+________________________________________________________________________________________________________________________________________________________________________
 
 * *DC Power* is the main DC input that accepts 5V power.
 * *Power Button* alerts the processor to initiate the power down
@@ -1928,9 +1926,9 @@ the board..
 BT, Keyboard, etc.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-26]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1943,7 +1941,7 @@ ________________________________________________________________________________
 layout of the board.
 ___________________________________________________________________________________________
 
-image:media/image22.jpeg[image,width=578,height=419]
+image:media2/media/image22.jpeg[image,width=578,height=419]
 
 ____________________________________________
 [[_bookmark48]]**Figure 18. Key Components**
@@ -1960,9 +1958,9 @@ the board.
 adapter.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-27]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -1986,7 +1984,7 @@ __________________________________________________________________________
 Black.
 __________________________________________________________________________
 
-image:media/image23.jpeg[image,width=504,height=455]
+image:media2/media/image23.jpeg[image,width=504,height=455]
 
 _____________________________________________________________
 [[_bookmark51]]**Figure 19. BeagleBone Black Key Components**
@@ -2001,9 +1999,9 @@ The revision B board has moved to the Sitara AM3358BZCZ100 device.
 __________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-28]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2078,9 +2076,9 @@ As mentioned earlier, there are four boot modes:
 ________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-29]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2145,9 +2143,9 @@ for the DDR3L. The
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-30]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -2221,9 +2219,9 @@ board, but if there is a cape
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-31]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -2296,9 +2294,9 @@ that an excess current flow was detected and the PMIC has shut down.
 * Four blue LEDs that can be controlled via the SW by setting GPIO pins.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-32]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -2365,9 +2363,9 @@ not be present or are limited to the BeagleBone Black. These include:
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-33]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 [[reference-manual-1]]
  Reference Manual
@@ -2388,9 +2386,9 @@ link:#do-not-apply-voltage-to-any-io-pin-when-power-is-not-supplied-to-the-board
 ___________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-34]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2411,16 +2409,16 @@ those who may be concerned, *Figure 20* is the same figure as *Figure
 is closer to the topics to follow.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image23.jpeg[image,width=504,height=455]
+image:media2/media/image23.jpeg[image,width=504,height=455]
 
 ____________________________________________________________
 [[_bookmark71]]**Figure 20. BeagleBone Black Block Diagram**
 ____________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-35]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2435,7 +2433,7 @@ ______________________________________________________________________________
 board.
 ______________________________________________________________________________
 
-image:media/image24.png[image]
+image:media2/media/image24.png[image]
 
 _____________________________________________________________________________________________
 [[_bookmark73]]**Figure 21. High Level Power Block Diagram**
@@ -2472,9 +2470,9 @@ solution size.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-36]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -2496,9 +2494,9 @@ http://www.ti.com/product/tps65217C[_http://www.ti.com/product/tps65217C_].
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-37]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _______________________________________________________________
 *Reference Manual *
@@ -2506,16 +2504,16 @@ _______________________________________________________________
 *Figure 22* is the high level block diagram of the *TPS65217C*.
 _______________________________________________________________
 
-image:media/image27.png[image,width=551,height=625]
+image:media2/media/image27.png[image,width=551,height=625]
 
 _____________________________________________________
 [[_bookmark75]]**Figure 22. TPS65217C Block Diagram**
 _____________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-38]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2528,7 +2526,7 @@ _________________________________________________________________________
 *TPS65217C*.
 _________________________________________________________________________
 
-image:media/image28.png[image]
+image:media2/media/image28.png[image]
 
 DGND DGND
 
@@ -2549,9 +2547,9 @@ the 5VDC jack on the board.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-39]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2572,11 +2570,11 @@ ________________________________________________________________________________
 
 U2
 
-________________________________________________________________
-image:media/image34.png[image]image:media/image36.png[image]DGND
+______________________________________________________________________________
+image:media2/media/image34.png[image]image:media2/media/image36.png[image]DGND
 
 [[_bookmark79]]**Figure 24. USB Power Connections**
-________________________________________________________________
+______________________________________________________________________________
 
 1.  [[_bookmark80]][[bookmark80]]**Power Selection**
 
@@ -2608,9 +2606,9 @@ pin low at the correct time to power
 _______________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-40]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -2735,9 +2733,9 @@ board.
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-41]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2940,9 +2938,9 @@ the power down process.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-42]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -2988,9 +2986,9 @@ support.
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-43]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -3003,7 +3001,7 @@ ____________________________________________________________________________
 *TPS65217C*.
 ____________________________________________________________________________
 
-image:media/image37.jpeg[image,width=562,height=484]
+image:media2/media/image37.jpeg[image,width=562,height=484]
 
 _________________________________________
 [[_bookmark88]]**Figure 25. Power Rails**
@@ -3025,9 +3023,9 @@ for the processor rails and can provide up to 400mA.
 _____________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-44]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -3079,9 +3077,9 @@ devices can support this voltage setting of 1.35V.
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-45]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -3098,7 +3096,7 @@ diagrams. It is from the processor datasheet supplied by Texas
 Instruments.
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image38.png[image,width=487,height=394]
+image:media2/media/image38.png[image,width=487,height=394]
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark89]]**Figure 26. Power Rail Power Up Sequencing**
@@ -3110,15 +3108,15 @@ refer to the TPS65217C datasheet for more information.
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-46]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image39.png[image,width=221,height=185]
+image:media2/media/image39.png[image,width=221,height=185]
 
 [[_bookmark90]]**Figure 27. TPS65217C Power Sequencing Timing**
 
@@ -3140,7 +3138,7 @@ processor. It is a cut from the PDF form of the schematic and reflects
 what is on the schematic.
 ________________________________________________________________________________________________________________________________________________________________
 
-image:media/image40.png[image,width=556,height=162]
+image:media2/media/image40.png[image,width=556,height=162]
 
 [[_bookmark93]]**Figure 28. Power Processor Interfaces**
 
@@ -3156,9 +3154,9 @@ process of the processor. Once the RTC rail powers
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-47]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -3225,9 +3223,9 @@ to respond to a wake up event.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-48]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -3269,15 +3267,15 @@ http://www.ti.com/product/am3358[_http://www.ti.com/product/am3358_.]
 ______________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-49]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image41.png[image,width=488,height=502]
+image:media2/media/image41.png[image,width=488,height=502]
 
 _____________________________________________________________
 [[_bookmark98]]**Figure 29. Sitara AM3358BZCZ Block Diagram**
@@ -3286,9 +3284,9 @@ _____________________________________________________________
 _____________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-50]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -3579,13 +3577,13 @@ ______________________________________________________________
 C21
 ______________________________________________________________
 
-image:media/image42.png[image]DGND
+image:media2/media/image42.png[image]DGND
 
 _________________________________________________
 [[_bookmark103]]**Figure 30. Processor Crystals**
 _________________________________________________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-52]]
 REF: BBONEBLK_SRM BeagleBone Black System Rev C.1
@@ -3619,7 +3617,7 @@ ________________________________________________________________________________
 
 VDD_3V3A
 
-image:media/image43.png[image]1%
+image:media2/media/image43.png[image]1%
 
 ,10V
 
@@ -3629,7 +3627,7 @@ ____
 9,11
 ____
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ____________________________________________________
 AM3359
@@ -3640,9 +3638,9 @@ This change is also in all revisions after A5D.
 ____________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-53]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -3727,15 +3725,15 @@ ________________________________________________________________________________
 
 3
 
-____________________________________
+___________________________________________
 R97
 
 R96
 
-image:media/image48.png[image]10K,1%
-____________________________________
+image:media2/media/image48.png[image]10K,1%
+___________________________________________
 
-image:media/image51.png[image]1.5K,1%
+image:media2/media/image51.png[image]1.5K,1%
 
 ______________
 U12
@@ -3938,7 +3936,7 @@ B1 B9 D1 D8 E2 E8 F9
 
 DGND
 
-image:media/image52.png[image]VDDS_DDR __R__98
+image:media2/media/image52.png[image]VDDS_DDR __R__98
 
 10K,1%
 
@@ -3987,7 +3985,7 @@ DGND
 DGND
 ____
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark108]]**Figure 32. DDR3L Memory Design**
@@ -4000,9 +3998,9 @@ referenced to VREFCA.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-55]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -4040,16 +4038,16 @@ rail that powers the processor DDR rail and the DDR3L device itself.
 connection to the DDR3L memory device and the processor.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image53.png[image,width=371,height=256]
+image:media2/media/image53.png[image,width=371,height=256]
 
 ________________________________________________
 [[_bookmark111]]**Figure 33. DDR3L VREF Design**
 ________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-56]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -4121,7 +4119,7 @@ compensate for any capacitance on the board.
 VDD_3V3B
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image54.png[image]VDD_3V3B
+image:media2/media/image54.png[image]VDD_3V3B
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 U5A
@@ -4130,7 +4128,7 @@ U7
 
 U13
 
-image:media/image58.png[image]A3
+image:media2/media/image58.png[image]A3
 
 AM3358_ZCZ
 
@@ -4142,13 +4140,13 @@ _R162_
 
 MEM_MNAND_2GB
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27][[_bookmark115]]**Figure
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27][[_bookmark115]]**Figure
 34. eMMC Memory Design**
 
 The pins used by the eMMC1 in the boot mode are listed below in *Table
 6*.
 
-image:media/image61.png[image,width=528,height=112][[_bookmark116]]*Table
+image:media2/media/image61.png[image,width=528,height=112][[_bookmark116]]*Table
 6. eMMC Boot Pins*
 
 For eMMC devices the ROM will only support raw mode. The ROM Code reads
@@ -4160,9 +4158,9 @@ booting image shall not exceed 128KB in size. However it is possible to
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-58]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -4370,7 +4368,7 @@ ___________________
 *Reference Manual *
 ___________________
 
-image:media/image62.png[image,width=471,height=176]
+image:media2/media/image62.png[image,width=471,height=176]
 
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark119]]**Figure 35. EEPROM Design Rev A5**
@@ -4401,12 +4399,12 @@ ______________________________________________________________________
 
 VDD_3V3B
 
-image:media/image63.png[image]C153 10uF,10V
+image:media2/media/image63.png[image]C153 10uF,10V
 
 C154 0.1uf ,6.3V
 ______________________________________________________________________
 
-image:media/image67.png[image,height=16]DGND
+image:media2/media/image67.png[image,height=16]DGND
 
 U5A
 
@@ -4468,7 +4466,7 @@ DGND
 MOLEX 502570-001
 __________________________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 _________________________________________________________________________________________________________________
 [[_bookmark122]]**Figure 36. microSD Design**
@@ -4513,9 +4511,9 @@ There are four user LEDs on the BeagleBone Black. These are connected to
 GPIO pins on the processor. *Figure 37* shows the interfaces for the
 user LEDs.
 
-image:media/image68.png[image]SY S_5V
+image:media2/media/image68.png[image]SY S_5V
 
-image:media/image73.png[image]R72 820,5%
+image:media2/media/image73.png[image]R72 820,5%
 
 R73 820,5%
 
@@ -4600,7 +4598,7 @@ DGND
 DGND
 ___________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 _____________________________________________________________________________
 [[_bookmark124]]**Figure 37. User LEDs**
@@ -4612,9 +4610,9 @@ processor.
 _____________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-61]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________
 *Reference Manual *
@@ -4739,16 +4737,16 @@ from HI to LO which changes the boot order.
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-62]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
 
 VDD_3V3A
 
-image:media/image74.png[image]DGND
+image:media2/media/image74.png[image]DGND
 
 [[_bookmark128]]**Figure 38. Processor Boot Configuration Design**
 
@@ -4769,16 +4767,16 @@ Based on the selected option found in *Figure 39* below, each of the
 boot sequences for each of the two settings is shown.
 __________________________________________________________________________________________________________________________
 
-image:media/image75.png[image,width=579,height=119]
+image:media2/media/image75.png[image,width=579,height=119]
 
 ___________________________________________________________
 [[_bookmark130]]**Figure 39. Processor Boot Configuration**
 ___________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-63]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -4825,9 +4823,9 @@ made in this design for the board.
 ___________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-64]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -4843,7 +4841,7 @@ _________________________________________________________________________
 VDD_PHY A
 
 ___________________________________________________________________________________________________________
-image:media/image76.png[image]DGND DGND
+image:media2/media/image76.png[image]DGND DGND
 
 [[_bookmark135]]**Figure 41. Ethernet Connector Interface**
 
@@ -4870,7 +4868,7 @@ following sections.
 VDD_PHY A
 __________________________________________________________________________________________________________________________________________________________
 
-image:media/image86.png[image]VDD_3V3B
+image:media2/media/image86.png[image]VDD_3V3B
 
 ______________
 C131 C132 C133
@@ -4968,16 +4966,16 @@ _____________
 
 25.000MHz XTAL150SMD_125X196
 
-____________________________________________________________________________________________________________
+__________________________________________________________________________________________________________________________
 C143 30pF,50V
 
 DGND
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]DGND
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]DGND
 DGND
 
 [[_bookmark137]]**Figure 42. Ethernet PHY, Power, Reset, and Clocks**
-____________________________________________________________________________________________________________
+__________________________________________________________________________________________________________________________
 
 1.  _*VDD_3V3B Rail*_
 
@@ -4999,9 +4997,9 @@ that may be seen on the VDD_3V3B rail.
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-66]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5042,7 +5040,7 @@ value pull up resistors are used. *Figure 43* below shows the three mode
 pin resistors.
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image95.png[image]VDD_3V3B
+image:media2/media/image95.png[image]VDD_3V3B
 
 _______________________________________________________________________________________
 [[_bookmark139]]**Figure 43. Ethernet PHY Mode Pins**
@@ -5052,9 +5050,9 @@ auto-negotiation.
 _______________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-67]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5216,9 +5214,9 @@ software change.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-68]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5258,9 +5256,9 @@ that round out the video interface from the processor.
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-69]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5268,7 +5266,7 @@ ___________________
 U11
 ___________________
 
-image:media/image96.png[image]DGND
+image:media2/media/image96.png[image]DGND
 
 [[_bookmark145]]**Figure 44. HDMI Framer Processor Interface**
 
@@ -5285,12 +5283,12 @@ ________________________________________________________________________________
 
 [[_bookmark147]]**Table 10. TDA19988 I2C Address**
 
-image:media/image97.png[image,width=551,height=64]
+image:media2/media/image97.png[image,width=551,height=64]
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-70]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5332,7 +5330,7 @@ if the need was there to use the pin on the expansion header. *Figure
 45* shows the oscillator circuitry.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image98.jpeg[image]
+image:media2/media/image98.jpeg[image]
 
 ___________________________________________________
 [[_bookmark150]]**Figure 45. 24.576MHZ Oscillator**
@@ -5360,10 +5358,10 @@ ________
 HDMI_1V8
 ________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ________________________________________________________________________________________________________________
-image:media/image100.png[image]TDA19988
+image:media2/media/image100.png[image]TDA19988
 
 DGND
 
@@ -5374,9 +5372,9 @@ tolerant allowing for direct connection.
 ________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-72]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -5388,10 +5386,10 @@ ________________________________________________________________________________
 *Figure 47* shows the design of the interface between the HDMI Framer
 and the connector.
 
-image:media/image102.png[image] _DVI_+5V _
+image:media2/media/image102.png[image] _DVI_+5V _
 ________________________________________________________________________________________
 
-image:media/image124.png[image,height=16]
+image:media2/media/image124.png[image,height=16]
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________
 DGND DGND
@@ -5429,17 +5427,17 @@ _______
 
 R52
 
-__________________________________
+_________________________________________
 U8 10K,1%
 
 USB1_VBUS
 
 FB8
 
-image:media/image125.png[image]1 2
+image:media2/media/image125.png[image]1 2
 
 0.1Ohm,0805
-__________________________________
+_________________________________________
 
 FB7
 
@@ -5540,14 +5538,14 @@ ___________
 
 TPD4S012
 
-____________________________________________________________________________________________________________________________________________________
+__________________________________________________________________________________________________________________________________________________________________
 DGND
 
 USB1_OCn 3
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27][[_bookmark156]]**Figure
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27][[_bookmark156]]**Figure
 48. USB Host Circuitry**
-____________________________________________________________________________________________________________________________________________________
+__________________________________________________________________________________________________________________________________________________________________
 
 1.  [[_bookmark157]][[bookmark157]]**Power Switch**
 
@@ -5575,9 +5573,9 @@ a .1 ohm resistor.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-74]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 [[reference-manual-2]]
  Reference Manual
@@ -5624,16 +5622,16 @@ __________________________________________________________
 *Figure 49* is a high level block diagram of the PRU-ICSS.
 __________________________________________________________
 
-image:media/image132.png[image,width=414,height=258]
+image:media2/media/image132.png[image,width=414,height=258]
 
 _____________________________________________________
 [[_bookmark163]]**Figure 49. PRU-ICSS Block Diagram**
 _____________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-75]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -6218,9 +6216,9 @@ ____________________________
 |============================================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-76]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -6253,7 +6251,7 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *Figure 50* shows the location of the expansion connectors.
 
-image:media/image133.jpeg[image,width=287,height=394]
+image:media2/media/image133.jpeg[image,width=287,height=394]
 
 [[_bookmark168]]**Figure 50. Expansion Connector Location**
 
@@ -6262,9 +6260,9 @@ original BeagleBone.
 _______________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-77]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -6295,7 +6293,7 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
@@ -7923,9 +7921,9 @@ ________
 |==================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-78]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -7977,7 +7975,7 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
@@ -9400,9 +9398,9 @@ enable HDMI audio. To use this pin the oscillator must be disabled._*_
 __________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-79]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9421,7 +9419,7 @@ BeagleBone. The connector has a 2.1mm diameter center post (5VDC) and a
 5.5mm diameter outer dimension on the barrel (GND).
 _______________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image134.jpeg[image]
+image:media2/media/image134.jpeg[image]
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark174]]**Figure 51. 5VDC Power Jack**
@@ -9432,9 +9430,9 @@ headers. Using a higher current power supply will not damage the board.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-80]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9452,7 +9450,7 @@ is provided with the board. The cable can also be used to power the
 board.
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image135.jpeg[image]
+image:media2/media/image135.jpeg[image]
 
 ________________________________________________________________________________
 [[_bookmark176]]**Figure 52. USB Client Connector**
@@ -9462,9 +9460,9 @@ to a PC.
 ________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-81]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9479,7 +9477,7 @@ There is a single USB Host connector on the board and is shown in
 *Figure 53* below.
 ____________________________________________________________________________________
 
-image:media/image135.jpeg[image]
+image:media2/media/image135.jpeg[image]
 
 ____________________________________________________________________________________________________________________________________
 [[_bookmark178]]**Figure 53. USB Host Connector**
@@ -9489,9 +9487,9 @@ If more current or ports is needed, then a HUB can be used.
 ____________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-82]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9507,7 +9505,7 @@ special serial cable that is plugged into the serial header as shown in
 *Figure 54* below.
 __________________________________________________________________________________________________________________________________________________________________
 
-image:media/image135.jpeg[image]
+image:media2/media/image135.jpeg[image]
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark180]]**Figure 54. Serial Debug Header**
@@ -9516,7 +9514,7 @@ Two signals are provided, TX and RX on this connector. The levels on
 these signals are 3.3V. In order to access these signals, a FTDI USB to
 Serial cable is recommended as shown in *Figure 55* below.
 
-image:media/image136.jpeg[image]Serial Debug Cable Pin 1
+image:media2/media/image136.jpeg[image]Serial Debug Cable Pin 1
 
 [[_bookmark181]]**Figure 55. FTDI USB to Serial Adapter**
 
@@ -9528,9 +9526,9 @@ http://www.ftdichip.com/Support/Documents/DataSheets/Cables/DS_TTL-232R_CABLES.p
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-83]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -9576,7 +9574,7 @@ ________
 ________________________________________________
 *Figure 56* shows the pin location on the board.
 
-image:media/image137.jpeg[image]PIN 1
+image:media2/media/image137.jpeg[image]PIN 1
 
 PIN4
 
@@ -9586,9 +9584,9 @@ PIN 5
 ________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-84]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9603,7 +9601,7 @@ Access to the HDMI interface is through the HDMI connector that is
 located on the bottom side of the board as shown in *Figure 57* below.
 _________________________________________________________________________________________________________________________________________
 
-image:media/image135.jpeg[image]
+image:media2/media/image135.jpeg[image]
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark185]]**Figure 57. HDMI Connector**
@@ -9613,16 +9611,16 @@ limitations we had in finding a place to fit the connector. It requires
 a microHDMI to HDMI cable as shown in *Figure 58* below. The cable can
 be purchased from several different sources.
 
-image:media/image138.jpeg[Mediabridge Micro-HDMI to HDMI Cable with
-Ethernet - 6 Feet - FLEX Series High Speed,width=195,height=195]
+image:media2/media/image138.jpeg[Mediabridge Micro-HDMI to HDMI Cable
+with Ethernet - 6 Feet - FLEX Series High Speed,width=195,height=195]
 
 [[_bookmark186]]**Figure 58. HDMI Cable**
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-85]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9638,7 +9636,7 @@ as shown in
 
 *Figure 59* below. The microSD card is not supplied with the board.
 
-image:media/image135.jpeg[image]microSD Connector
+image:media2/media/image135.jpeg[image]microSD Connector
 
 [[_bookmark188]]**Figure 59. microSD Connector**
 
@@ -9653,9 +9651,9 @@ Do not pull the SD card out or you could damage the connector.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-86]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9665,16 +9663,16 @@ ___________________
 Ethernet
 ++++++++
 
-_______________________________________________________________________________________________________________________________________________
-image:media/image135.jpeg[image]The board comes with a single 10/100
-Ethernet interface located next to the power jack as shown in *Figure
-60*.
+______________________________________________________________________________________________________________________________________________________
+image:media2/media/image135.jpeg[image]The board comes with a single
+10/100 Ethernet interface located next to the power jack as shown in
+*Figure 60*.
 
 [[_bookmark190]]**Figure 60. Ethernet Connector**
 
 The PHY supports AutoMDX which means either a straight or a swap cable
 can be used
-_______________________________________________________________________________________________________________________________________________
+______________________________________________________________________________________________________________________________________________________
 
 [[jtag-connector]]
 JTAG Connector
@@ -9693,9 +9691,9 @@ http://www.digikey.com/[_www.digikey.com_.]
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-87]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -9746,9 +9744,9 @@ ____________________________________________________________________
 ____________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-88]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -10111,9 +10109,9 @@ not be driving these pins.
 the operation of these pins if used for other functions.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-89]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -10386,9 +10384,9 @@ signal until enabled via Software. This requires a buffer or some other
 form of hold off function enabled by a GPIO pin on the expansion header.
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-90]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -10488,15 +10486,15 @@ ___
 
 7
 
-_________________________________________
+________________________________________________
 WP
 
 VDD_3V3
 
-image:media/image139.png[image]C130 0.1uF
+image:media2/media/image139.png[image]C130 0.1uF
 
 DGND
-_________________________________________
+________________________________________________
 
 DGND
 
@@ -10506,7 +10504,7 @@ SW DIP-2
 CAT24C256W
 __________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark200]]**Figure 61. Expansion Board EEPROM Without Write
@@ -10589,7 +10587,7 @@ at the discretion of the cape designer.
 
 _*Variable & MAC Memory*_
 
-image:media/image145.png[image]U7
+image:media2/media/image145.png[image]U7
 
 VDD_3V3B
 
@@ -10638,7 +10636,7 @@ CAT24C256W
 256KX8
 __________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ___________________________________________________________________
 TP2 TESTPT1
@@ -10647,9 +10645,9 @@ TP2 TESTPT1
 ___________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-93]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -11012,9 +11010,9 @@ ________________________________________________________________________________
 |=======================================================================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-94]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -11057,9 +11055,9 @@ for the AIN signals.
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-95]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ______________________________________________
 *Reference Manual *
@@ -11519,9 +11517,9 @@ __________
 |=============================================
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-96]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -12009,12 +12007,12 @@ __________
  | | | | | | | | | | | | | | | |
 |======================================================
 
-______________________________________________________________________________________________________________________________________________________
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+____________________________________________________________________________________________________________________________________________________________________
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 
 [cols=",,,,,,,,,,",options="header",]
 |===============================
@@ -12361,13 +12359,13 @@ as they appear on the BeagleBone Black.:
 VDD_3V3A
 _______________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image149.png[image]DGND
+image:media2/media/image149.png[image]DGND
 
 __________________________________________________
 [[_bookmark211]]**Figure 63. Expansion Boot Pins**
 __________________________________________________
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 If you plan to use any of these signals, then on power up, these pins
@@ -12382,9 +12380,9 @@ signals should not be driven to allow them to be used for the
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-97]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -12430,7 +12428,7 @@ the last board on the stack, the two 46 pin expansion headers use the
 same connectors. *Figure 64* is a picture of the connector. These are
 dual row 23 position 2.54mm x 2.54mm connectors.
 
-image:media/image150.png[TSHC-1-D,width=65,height=90]
+image:media2/media/image150.png[TSHC-1-D,width=65,height=90]
 
 [[_bookmark214]]**Figure 64. Single Expansion Connector**
 
@@ -12443,15 +12441,15 @@ headers.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-98]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image151.png[image,width=565,height=41]
+image:media2/media/image151.png[image,width=565,height=41]
 
 _________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark215]]**Figure 65. Single Cape Expansion Connector**
@@ -12576,16 +12574,16 @@ same connectors. *Figure 66* is a picture of the connector. These are
 dual row 23 position 2.54mm x 2.54mm connectors.
 ___________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image152.jpeg[image,width=69,height=90]
+image:media2/media/image152.jpeg[image,width=69,height=90]
 
 __________________________________________________
 [[_bookmark218]]**Figure 66. Expansion Connector**
 __________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-99]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -12595,7 +12593,7 @@ to allow insertion into the BeagleBone Black. *Figure 67* is the
 connector configuration for the connector.
 ___________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image153.png[image,width=564,height=54]
+image:media2/media/image153.png[image,width=564,height=54]
 
 ___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark219]]**Figure 67. Stacked Cape Expansion Connector**
@@ -12713,9 +12711,9 @@ one that has the correct mating depth.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-100]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -12732,7 +12730,7 @@ This configuration consists of a combination of the stacking and non-
 stacking style connectors.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image154.png[image,width=569,height=55]
+image:media2/media/image154.png[image,width=569,height=55]
 
 ____________________________________________________________________________
 [[_bookmark222]]**Figure 68. Stacked w/Signal Stealing Expansion
@@ -12766,15 +12764,15 @@ overhang.
 ___________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-101]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image155.jpeg[image,width=552,height=312]
+image:media2/media/image155.jpeg[image,width=552,height=312]
 
 _____________________________________________________________________________________________________________________________________________________________
 [[_bookmark225]]**Figure 69. Connector Pin Insertion Depth**
@@ -12815,9 +12813,9 @@ enabled by the processor.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-102]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -12990,9 +12988,9 @@ ________________________________________________________________________________
 1.  [[_bookmark230]][[bookmark230]]**Expansion Board External Power**
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-103]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
@@ -13052,15 +13050,15 @@ inches.
 ______________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-104]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image156.jpeg[image,width=565,height=364]
+image:media2/media/image156.jpeg[image,width=565,height=364]
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 [[_bookmark233]]**Figure 70. Cape Board Dimensions**
@@ -13095,9 +13093,9 @@ requirements must be adhered to.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-105]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -13123,9 +13121,9 @@ innovate and create new concepts.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-106]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -13138,7 +13136,7 @@ BeagleBone Black Mechanical
 Dimensions and Weight
 +++++++++++++++++++++
 
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 Size: 3.5” x 2.15” (86.36mm x 53.34mm)
 
 Max height: .187” (4.76mm)
@@ -13151,84 +13149,84 @@ RoHS Compliant: Yes
 
 Weight: 1.4 oz
 
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]*REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]*REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1*
 
 *Reference Manual *
-______________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________
 
 [[silkscreen-and-component-locations]]
-image:media/image157.png[image,width=518,height=771]Silkscreen and
-Component Locations
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+image:media2/media/image157.png[image,width=518,height=771]Silkscreen
+and Component Locations
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 _______________________________________________
 [[_bookmark239]]**Figure 71. Board Dimensions**
 _______________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-107]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image158.jpeg[image,width=486,height=792]
+image:media2/media/image158.jpeg[image,width=486,height=792]
 
 ________________________________________________________
 [[_bookmark240]]**Figure 72. Component Side Silkscreen**
 ________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-108]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image159.png[image,width=494,height=771]
+image:media2/media/image159.png[image,width=494,height=771]
 
 ______________________________________________________
 [[_bookmark241]]**Figure 73. Circuit Side Silkscreen**
 ______________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-109]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-____________________________________________________________________________________
+___________________________________________________________________________________________
 *Reference Manual *
 
-image:media/image160.jpeg[image,width=476,height=768][[_bookmark242]]*10.0
+image:media2/media/image160.jpeg[image,width=476,height=768][[_bookmark242]]*10.0
 Pictures*
 
 [[_bookmark243]]**Figure 74. Top Side**
-____________________________________________________________________________________
+___________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-110]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image161.jpeg[image,width=486,height=764]
+image:media2/media/image161.jpeg[image,width=486,height=764]
 
 __________________________________________
 [[_bookmark244]]**Figure 75. Bottom Side**
 __________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-111]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -13292,9 +13290,9 @@ http://circuitco.com/support/index.php?title=BeagleBoneBlack&Updating_the_eMMC_S
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-112]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
@@ -13314,14 +13312,14 @@ locations depending on when they were made. The following figures show
 the three locations of the serial and revision number.
 __________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
-image:media/image162.jpeg[image,width=517,height=308]
+image:media2/media/image162.jpeg[image,width=517,height=308]
 
 ___________________________________________________________________________
 [[_bookmark249]]**Figure 76. Initial Serial Number and Revision
 Locations**
 ___________________________________________________________________________
 
-image:media/image163.jpeg[image,width=521,height=232]
+image:media2/media/image163.jpeg[image,width=521,height=232]
 
 _______________________________________________________________________________
 [[_bookmark250]]**Figure 77. Second Phase Serial Number and Revision
@@ -13329,15 +13327,15 @@ Location**
 _______________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-113]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ___________________
 *Reference Manual *
 ___________________
 
-image:media/image164.jpeg[image,width=573,height=221]
+image:media2/media/image164.jpeg[image,width=573,height=221]
 
 ______________________________________________________________________________
 [[_bookmark251]]**Figure 78. Third Phase Serial Number and Revision
@@ -13384,9 +13382,9 @@ http://en.wikipedia.org/wiki/Extended_display_identification_data[_http://en.wik
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-114]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 [[reference-manual-3]]
  Reference Manual
@@ -13457,9 +13455,9 @@ others require external. Make sure you
 _________________________________________________________________________________________________________________________________________________________________________________
 
 [[ref-bboneblk_srm-beaglebone-black-system-rev-c.1-115]]
-image:media/image1.png[image,width=194,height=34]image:media/image2.jpeg[image,width=172,height=27]REF:
+image:media2/media/image1.png[image,width=194,height=34]image:media2/media/image2.jpeg[image,width=172,height=27]REF:
 BBONEBLK_SRM BeagleBone Black System Rev C.1
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
 __________________________________________________________________________________________________________________________________________________________________________________________________________________
 *Reference Manual *
