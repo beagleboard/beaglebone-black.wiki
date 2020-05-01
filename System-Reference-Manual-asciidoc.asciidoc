@@ -4,36 +4,29 @@
 :toc:
 :toclevels: 3
 :toc-placement!:
-
-___________________
-*Reference Manual *
-___________________
+:autofit-option:
+:base_font_size_min: 0
 
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400,align="center"]
 
-_________________________
-*BeagleBone Black*
-
-*System Reference Manual*
-_________________________
-
-
+[.text-center]
 *Revision C.2 (wiki to PDF snapshot)*
 
+[.text-center]
 *Last PDF conversion: April 30, 2020*
 
 ______________________________________________________________________________________________________________________________________________________
 *Maintaining editor: Jason Kridner* _jkridner@beagleboard.org_
 
-*Original author (latest May 22, 2014): Gerald Coley*
-_gcoley1@emprodesign.com_
+*Original author: Gerald Coley* _gcoley1@emprodesign.com_
 
 *Contributing Editor: Robert P J Day*
+
+Other contributions from the BeagleBoard.org community through the wiki
 ______________________________________________________________________________________________________________________________________________________
 
 == THIS DOCUMENT
 
-[.text-left]
 _This work is licensed under the Creative Commons Attribution-Share
 Alike 3.0 Unported License. To view a copy of this license, visit
 http://creativecommons.org/licenses/by-sa/3.0/[http://creativecommons.org/licenses/bysa/3.0/]
@@ -46,7 +39,7 @@ BeagleBoard.org._
 _For more information, see
 http://creativecommons.org/license/results-one?license_code=by-sa[http://creativecommons.org/license/resultsone?license_code=by-sa]_
 
-[.text-center]
+______________________________________________________________________________________________________________________________________________________
 *Supply comments and errors via
 https://github.com/beagleboard/beaglebone-black/issues*
 
@@ -55,10 +48,10 @@ https://github.com/beagleboard/beaglebone-black/issues*
 *For an up to date version of this document refer to:*
 
 https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual[_https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual_]
+______________________________________________________________________________________________________________________________________________________
 
 == *BEAGLEBONE DESIGN*
 
-[.text-justify]
 These design materials referred to in this document are **NOT
 SUPPORTED** and *DO NOT* constitute a reference design. Only “community”
 support is allowed via resources at
@@ -558,7 +551,7 @@ proceed to *Step 4.*
 +
 [[figure-7,Figure 7]]
 .Figure 7. Connect microHDMI Cable to the Monitor
-image:media/image13.jpg[media/image13.jpg,title="media/image13.jpg",width=260,height=95]
+image:media/image13.jpg[media/image13.jpg,title="media/image13.jpg",width=260,height=95,align="center"]
 2.  If you have a DVI-D monitor you must use a DVI-D to HDMI adapter in
 addition to your HDMI cable. An example is shown in <<figure-8>> below
 from two perspectives. If you use this configuration, you will not have
@@ -566,18 +559,18 @@ audio support.
 +
 [[figure-8,Figure 8]]
 .Figure 8. DVI-D to HDMI Adapter
-image:media/image14.jpg[media/image14.jpg,title="media/image14.jpg",width=486,height=281]
+image:media/image14.jpg[media/image14.jpg,title="media/image14.jpg",width=243,height=140,align="center"]
 3.  If you have a single wireless keyboard and mouse combination such as
 seen in <<figure-9>> below, you need to plug the receiver in the USB host
 port of the board as shown in <<figure-10>>.
 +
 [[figure-9,Figure 9]]
 .Figure 9. Wireless Keyboard and Mouse Combo
-image:media/image16.jpg[media/image16.jpg,title="media/image16.jpg",width=237,height=108]
+image:media/image16.jpg[media/image16.jpg,title="media/image16.jpg",width=237,height=108,align="center"]
 +
 [[figure-10,Figure 10]]
 .Figure 10. Connect Keyboard and Mouse Receiver to the Board
-image:media/image17.jpg[media/image17.jpg,title="media/image17.jpg",width=279,height=222]
+image:media/image17.jpg[media/image17.jpg,title="media/image17.jpg",width=279,height=222,align="center"]
 +
 If you have a wired USB keyboard requiring two USB ports, you will need
 a HUB similar to the ones shown in <<figure-11>>. You may want to have
@@ -587,7 +580,7 @@ externally powered.
 +
 [[figure-11,Figure 11]]
 .Figure 11. Keyboard and Mouse Hubs
-image:media/image18.jpg[media/image18.jpg,title="media/image18.jpg",width=509,height=152]
+image:media/image18.jpg[media/image18.jpg,title="media/image18.jpg",width=509,height=152,align="center"]
 4. Connect the Ethernet Cable
 +
 If you decide you want to connect to your local area network, an
@@ -597,13 +590,13 @@ work.
 +
 [[figure-12,Figure 12]]
 .Figure 12. Ethernet Cable Connection
-image:media/image24.jpg[media/image24.jpg,title="media/image24.jpg",width=433,height=264]
+image:media/image24.jpg[media/image24.jpg,title="media/image24.jpg",width=433,height=264,align="center"]
 5. The final step is to plug in the DC power supply to the DC power jack as
 shown in <<figure-13>> below.
 +
 [[figure-13,Figure 13]]
 .Figure 13. External DC Power
-image:media/image25.jpg[media/image25.jpg,title="media/image25.jpg",width=618,height=298]
+image:media/image25.jpg[media/image25.jpg,title="media/image25.jpg",width=618,height=298,align="center"]
 6. The cable needed to connect to your display is a microHDMI to HDMI.
 Connect the microHDMI connector end to the board at this time. The
 connector is on the bottom side of the board as shown in <<figure-14>>
@@ -611,7 +604,7 @@ below.
 +
 [[figure-14,Figure 14]]
 .Figure 14. Connect microHDMI Cable to the Board
-image:media/image26.jpg[media/image26.jpg,title="media/image26.jpg",width=540,height=227]
+image:media/image26.jpg[media/image26.jpg,title="media/image26.jpg",width=540,height=227,align="center"]
 +
 The connector is fairly robust, but we suggest that you not use the
 cable as a leash for your Beagle. Take proper care not to put too much
@@ -626,7 +619,7 @@ an erratic manner as it boots the Linux kernel.
 +
 [[figure-15,Figure 15]]
 .Figure 15. Board Boot Status
-image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254]
+image:media/image11.jpg[media/image11.jpg,title="media/image11.jpg",width=541,height=254,align="center"]
 +
 While the four user LEDS can be over written and used as desired, they
 do have specific meanings in the image that is shipped with the board
@@ -653,7 +646,7 @@ after booting.
 +
 [[figure-16,Figure 16]]
 .Figure 16. Desktop Screen
-image:media/image27.jpg[media/image27.jpg,title="media/image27.jpg",width=513,height=288]
+image:media/image27.jpg[media/image27.jpg,title="media/image27.jpg",width=513,height=288,align="center"]
 9. Powering Down
 .. Press the power button momentarily.
 .. The system will power down automatically. 
@@ -2560,121 +2553,1636 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
+////
+
 [.landscape]
 <<<
 
 [[table-12,Table 12]]
 .Table 12. Expansion Header P8 Pinout
-[orientation=landscape,cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
-|=======================================================================
-| *PIN* | *PROC* | *NAME* | *MODE0* | *MODE1* | *MODE2* | *MODE3* | *MODE4* | *MODE5* | *MODE6* | *MODE7*
-|1,2 | |*GND*
+[cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
+|==================
+a|
+_____
+*PIN*
+_____
 
-|3 |R9 |GPIO1_6 |gpmc_ad6 |mmc1_dat6 | | |
+ |*PROC* a|
+______
+*NAME*
+______
 
-|4 |T9 |GPIO1_7 |gpmc_ad7 |mmc1_dat7 | | |
+ a|
+_______
+*MODE0*
+_______
 
-|5 |R8 |GPIO1_2 |gpmc_ad2 |mmc1_dat2 | | |
+ a|
+_______
+*MODE1*
+_______
 
-|6 |T8 |GPIO1_3 |gpmc_ad3 |mmc1_dat3 | | |
+ a|
+_______
+*MODE2*
+_______
 
-|7 |R7 |TIMER4 |gpmc_advn_ale | |timer4 | |
+ a|
+_______
+*MODE3*
+_______
 
-|8 |T7 |TIMER7 |gpmc_oen_ren | |timer7 | |
+ a|
+_______
+*MODE4*
+_______
 
-|9 |T6 |TIMER5 |gpmc_be0n_cle | |timer5 | |
+ a|
+_______
+*MODE5*
+_______
 
-|10 |U6 |TIMER6 |gpmc_wen | |timer6 | |
+ a|
+_______
+*MODE6*
+_______
 
-|11 |R12 |GPIO1_13 |gpmc_ad13 |lcd_data18 |mmc1_dat5 |mmc2_dat1
-|eQEP2B_in
+ a|
+_______
+*MODE7*
+_______
 
-|12 |T12 |GPIO1_12 |gpmc_ad12 |lcd_data19 |mmc1_dat4 |mmc2_dat0
-|eqep2a_in
+a|
+___
+1,2
+___
 
-|13 |T10 |EHRPWM2B |gpmc_ad9 |lcd_data22 |mmc1_dat1 |mmc2_dat5 |ehrpwm2B
+ a|
+_____
+*GND*
+_____
 
-|14 |T11 |GPIO0_26 |gpmc_ad10 |lcd_data21 |mmc1_dat2 |mmc2_dat6
-|ehrpwm2_tripzone_in
+|3 |R9 a|
+_______
+GPIO1_6
+_______
 
-|15 |U13 |GPIO1_15 |gpmc_ad15 |lcd_data16 |mmc1_dat7 |mmc2_dat3
-|eQEP2_strobe
+ a|
+________
+gpmc_ad6
+________
 
-|16 |V13 |GPIO1_14 |gpmc_ad14 |lcd_data17 |mmc1_dat6 |mmc2_dat2
-|eQEP2_index
+ a|
+_________
+mmc1_dat6
+_________
 
-|17 |U12 |GPIO0_27 |gpmc_ad11 |lcd_data20 |mmc1_dat3 |mmc2_dat7
-|ehrpwm0_synco
+ | | | | | a|
+________
+gpio1[6]
+________
 
-|18 |V12 |GPIO2_1 |gpmc_clk_mux0 |lcd_memory_clk |gpmc_wait1 |mmc2_clk |
+|4 |T9 a|
+_______
+GPIO1_7
+_______
 
-|19 |U10 |EHRPWM2A |gpmc_ad8 |lcd_data23 |mmc1_dat0 |mmc2_dat4 |ehrpwm2A
+ a|
+________
+gpmc_ad7
+________
 
-|20 |V9 |GPIO1_31 |gpmc_csn2 |gpmc_be1n |mmc1_cmd | |
+ a|
+_________
+mmc1_dat7
+_________
 
-|21 |U9 |GPIO1_30 |gpmc_csn1 |gpmc_clk |mmc1_clk | |
+ | | | | | a|
+________
+gpio1[7]
+________
 
-|22 |V8 |GPIO1_5 |gpmc_ad5 |mmc1_dat5 | | |
+|5 |R8 a|
+_______
+GPIO1_2
+_______
 
-|23 |U8 |GPIO1_4 |gpmc_ad4 |mmc1_dat4 | | |
+ a|
+________
+gpmc_ad2
+________
 
-|24 |V7 |GPIO1_1 |gpmc_ad1 |mmc1_dat1 | | |
+ a|
+_________
+mmc1_dat2
+_________
 
-|25 |U7 |GPIO1_0 |gpmc_ad0 |mmc1_dat0 | | |
+ | | | | | a|
+________
+gpio1[2]
+________
 
-|26 |V6 |GPIO1_29 |gpmc_csn0 | | | |
+|6 |T8 a|
+_______
+GPIO1_3
+_______
 
-|27 |U5 |GPIO2_22 |lcd_vsync |gpmc_a8 | | |
+ a|
+________
+gpmc_ad3
+________
 
-|28 |V5 |GPIO2_24 |lcd_pclk |gpmc_a10 | | |
+ a|
+_________
+mmc1_dat3
+_________
 
-|29 |R5 |GPIO2_23 |lcd_hsync |gpmc_a9 | | |
+ | | | | | a|
+________
+gpio1[3]
+________
 
-|30 |R6 |GPIO2_25 |lcd_ac_bias_en |gpmc_a11 | | |
+|7 |R7 a|
+______
+TIMER4
+______
 
-|31 |V4 |UART5_CTSN |lcd_data14 |gpmc_a18 |eQEP1_index |mcasp0_axr1
-|uart5_rxd
+ a|
+_____________
+gpmc_advn_ale
+_____________
 
-|32 |T5 |UART5_RTSN |lcd_data15 |gpmc_a19 |eQEP1_strobe |mcasp0_ahclkx
-|mcasp0_axr3
+ | a|
+______
+timer4
+______
 
-|33 |V3 |UART4_RTSN |lcd_data13 |gpmc_a17 |eQEP1B_in |mcasp0_fsr
-|mcasp0_axr3
+ | | | | a|
+________
+gpio2[2]
+________
 
-|34 |U4 |UART3_RTSN |lcd_data11 |gpmc_a15 |ehrpwm1B |mcasp0_ahclkr
-|mcasp0_axr2
+|8 |T7 a|
+______
+TIMER7
+______
 
-|35 |V2 |UART4_CTSN |lcd_data12 |gpmc_a16 |eQEP1A_in |mcasp0_aclkr
-|mcasp0_axr2
+ a|
+____________
+gpmc_oen_ren
+____________
 
-|36 |U3 |UART3_CTSN |lcd_data10 |gpmc_a14 |ehrpwm1A |mcasp0_axr0 |
+ | a|
+______
+timer7
+______
 
-|37 |U1 |UART5_TXD |lcd_data8 |gpmc_a12 |ehrpwm1_tripzone_in
-|mcasp0_aclkx |uart5_txd
+ | | | | a|
+________
+gpio2[3]
+________
 
-|38 |U2 |UART5_RXD |lcd_data9 |gpmc_a13 |ehrpwm0_synco |mcasp0_fsx
-|uart5_rxd
+|9 |T6 a|
+______
+TIMER5
+______
 
-|39 |T3 |GPIO2_12 |lcd_data6 |gpmc_a6 | |eQEP2_index |
+ a|
+_____________
+gpmc_be0n_cle
+_____________
 
-|40 |T4 |GPIO2_13 |lcd_data7 |gpmc_a7 | |eQEP2_strobe
-|pr1_edio_data_out7
+ | a|
+______
+timer5
+______
 
-|41 |T1 |GPIO2_10 |lcd_data4 |gpmc_a4 | |eQEP2A_in |
+ | | | | a|
+________
+gpio2[5]
+________
 
-|42 |T2 |GPIO2_11 |lcd_data5 |gpmc_a5 | |eQEP2B_in |
+a|
+__
+10
+__
 
-|43 |R3 |GPIO2_8 |lcd_data2 |gpmc_a2 | |ehrpwm2_tripzone_in |
+ |U6 a|
+______
+TIMER6
+______
 
-|44 |R4 |GPIO2_9 |lcd_data3 |gpmc_a3 | |ehrpwm0_synco |
+ a|
+________
+gpmc_wen
+________
 
-|45 |R1 |GPIO2_6 |lcd_data0 |gpmc_a0 | |ehrpwm2A |
+ | a|
+______
+timer6
+______
 
-|46 |R2 |GPIO2_7 |lcd_data1 |gpmc_a1 | |ehrpwm2B |
-|=======================================================================
+ | | | | a|
+________
+gpio2[4]
+________
+
+a|
+__
+11
+__
+
+ |R12 a|
+________
+GPIO1_13
+________
+
+ a|
+_________
+gpmc_ad13
+_________
+
+ a|
+__________
+lcd_data18
+__________
+
+ a|
+_________
+mmc1_dat5
+_________
+
+ a|
+_________
+mmc2_dat1
+_________
+
+ a|
+_________
+eQEP2B_in
+_________
+
+ | a|
+___________________
+pr1_pru0_pru_r30_15
+___________________
+
+ a|
+_________
+gpio1[13]
+_________
+
+a|
+__
+12
+__
+
+ |T12 a|
+________
+GPIO1_12
+________
+
+ a|
+_________
+gpmc_ad12
+_________
+
+ a|
+__________
+Lcd_data19
+__________
+
+ a|
+_________
+mmc1_dat4
+_________
+
+ a|
+_________
+Mmc2_dat0
+_________
+
+ a|
+_________
+Eqep2a_in
+_________
+
+ | a|
+___________________
+pr1_pru0_pru_r30_14
+___________________
+
+ a|
+_________
+gpio1[12]
+_________
+
+a|
+__
+13
+__
+
+ |T10 a|
+________
+EHRPWM2B
+________
+
+ a|
+________
+gpmc_ad9
+________
+
+ a|
+__________
+lcd_data22
+__________
+
+ a|
+_________
+mmc1_dat1
+_________
+
+ a|
+_________
+mmc2_dat5
+_________
+
+ a|
+________
+ehrpwm2B
+________
+
+ | | a|
+_________
+gpio0[23]
+_________
+
+a|
+__
+14
+__
+
+ |T11 a|
+________
+GPIO0_26
+________
+
+ a|
+_________
+gpmc_ad10
+_________
+
+ a|
+__________
+lcd_data21
+__________
+
+ a|
+_________
+mmc1_dat2
+_________
+
+ a|
+_________
+mmc2_dat6
+_________
+
+ a|
+___________________
+ehrpwm2_tripzone_in
+___________________
+
+ | | a|
+_________
+gpio0[26]
+_________
+
+a|
+__
+15
+__
+
+ |U13 a|
+________
+GPIO1_15
+________
+
+ a|
+_________
+gpmc_ad15
+_________
+
+ a|
+__________
+lcd_data16
+__________
+
+ a|
+_________
+mmc1_dat7
+_________
+
+ a|
+_________
+mmc2_dat3
+_________
+
+ a|
+____________
+eQEP2_strobe
+____________
+
+ | a|
+___________________
+pr1_pru0_pru_r31_15
+___________________
+
+ a|
+_________
+gpio1[15]
+_________
+
+a|
+__
+16
+__
+
+ |V13 a|
+________
+GPIO1_14
+________
+
+ a|
+_________
+gpmc_ad14
+_________
+
+ a|
+__________
+lcd_data17
+__________
+
+ a|
+_________
+mmc1_dat6
+_________
+
+ a|
+_________
+mmc2_dat2
+_________
+
+ a|
+___________
+eQEP2_index
+___________
+
+ | a|
+___________________
+pr1_pru0_pru_r31_14
+___________________
+
+ a|
+_________
+gpio1[14]
+_________
+
+a|
+__
+17
+__
+
+ |U12 a|
+________
+GPIO0_27
+________
+
+ a|
+_________
+gpmc_ad11
+_________
+
+ a|
+__________
+lcd_data20
+__________
+
+ a|
+_________
+mmc1_dat3
+_________
+
+ a|
+_________
+mmc2_dat7
+_________
+
+ a|
+_____________
+ehrpwm0_synco
+_____________
+
+ | | a|
+_________
+gpio0[27]
+_________
+
+a|
+__
+18
+__
+
+ |V12 a|
+_______
+GPIO2_1
+_______
+
+ a|
+_____________
+gpmc_clk_mux0
+_____________
+
+ a|
+______________
+lcd_memory_clk
+______________
+
+ a|
+__________
+gpmc_wait1
+__________
+
+ a|
+________
+mmc2_clk
+________
+
+ | | a|
+__________
+mcasp0_fsr
+__________
+
+ a|
+________
+gpio2[1]
+________
+
+a|
+__
+19
+__
+
+ |U10 a|
+________
+EHRPWM2A
+________
+
+ a|
+________
+gpmc_ad8
+________
+
+ a|
+__________
+lcd_data23
+__________
+
+ a|
+_________
+mmc1_dat0
+_________
+
+ a|
+_________
+mmc2_dat4
+_________
+
+ a|
+________
+ehrpwm2A
+________
+
+ | | a|
+_________
+gpio0[22]
+_________
+
+a|
+__
+20
+__
+
+ |V9 a|
+________
+GPIO1_31
+________
+
+ a|
+_________
+gpmc_csn2
+_________
+
+ a|
+_________
+gpmc_be1n
+_________
+
+ a|
+________
+mmc1_cmd
+________
+
+ | | a|
+___________________
+pr1_pru1_pru_r30_13
+___________________
+
+ a|
+___________________
+pr1_pru1_pru_r31_13
+___________________
+
+ a|
+_________
+gpio1[31]
+_________
+
+a|
+__
+21
+__
+
+ |U9 a|
+________
+GPIO1_30
+________
+
+ a|
+_________
+gpmc_csn1
+_________
+
+ a|
+________
+gpmc_clk
+________
+
+ a|
+________
+mmc1_clk
+________
+
+ | | a|
+___________________
+pr1_pru1_pru_r30_12
+___________________
+
+ a|
+___________________
+pr1_pru1_pru_r31_12
+___________________
+
+ a|
+_________
+gpio1[30]
+_________
+
+a|
+__
+22
+__
+
+ |V8 a|
+_______
+GPIO1_5
+_______
+
+ a|
+________
+gpmc_ad5
+________
+
+ a|
+_________
+mmc1_dat5
+_________
+
+ | | | | | a|
+________
+gpio1[5]
+________
+
+a|
+__
+23
+__
+
+ |U8 a|
+_______
+GPIO1_4
+_______
+
+ a|
+________
+gpmc_ad4
+________
+
+ a|
+_________
+mmc1_dat4
+_________
+
+ | | | | | a|
+________
+gpio1[4]
+________
+
+a|
+__
+24
+__
+
+ |V7 a|
+_______
+GPIO1_1
+_______
+
+ a|
+________
+gpmc_ad1
+________
+
+ a|
+_________
+mmc1_dat1
+_________
+
+ | | | | | a|
+________
+gpio1[1]
+________
+
+a|
+__
+25
+__
+
+ |U7 a|
+_______
+GPIO1_0
+_______
+
+ a|
+________
+gpmc_ad0
+________
+
+ a|
+_________
+mmc1_dat0
+_________
+
+ | | | | | a|
+________
+gpio1[0]
+________
+
+a|
+__
+26
+__
+
+ |V6 a|
+________
+GPIO1_29
+________
+
+ a|
+_________
+gpmc_csn0
+_________
+
+ | | | | | | a|
+_________
+gpio1[29]
+_________
+
+a|
+__
+27
+__
+
+ |U5 a|
+________
+GPIO2_22
+________
+
+ a|
+_________
+lcd_vsync
+_________
+
+ a|
+_______
+gpmc_a8
+_______
+
+ | | | a|
+__________________
+pr1_pru1_pru_r30_8
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_8
+__________________
+
+ a|
+_________
+gpio2[22]
+_________
+
+a|
+__
+28
+__
+
+ |V5 a|
+________
+GPIO2_24
+________
+
+ a|
+________
+lcd_pclk
+________
+
+ a|
+________
+gpmc_a10
+________
+
+ | | | a|
+___________________
+pr1_pru1_pru_r30_10
+___________________
+
+ a|
+___________________
+pr1_pru1_pru_r31_10
+___________________
+
+ a|
+_________
+gpio2[24]
+_________
+
+a|
+__
+29
+__
+
+ |R5 a|
+________
+GPIO2_23
+________
+
+ a|
+_________
+lcd_hsync
+_________
+
+ a|
+_______
+gpmc_a9
+_______
+
+ | | | a|
+__________________
+pr1_pru1_pru_r30_9
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_9
+__________________
+
+ a|
+_________
+gpio2[23]
+_________
+
+a|
+__
+30
+__
+
+ |R6 a|
+________
+GPIO2_25
+________
+
+ a|
+______________
+lcd_ac_bias_en
+______________
+
+ a|
+________
+gpmc_a11
+________
+
+ | | | | | a|
+_________
+gpio2[25]
+_________
+
+a|
+__
+31
+__
+
+ |V4 a|
+__________
+UART5_CTSN
+__________
+
+ a|
+__________
+lcd_data14
+__________
+
+ a|
+________
+gpmc_a18
+________
+
+ a|
+___________
+eQEP1_index
+___________
+
+ a|
+___________
+mcasp0_axr1
+___________
+
+ a|
+_________
+uart5_rxd
+_________
+
+ | a|
+__________
+uart5_ctsn
+__________
+
+ a|
+_________
+gpio0[10]
+_________
+
+a|
+__
+32
+__
+
+ |T5 a|
+__________
+UART5_RTSN
+__________
+
+ a|
+__________
+lcd_data15
+__________
+
+ a|
+________
+gpmc_a19
+________
+
+ a|
+____________
+eQEP1_strobe
+____________
+
+ a|
+_____________
+mcasp0_ahclkx
+_____________
+
+ a|
+___________
+mcasp0_axr3
+___________
+
+ | a|
+__________
+uart5_rtsn
+__________
+
+ a|
+_________
+gpio0[11]
+_________
+
+a|
+__
+33
+__
+
+ |V3 a|
+__________
+UART4_RTSN
+__________
+
+ a|
+__________
+lcd_data13
+__________
+
+ a|
+________
+gpmc_a17
+________
+
+ a|
+_________
+eQEP1B_in
+_________
+
+ a|
+__________
+mcasp0_fsr
+__________
+
+ a|
+___________
+mcasp0_axr3
+___________
+
+ | a|
+__________
+uart4_rtsn
+__________
+
+ a|
+________
+gpio0[9]
+________
+
+a|
+__
+34
+__
+
+ |U4 a|
+__________
+UART3_RTSN
+__________
+
+ a|
+__________
+lcd_data11
+__________
+
+ a|
+________
+gpmc_a15
+________
+
+ a|
+________
+ehrpwm1B
+________
+
+ a|
+_____________
+mcasp0_ahclkr
+_____________
+
+ a|
+___________
+mcasp0_axr2
+___________
+
+ | a|
+__________
+uart3_rtsn
+__________
+
+ a|
+_________
+gpio2[17]
+_________
+
+a|
+__
+35
+__
+
+ |V2 a|
+__________
+UART4_CTSN
+__________
+
+ a|
+__________
+lcd_data12
+__________
+
+ a|
+________
+gpmc_a16
+________
+
+ a|
+_________
+eQEP1A_in
+_________
+
+ a|
+____________
+mcasp0_aclkr
+____________
+
+ a|
+___________
+mcasp0_axr2
+___________
+
+ | a|
+__________
+uart4_ctsn
+__________
+
+ a|
+________
+gpio0[8]
+________
+
+a|
+__
+36
+__
+
+ |U3 a|
+__________
+UART3_CTSN
+__________
+
+ a|
+__________
+lcd_data10
+__________
+
+ a|
+________
+gpmc_a14
+________
+
+ a|
+________
+ehrpwm1A
+________
+
+ a|
+___________
+mcasp0_axr0
+___________
+
+ | | a|
+__________
+uart3_ctsn
+__________
+
+ a|
+_________
+gpio2[16]
+_________
+
+a|
+__
+37
+__
+
+ |U1 a|
+_________
+UART5_TXD
+_________
+
+ a|
+_________
+lcd_data8
+_________
+
+ a|
+________
+gpmc_a12
+________
+
+ a|
+___________________
+ehrpwm1_tripzone_in
+___________________
+
+ a|
+____________
+mcasp0_aclkx
+____________
+
+ a|
+_________
+uart5_txd
+_________
+
+ | a|
+__________
+uart2_ctsn
+__________
+
+ a|
+_________
+gpio2[14]
+_________
+
+a|
+__
+38
+__
+
+ |U2 a|
+_________
+UART5_RXD
+_________
+
+ a|
+_________
+lcd_data9
+_________
+
+ a|
+________
+gpmc_a13
+________
+
+ a|
+_____________
+ehrpwm0_synco
+_____________
+
+ a|
+__________
+mcasp0_fsx
+__________
+
+ a|
+_________
+uart5_rxd
+_________
+
+ | a|
+__________
+uart2_rtsn
+__________
+
+ a|
+_________
+gpio2[15]
+_________
+
+a|
+__
+39
+__
+
+ |T3 a|
+________
+GPIO2_12
+________
+
+ a|
+_________
+lcd_data6
+_________
+
+ a|
+_______
+gpmc_a6
+_______
+
+ | a|
+___________
+eQEP2_index
+___________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_6
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_6
+__________________
+
+ a|
+_________
+gpio2[12]
+_________
+
+a|
+__
+40
+__
+
+ |T4 a|
+________
+GPIO2_13
+________
+
+ a|
+_________
+lcd_data7
+_________
+
+ a|
+_______
+gpmc_a7
+_______
+
+ | a|
+____________
+eQEP2_strobe
+____________
+
+ a|
+__________________
+pr1_edio_data_out7
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r30_7
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_7
+__________________
+
+ a|
+_________
+gpio2[13]
+_________
+
+a|
+__
+41
+__
+
+ |T1 a|
+________
+GPIO2_10
+________
+
+ a|
+_________
+lcd_data4
+_________
+
+ a|
+_______
+gpmc_a4
+_______
+
+ | a|
+_________
+eQEP2A_in
+_________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_4
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_4
+__________________
+
+ a|
+_________
+gpio2[10]
+_________
+
+a|
+__
+42
+__
+
+ |T2 a|
+________
+GPIO2_11
+________
+
+ a|
+_________
+lcd_data5
+_________
+
+ a|
+_______
+gpmc_a5
+_______
+
+ | a|
+_________
+eQEP2B_in
+_________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_5
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_5
+__________________
+
+ a|
+_________
+gpio2[11]
+_________
+
+a|
+__
+43
+__
+
+ |R3 a|
+_______
+GPIO2_8
+_______
+
+ a|
+_________
+lcd_data2
+_________
+
+ a|
+_______
+gpmc_a2
+_______
+
+ | a|
+___________________
+ehrpwm2_tripzone_in
+___________________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_2
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_2
+__________________
+
+ a|
+________
+gpio2[8]
+________
+
+a|
+__
+44
+__
+
+ |R4 a|
+_______
+GPIO2_9
+_______
+
+ a|
+_________
+lcd_data3
+_________
+
+ a|
+_______
+gpmc_a3
+_______
+
+ | a|
+_____________
+ehrpwm0_synco
+_____________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_3
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_3
+__________________
+
+ a|
+________
+gpio2[9]
+________
+
+a|
+__
+45
+__
+
+ |R1 a|
+_______
+GPIO2_6
+_______
+
+ a|
+_________
+lcd_data0
+_________
+
+ a|
+_______
+gpmc_a0
+_______
+
+ | a|
+________
+ehrpwm2A
+________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_0
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_0
+__________________
+
+ a|
+________
+gpio2[6]
+________
+
+a|
+__
+46
+__
+
+ |R2 a|
+_______
+GPIO2_7
+_______
+
+ a|
+_________
+lcd_data1
+_________
+
+ a|
+_______
+gpmc_a1
+_______
+
+ | a|
+________
+ehrpwm2B
+________
+
+ | a|
+__________________
+pr1_pru1_pru_r30_1
+__________________
+
+ a|
+__________________
+pr1_pru1_pru_r31_1
+__________________
+
+ a|
+________
+gpio2[7]
+________
+
+|==================
 
 [.portrait]
 <<<
+
+////
 
 [[connector-p9]]
 7.1.2 Connector P9
@@ -3065,8 +4573,7 @@ VOID THE WARRANTY.*
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
 [[beaglebone-black-cape-compatibility]]
-8.1 BeagleBone Black Cape Compatibility
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 8.1 BeagleBone Black Cape Compatibility
 
 The main expansion headers are the same between the BeagleBone and
 BeagleBone Black. While the pins are the same, some of these pins are
@@ -3079,8 +4586,7 @@ not available.
 _***PAY VERY CLOSE ATTENTION TO THIS SECTION AND READ CAREFULLY!!***_
 
 [[lcd-pins]]
-8.1.1 LCD Pins
-++++++++++++++
+==== 8.1.1 LCD Pins
 
 The LCD pins are used on the BeagleBone Black to drive the HDMI framer.
 These signals are listed in *Table 15* below.
@@ -4106,8 +5612,7 @@ image:media/image92.jpg[media/image92.jpg,title="media/image92.jpg",width=486,he
 *Figure 75. Bottom Side*
 
 [[support-information]]
-*11.0 Support Information*
---------------------------
+== 11.0 Support Information
 
 All support for this design is through the BeagleBoard.org community at:
 
@@ -4116,8 +5621,7 @@ _beagleboard@googlegroups.com_ or
 http://beagleboard.org/discuss[_http://beagleboard.org/discuss_] .
 
 [[hardware-design]]
-11.1 Hardware Design
-^^^^^^^^^^^^^^^^^^^^
+=== 11.1 Hardware Design
 
 Design documentation can be found on the eMMC of the board under the
 documents/hardware directory when connected using the USB cable.
@@ -4145,8 +5649,7 @@ at
 http://elinux.org/Beagleboard:Updating_The_Software#Checking_The_Angstrom_Image_Version[_http://elinux.org/Beagleboard:Updating_The_Software#Checking_The_Angstrom_Image_Version_]
 
 [[software-updates]]
-11.2 Software Updates
-^^^^^^^^^^^^^^^^^^^^^
+=== 11.2 Software Updates
 
 It is a good idea to always use the latest software. Instructions for
 how to update your software to the latest version can be found at:
@@ -4155,8 +5658,7 @@ http://elinux.org/BeagleBoneBlack#Updating_the_eMMC_Software[_http://elinux.org/
 oftware_]
 
 [[rma-support]]
-11.3 RMA Support
-^^^^^^^^^^^^^^^^
+=== 11.3 RMA Support
 
 If you feel your board is defective or has issues, request an RMA by
 filling out the form at
@@ -4166,23 +5668,21 @@ numbers and revisions keep moving. Different boards can have different
 locations depending on when they were made. The following figures show
 the three locations of the serial and revision number.
 
+[[figure-76,Figure 76]]
+.Figure 76. Initial Serial Number and Revision Locations
 image:media/image93.jpg[media/image93.jpg,title="media/image93.jpg",width=518,height=308]
 
-[[figure-76.-initial-serial-number-and-revision-locations]]
-Figure 76. Initial Serial Number and Revision Locations
 
+[[figure-77,Figure 77]]
+.Figure 77. Second Phase Serial Number and Revision Location
 image:media/image94.jpg[media/image94.jpg,title="media/image94.jpg",width=518,height=230]
 
-[[figure-77.-second-phase-serial-number-and-revision-location]]
-Figure 77. Second Phase Serial Number and Revision Location
-
+.Figure 78. Third Phase Serial Number and Revision Location
 image:media/image95.jpg[media/image95.jpg,title="media/image95.jpg",width=575,height=222]
 
-*Figure 78. Third Phase Serial Number and Revision Location*
 
 [[trouble-shooting-hdmi-issues]]
-11.4 Trouble Shooting HDMI Issues
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+=== 11.4 Trouble Shooting HDMI Issues
 
 Many people are having issues with getting HDMI to work on their
 TV/Display. Unfortunately, we do not have the resources to buy all the
@@ -4207,8 +5707,7 @@ sure and use the latest SW to take advantage of the improvements.
 http://www.elinux.org/Beagleboard:BeagleBoneBlack#Software_Resources[_http://www.elinux.org/Beagleboard:BeagleBoneBlack#Software_Resources_]
 
 [[edid]]
-11.4.1 EDID
-~~~~~~~~~~~
+==== 11.4.1 EDID
 
 EDID is the way the board requests information from the display and
 determines all the resolutions that it can support. The driver on the
@@ -4226,8 +5725,7 @@ not have this information. A few possible reasons for this are:
 displays do not).
 
 [[display-source-selection]]
-11.4.2 DISPLAY SOURCE SELECTION
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+==== 11.4.2 DISPLAY SOURCE SELECTION
 
 One easy thing to overlook is that you need to select the display source
 that matches the port you are using on the TV. Some displays may auto
@@ -4235,8 +5733,7 @@ select, so you may need to disconnect the other inputs until you are
 sure the display works with the board.
 
 [[out-of-sequence]]
-11.4.3 OUT OF SEQUENCE
-~~~~~~~~~~~~~~~~~~~~~~
+==== 11.4.3 OUT OF SEQUENCE
 
 Sometimes the display and the board can get confused. One way to prevent
 this is after everything is cabled up and running, you can power cycle
@@ -4244,8 +5741,7 @@ the display, with the board still running. You can also try resetting
 the board and let it reboot to resync with the TV.
 
 [[overscan]]
-11.4.4 OVERSCAN
-~~~~~~~~~~~~~~~
+==== 11.4.4 OVERSCAN
 
 Some displays use what is called overscan. This can be seen in TVs and
 not so much on Monitors. It causes the image to be missing on the edges,
@@ -4258,8 +5754,7 @@ option as it does not chop of the edges. The other ones will crop of the
 edges.
 
 [[taking-a-nap]]
-11.4.5 Taking a Nap
-~~~~~~~~~~~~~~~~~~~
+==== 11.4.5 Taking a Nap
 
 In some cases the board can come up in a power down/screen save mode. No
 display will be present. This is due to the board believing that it is
@@ -4272,8 +5767,7 @@ to turn the display back on again. Sometimes, it may take a minute or so
 for the display to catch up and show the image.
 
 [[audio]]
-11.4.6 AUDIO
-~~~~~~~~~~~~
+==== 11.4.6 AUDIO
 
 Audio will only work on TV resolutions. This is due to the the way the
 specification was written. Some displays have built in speakers and
@@ -4283,8 +5777,7 @@ resolution giving audio support. The HDMI driver should default to the
 highest audio supported resolution.
 
 [[getting-help]]
-11.4.7 Getting Help
-~~~~~~~~~~~~~~~~~~~
+==== 11.4.7 Getting Help
 
 If you need some up to date troubleshooting techniques, we have a Wiki
 set up at
