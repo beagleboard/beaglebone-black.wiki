@@ -4,8 +4,9 @@
 :toc:
 :toclevels: 3
 :toc-placement!:
-:autofit-option:
+:autofit-option: 
 :base_font_size_min: 0
+:table_cell_padding: 0
 
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400,align="center"]
 
@@ -2553,14 +2554,12 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
-////
-
 [.landscape]
 <<<
 
 [[table-12,Table 12]]
 .Table 12. Expansion Header P8 Pinout
-[cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
+[small,cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
 |==================
 a|
 _____
@@ -4181,8 +4180,6 @@ ________
 
 [.portrait]
 <<<
-
-////
 
 [[connector-p9]]
 7.1.2 Connector P9
