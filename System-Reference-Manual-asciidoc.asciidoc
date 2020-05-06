@@ -212,9 +212,9 @@ _such intent and enter into a separate Assurance and Indemnity
 Agreement._
 
 [.text-left]
-*Mailing Address*:+
-+
-BeagleBoard.org Foundation +
+*Mailing Address*:
+
+BeagleBoard.org Foundation
 4467 Ascot Ct +
 Oakland Twp, MI 48306 U.S.A.
 
@@ -280,7 +280,7 @@ change will always result in a document change.
 === 2.1 Document Change History
 
 [[table-1]]
-.Change History
+.Table 1. Change History
 [cols="1,7,2,1",options="header",]
 |=======================================================================
 |*Rev* |*Changes* |*Date* |*By*
@@ -883,8 +883,8 @@ Black.
 Black.
 
 [[figure-19,Figure 19]]
-.Figure 19. BeagleBone Black Key Components*
-image:media/image30.jpg[media/image30.jpg,title="media/image30.jpg",width=512,height=454]
+.Figure 19. BeagleBone Black Key Components
+image:media/image30.jpg[media/image30.jpg,title="media/image30.jpg",width=512,height=454,align="center"]
 
 [[processor]]
 === 5.2 Processor
@@ -1177,7 +1177,7 @@ It is placed here again for convenience so it is
 closer to the topics to follow.
 
 [[figure-20,Figure 20]]
-.Figure 20. BeagleBone Black Block Diagram*
+.Figure 20. BeagleBone Black Block Diagram
 image:media/image30.jpg[media/image30.jpg,title="media/image30.jpg",width=512,height=454]
 
 [[power-section]]
@@ -1201,9 +1201,7 @@ which is a single chip power management IC consisting of a linear
 dual-input power path, three step-down converters, and four LDOs. LDO
 stands for Low Drop Out. If you want to know more about an LDO, you can
 go to
-http://en.wikipedia.org/wiki/Low-dropout_regulator[_http://en.wikipedia.org/wiki/Low-_]
-
-http://en.wikipedia.org/wiki/Low-dropout_regulator[_dropout_regulator_.]
+http://en.wikipedia.org/wiki/Low-dropout_regulator[_http://en.wikipedia.org/wiki/Low-dropout_regulator_.]
 If you want to learn more about step-down converters, you can go to
 http://en.wikipedia.org/wiki/DC-to-DC_converter[_http://en.wikipedia.org/wiki/DC-to-DC_converter_]
 
@@ -2312,8 +2310,8 @@ not something that can be fixed on the board via a hardware change or a
 software change.
 
 In order to create the correct clock frequencies, we had to add an
-external *24.576MHZ* oscillator. Unfortunately this had to be input into
-the processor using the pin previously used for**GPIO3_21**. In order to
+external *24.576MHz* oscillator. Unfortunately this had to be input into
+the processor using the pin previously used for **GPIO3_21**. In order to
 keep GPIO3_21 functionality, we provided a way to disable the oscillator
 if the need was there to use the pin on the expansion header. *Figure
 45* shows the oscillator circuitry.
@@ -2446,7 +2444,7 @@ from. Some signals are accessible on the same pins.
 
 [[table-11]]
 .Table 11. PRU0 and PRU1 Access
-[cols="2,2,3,4,8,8,8",options="header",stripes=even]
+[cols="2,2,3,7,21,14,14",options="header",stripes=even]
 |=======================================================================
 | |*PIN* |*PROC* |*NAME* | | |
 |P8 |11 |R12 |GPIO1_13 | |*pr1_pru0_pru_r30_15 (Output)* |
@@ -2559,1622 +2557,931 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 [[table-12,Table 12]]
 .Table 12. Expansion Header P8 Pinout
-[small,cols="1h,1h,2h,2,2,2,2,2,2,2,2",options="header",]
+[.small,cols="3h,4h,10h,11,11,14,14,15,15,15,7",options="header",stripes="even"]
 |==================
-a|
-_____
-*PIN*
-_____
-
- |*PROC* a|
-______
-*NAME*
-______
-
- a|
-_______
-*MODE0*
-_______
-
- a|
-_______
-*MODE1*
-_______
-
- a|
-_______
-*MODE2*
-_______
-
- a|
-_______
-*MODE3*
-_______
-
- a|
-_______
-*MODE4*
-_______
-
- a|
-_______
-*MODE5*
-_______
-
- a|
-_______
-*MODE6*
-_______
-
- a|
-_______
-*MODE7*
-_______
-
-a|
-___
-1,2
-___
-
- a|
-_____
-*GND*
-_____
-
-|3 |R9 a|
-_______
-GPIO1_6
-_______
-
- a|
-________
-gpmc_ad6
-________
-
- a|
-_________
-mmc1_dat6
-_________
-
- | | | | | a|
-________
-gpio1[6]
-________
-
-|4 |T9 a|
-_______
+| *PIN* | *PROC*  | *NAME* | *MODE0* | *MODE1* | *MODE2* | *MODE3* | *MODE4* | *MODE5* | *MODE6* | *MODE7*
+| 1,2 |  9+| *GND* 
+|3 | R9 | GPIO1_6 | gpmc_ad6 | mmc1_dat6 | | | | | | gpio1[6]
+|4 | T9 |
 GPIO1_7
-_______
 
- a|
-________
+ |
 gpmc_ad7
-________
 
- a|
-_________
+ |
 mmc1_dat7
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[7]
-________
 
-|5 |R8 a|
-_______
+|5 |R8 |
 GPIO1_2
-_______
 
- a|
-________
+ |
 gpmc_ad2
-________
 
- a|
-_________
+ |
 mmc1_dat2
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[2]
-________
 
-|6 |T8 a|
-_______
+|6 |T8 |
 GPIO1_3
-_______
 
- a|
-________
+ |
 gpmc_ad3
-________
 
- a|
-_________
+ |
 mmc1_dat3
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[3]
-________
 
-|7 |R7 a|
-______
+|7 |R7 |
 TIMER4
-______
 
- a|
-_____________
+ |
 gpmc_advn_ale
-_____________
 
- | a|
-______
+ | |
 timer4
-______
 
- | | | | a|
-________
+ | | | | |
 gpio2[2]
-________
 
-|8 |T7 a|
-______
+|8 |T7 |
 TIMER7
-______
 
- a|
-____________
+ |
 gpmc_oen_ren
-____________
 
- | a|
-______
+ | |
 timer7
-______
 
- | | | | a|
-________
+ | | | | |
 gpio2[3]
-________
 
-|9 |T6 a|
-______
+|9 |T6 |
 TIMER5
-______
 
- a|
-_____________
+ |
 gpmc_be0n_cle
-_____________
 
- | a|
-______
+ | |
 timer5
-______
 
- | | | | a|
-________
+ | | | | |
 gpio2[5]
-________
 
-a|
-__
+|
 10
-__
 
- |U6 a|
-______
+ |U6 |
 TIMER6
-______
 
- a|
-________
+ |
 gpmc_wen
-________
 
- | a|
-______
+ | |
 timer6
-______
 
- | | | | a|
-________
+ | | | | |
 gpio2[4]
-________
 
-a|
-__
+|
 11
-__
 
- |R12 a|
-________
+ |R12 |
 GPIO1_13
-________
 
- a|
-_________
+ |
 gpmc_ad13
-_________
 
- a|
-__________
+ |
 lcd_data18
-__________
 
- a|
-_________
+ |
 mmc1_dat5
-_________
 
- a|
-_________
+ |
 mmc2_dat1
-_________
 
- a|
-_________
+ |
 eQEP2B_in
-_________
 
- | a|
-___________________
+ | |
 pr1_pru0_pru_r30_15
-___________________
 
- a|
-_________
+ |
 gpio1[13]
-_________
 
-a|
-__
+|
 12
-__
 
- |T12 a|
-________
+ |T12 |
 GPIO1_12
-________
 
- a|
-_________
+ |
 gpmc_ad12
-_________
 
- a|
-__________
-Lcd_data19
-__________
+ |
+lcd_data19
 
- a|
-_________
+ |
 mmc1_dat4
-_________
 
- a|
-_________
-Mmc2_dat0
-_________
+ |
+mmc2_dat0
 
- a|
-_________
-Eqep2a_in
-_________
+ |
+eQEP2a_in
 
- | a|
-___________________
+ | |
 pr1_pru0_pru_r30_14
-___________________
 
- a|
-_________
+ |
 gpio1[12]
-_________
 
-a|
-__
+|
 13
-__
 
- |T10 a|
-________
+ |T10 |
 EHRPWM2B
-________
 
- a|
-________
+ |
 gpmc_ad9
-________
 
- a|
-__________
+ |
 lcd_data22
-__________
 
- a|
-_________
+ |
 mmc1_dat1
-_________
 
- a|
-_________
+ |
 mmc2_dat5
-_________
 
- a|
-________
+ |
 ehrpwm2B
-________
 
- | | a|
-_________
+ | | |
 gpio0[23]
-_________
 
-a|
-__
+|
 14
-__
 
- |T11 a|
-________
+ |T11 |
 GPIO0_26
-________
 
- a|
-_________
+ |
 gpmc_ad10
-_________
 
- a|
-__________
+ |
 lcd_data21
-__________
 
- a|
-_________
+ |
 mmc1_dat2
-_________
 
- a|
-_________
+ |
 mmc2_dat6
-_________
 
- a|
-___________________
+ |
 ehrpwm2_tripzone_in
-___________________
 
- | | a|
-_________
+ | | |
 gpio0[26]
-_________
 
-a|
-__
+|
 15
-__
 
- |U13 a|
-________
+ |U13 |
 GPIO1_15
-________
 
- a|
-_________
+ |
 gpmc_ad15
-_________
 
- a|
-__________
+ |
 lcd_data16
-__________
 
- a|
-_________
+ |
 mmc1_dat7
-_________
 
- a|
-_________
+ |
 mmc2_dat3
-_________
 
- a|
-____________
+ |
 eQEP2_strobe
-____________
 
- | a|
-___________________
+ | |
 pr1_pru0_pru_r31_15
-___________________
 
- a|
-_________
+ |
 gpio1[15]
-_________
 
-a|
-__
+|
 16
-__
 
- |V13 a|
-________
+ |V13 |
 GPIO1_14
-________
 
- a|
-_________
+ |
 gpmc_ad14
-_________
 
- a|
-__________
+ |
 lcd_data17
-__________
 
- a|
-_________
+ |
 mmc1_dat6
-_________
 
- a|
-_________
+ |
 mmc2_dat2
-_________
 
- a|
-___________
+ |
 eQEP2_index
-___________
 
- | a|
-___________________
+ | |
 pr1_pru0_pru_r31_14
-___________________
 
- a|
-_________
+ |
 gpio1[14]
-_________
 
-a|
-__
+|
 17
-__
 
- |U12 a|
-________
+ |U12 |
 GPIO0_27
-________
 
- a|
-_________
+ |
 gpmc_ad11
-_________
 
- a|
-__________
+ |
 lcd_data20
-__________
 
- a|
-_________
+ |
 mmc1_dat3
-_________
 
- a|
-_________
+ |
 mmc2_dat7
-_________
 
- a|
-_____________
+ |
 ehrpwm0_synco
-_____________
 
- | | a|
-_________
+ | | |
 gpio0[27]
-_________
 
-a|
-__
+|
 18
-__
 
- |V12 a|
-_______
+ |V12 |
 GPIO2_1
-_______
 
- a|
-_____________
+ |
 gpmc_clk_mux0
-_____________
 
- a|
-______________
+ |
 lcd_memory_clk
-______________
 
- a|
-__________
+ |
 gpmc_wait1
-__________
 
- a|
-________
+ |
 mmc2_clk
-________
 
- | | a|
-__________
+ | | |
 mcasp0_fsr
-__________
 
- a|
-________
+ |
 gpio2[1]
-________
 
-a|
-__
+|
 19
-__
 
- |U10 a|
-________
+ |U10 |
 EHRPWM2A
-________
 
- a|
-________
+ |
 gpmc_ad8
-________
 
- a|
-__________
+ |
 lcd_data23
-__________
 
- a|
-_________
+ |
 mmc1_dat0
-_________
 
- a|
-_________
+ |
 mmc2_dat4
-_________
 
- a|
-________
+ |
 ehrpwm2A
-________
 
- | | a|
-_________
+ | | |
 gpio0[22]
-_________
 
-a|
-__
+|
 20
-__
 
- |V9 a|
-________
+ |V9 |
 GPIO1_31
-________
 
- a|
-_________
+ |
 gpmc_csn2
-_________
 
- a|
-_________
+ |
 gpmc_be1n
-_________
 
- a|
-________
+ |
 mmc1_cmd
-________
 
- | | a|
-___________________
+ | | |
 pr1_pru1_pru_r30_13
-___________________
 
- a|
-___________________
+ |
 pr1_pru1_pru_r31_13
-___________________
 
- a|
-_________
+ |
 gpio1[31]
-_________
 
-a|
-__
+|
 21
-__
 
- |U9 a|
-________
+ |U9 |
 GPIO1_30
-________
 
- a|
-_________
+ |
 gpmc_csn1
-_________
 
- a|
-________
+ |
 gpmc_clk
-________
 
- a|
-________
+ |
 mmc1_clk
-________
 
- | | a|
-___________________
+ | | |
 pr1_pru1_pru_r30_12
-___________________
 
- a|
-___________________
+ |
 pr1_pru1_pru_r31_12
-___________________
 
- a|
-_________
+ |
 gpio1[30]
-_________
 
-a|
-__
+|
 22
-__
 
- |V8 a|
-_______
+ |V8 |
 GPIO1_5
-_______
 
- a|
-________
+ |
 gpmc_ad5
-________
 
- a|
-_________
+ |
 mmc1_dat5
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[5]
-________
 
-a|
-__
+|
 23
-__
 
- |U8 a|
-_______
+ |U8 |
 GPIO1_4
-_______
 
- a|
-________
+ |
 gpmc_ad4
-________
 
- a|
-_________
+ |
 mmc1_dat4
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[4]
-________
 
-a|
-__
+|
 24
-__
 
- |V7 a|
-_______
+ |V7 |
 GPIO1_1
-_______
 
- a|
-________
+ |
 gpmc_ad1
-________
 
- a|
-_________
+ |
 mmc1_dat1
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[1]
-________
 
-a|
-__
+|
 25
-__
 
- |U7 a|
-_______
+ |U7 |
 GPIO1_0
-_______
 
- a|
-________
+ |
 gpmc_ad0
-________
 
- a|
-_________
+ |
 mmc1_dat0
-_________
 
- | | | | | a|
-________
+ | | | | | |
 gpio1[0]
-________
 
-a|
-__
+|
 26
-__
 
- |V6 a|
-________
+ |V6 |
 GPIO1_29
-________
 
- a|
-_________
+ |
 gpmc_csn0
-_________
 
- | | | | | | a|
-_________
+ | | | | | | |
 gpio1[29]
-_________
 
-a|
-__
+|
 27
-__
 
- |U5 a|
-________
+ |U5 |
 GPIO2_22
-________
 
- a|
-_________
+ |
 lcd_vsync
-_________
 
- a|
-_______
+ |
 gpmc_a8
-_______
 
- | | | a|
-__________________
+ | | | |
 pr1_pru1_pru_r30_8
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_8
-__________________
 
- a|
-_________
+ |
 gpio2[22]
-_________
 
-a|
-__
+|
 28
-__
 
- |V5 a|
-________
+ |V5 |
 GPIO2_24
-________
 
- a|
-________
+ |
 lcd_pclk
-________
 
- a|
-________
+ |
 gpmc_a10
-________
 
- | | | a|
-___________________
+ | | | |
 pr1_pru1_pru_r30_10
-___________________
 
- a|
-___________________
+ |
 pr1_pru1_pru_r31_10
-___________________
 
- a|
-_________
+ |
 gpio2[24]
-_________
 
-a|
-__
+|
 29
-__
 
- |R5 a|
-________
+ |R5 |
 GPIO2_23
-________
 
- a|
-_________
+ |
 lcd_hsync
-_________
 
- a|
-_______
+ |
 gpmc_a9
-_______
 
- | | | a|
-__________________
+ | | | |
 pr1_pru1_pru_r30_9
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_9
-__________________
 
- a|
-_________
+ |
 gpio2[23]
-_________
 
-a|
-__
+|
 30
-__
 
- |R6 a|
-________
+ |R6 |
 GPIO2_25
-________
 
- a|
-______________
+ |
 lcd_ac_bias_en
-______________
 
- a|
-________
+ |
 gpmc_a11
-________
 
- | | | | | a|
-_________
+ | | | | | |
 gpio2[25]
-_________
 
-a|
-__
+|
 31
-__
 
- |V4 a|
-__________
+ |V4 |
 UART5_CTSN
-__________
 
- a|
-__________
+ |
 lcd_data14
-__________
 
- a|
-________
+ |
 gpmc_a18
-________
 
- a|
-___________
+ |
 eQEP1_index
-___________
 
- a|
-___________
+ |
 mcasp0_axr1
-___________
 
- a|
-_________
+ |
 uart5_rxd
-_________
 
- | a|
-__________
+ | |
 uart5_ctsn
-__________
 
- a|
-_________
+ |
 gpio0[10]
-_________
 
-a|
-__
+|
 32
-__
 
- |T5 a|
-__________
+ |T5 |
 UART5_RTSN
-__________
 
- a|
-__________
+ |
 lcd_data15
-__________
 
- a|
-________
+ |
 gpmc_a19
-________
 
- a|
-____________
+ |
 eQEP1_strobe
-____________
 
- a|
-_____________
+ |
 mcasp0_ahclkx
-_____________
 
- a|
-___________
+ |
 mcasp0_axr3
-___________
 
- | a|
-__________
+ | |
 uart5_rtsn
-__________
 
- a|
-_________
+ |
 gpio0[11]
-_________
 
-a|
-__
+|
 33
-__
 
- |V3 a|
-__________
+ |V3 |
 UART4_RTSN
-__________
 
- a|
-__________
+ |
 lcd_data13
-__________
 
- a|
-________
+ |
 gpmc_a17
-________
 
- a|
-_________
+ |
 eQEP1B_in
-_________
 
- a|
-__________
+ |
 mcasp0_fsr
-__________
 
- a|
-___________
+ |
 mcasp0_axr3
-___________
 
- | a|
-__________
+ | |
 uart4_rtsn
-__________
 
- a|
-________
+ |
 gpio0[9]
-________
 
-a|
-__
+|
 34
-__
 
- |U4 a|
-__________
+ |U4 |
 UART3_RTSN
-__________
 
- a|
-__________
+ |
 lcd_data11
-__________
 
- a|
-________
+ |
 gpmc_a15
-________
 
- a|
-________
+ |
 ehrpwm1B
-________
 
- a|
-_____________
+ |
 mcasp0_ahclkr
-_____________
 
- a|
-___________
+ |
 mcasp0_axr2
-___________
 
- | a|
-__________
+ | |
 uart3_rtsn
-__________
 
- a|
-_________
+ |
 gpio2[17]
-_________
 
-a|
-__
+|
 35
-__
 
- |V2 a|
-__________
+ |V2 |
 UART4_CTSN
-__________
 
- a|
-__________
+ |
 lcd_data12
-__________
 
- a|
-________
+ |
 gpmc_a16
-________
 
- a|
-_________
+ |
 eQEP1A_in
-_________
 
- a|
-____________
+ |
 mcasp0_aclkr
-____________
 
- a|
-___________
+ |
 mcasp0_axr2
-___________
 
- | a|
-__________
+ | |
 uart4_ctsn
-__________
 
- a|
-________
+ |
 gpio0[8]
-________
 
-a|
-__
+|
 36
-__
 
- |U3 a|
-__________
+ |U3 |
 UART3_CTSN
-__________
 
- a|
-__________
+ |
 lcd_data10
-__________
 
- a|
-________
+ |
 gpmc_a14
-________
 
- a|
-________
+ |
 ehrpwm1A
-________
 
- a|
-___________
+ |
 mcasp0_axr0
-___________
 
- | | a|
-__________
+ | | |
 uart3_ctsn
-__________
 
- a|
-_________
+ |
 gpio2[16]
-_________
 
-a|
-__
+|
 37
-__
 
- |U1 a|
-_________
+ |U1 |
 UART5_TXD
-_________
 
- a|
-_________
+ |
 lcd_data8
-_________
 
- a|
-________
+ |
 gpmc_a12
-________
 
- a|
-___________________
+ |
 ehrpwm1_tripzone_in
-___________________
 
- a|
-____________
+ |
 mcasp0_aclkx
-____________
 
- a|
-_________
+ |
 uart5_txd
-_________
 
- | a|
-__________
+ | |
 uart2_ctsn
-__________
 
- a|
-_________
+ |
 gpio2[14]
-_________
 
-a|
-__
+|
 38
-__
 
- |U2 a|
-_________
+ |U2 |
 UART5_RXD
-_________
 
- a|
-_________
+ |
 lcd_data9
-_________
 
- a|
-________
+ |
 gpmc_a13
-________
 
- a|
-_____________
+ |
 ehrpwm0_synco
-_____________
 
- a|
-__________
+ |
 mcasp0_fsx
-__________
 
- a|
-_________
+ |
 uart5_rxd
-_________
 
- | a|
-__________
+ | |
 uart2_rtsn
-__________
 
- a|
-_________
+ |
 gpio2[15]
-_________
 
-a|
-__
+|
 39
-__
 
- |T3 a|
-________
+ |T3 |
 GPIO2_12
-________
 
- a|
-_________
+ |
 lcd_data6
-_________
 
- a|
-_______
+ |
 gpmc_a6
-_______
 
- | a|
-___________
+ | |
 eQEP2_index
-___________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_6
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_6
-__________________
 
- a|
-_________
+ |
 gpio2[12]
-_________
 
-a|
-__
+|
 40
-__
 
- |T4 a|
-________
+ |T4 |
 GPIO2_13
-________
 
- a|
-_________
+ |
 lcd_data7
-_________
 
- a|
-_______
+ |
 gpmc_a7
-_______
 
- | a|
-____________
+ | |
 eQEP2_strobe
-____________
 
- a|
-__________________
+ |
 pr1_edio_data_out7
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r30_7
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_7
-__________________
 
- a|
-_________
+ |
 gpio2[13]
-_________
 
-a|
-__
+|
 41
-__
 
- |T1 a|
-________
+ |T1 |
 GPIO2_10
-________
 
- a|
-_________
+ |
 lcd_data4
-_________
 
- a|
-_______
+ |
 gpmc_a4
-_______
 
- | a|
-_________
+ | |
 eQEP2A_in
-_________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_4
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_4
-__________________
 
- a|
-_________
+ |
 gpio2[10]
-_________
 
-a|
-__
+|
 42
-__
 
- |T2 a|
-________
+ |T2 |
 GPIO2_11
-________
 
- a|
-_________
+ |
 lcd_data5
-_________
 
- a|
-_______
+ |
 gpmc_a5
-_______
 
- | a|
-_________
+ | |
 eQEP2B_in
-_________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_5
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_5
-__________________
 
- a|
-_________
+ |
 gpio2[11]
-_________
 
-a|
-__
+|
 43
-__
 
- |R3 a|
-_______
+ |R3 |
 GPIO2_8
-_______
 
- a|
-_________
+ |
 lcd_data2
-_________
 
- a|
-_______
+ |
 gpmc_a2
-_______
 
- | a|
-___________________
+ | |
 ehrpwm2_tripzone_in
-___________________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_2
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_2
-__________________
 
- a|
-________
+ |
 gpio2[8]
-________
 
-a|
-__
+|
 44
-__
 
- |R4 a|
-_______
+ |R4 |
 GPIO2_9
-_______
 
- a|
-_________
+ |
 lcd_data3
-_________
 
- a|
-_______
+ |
 gpmc_a3
-_______
 
- | a|
-_____________
+ | |
 ehrpwm0_synco
-_____________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_3
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_3
-__________________
 
- a|
-________
+ |
 gpio2[9]
-________
 
-a|
-__
+|
 45
-__
 
- |R1 a|
-_______
+ |R1 |
 GPIO2_6
-_______
 
- a|
-_________
+ |
 lcd_data0
-_________
 
- a|
-_______
+ |
 gpmc_a0
-_______
 
- | a|
-________
+ | |
 ehrpwm2A
-________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_0
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_0
-__________________
 
- a|
-________
+ |
 gpio2[6]
-________
 
-a|
-__
+|
 46
-__
 
- |R2 a|
-_______
+ |R2 |
 GPIO2_7
-_______
 
- a|
-_________
+ |
 lcd_data1
-_________
 
- a|
-_______
+ |
 gpmc_a1
-_______
 
- | a|
-________
+ | |
 ehrpwm2B
-________
 
- | a|
-__________________
+ | |
 pr1_pru1_pru_r30_1
-__________________
 
- a|
-__________________
+ |
 pr1_pru1_pru_r31_1
-__________________
 
- a|
-________
+ |
 gpio2[7]
-________
 
 |==================
 
@@ -5427,10 +4734,10 @@ Table 21. Expansion Voltages
 |250mA |VDD_3V3B |3 | |4 |VDD_3V3B |250mA
 |1000mA |VDD_5V |5 | |6 |VDD_5V |1000mA
 |250mA |SYS_5V |7 | |8 |SYS_5V |250mA
-| | a|
+| | |
 ::
 
- | a|
+ | |
 ::
 
  | |
@@ -5779,3 +5086,5 @@ highest audio supported resolution.
 If you need some up to date troubleshooting techniques, we have a Wiki
 set up at
 http://elinux.org/Beagleboard:BeagleBoneBlack_HDMI[_http://elinux.org/Beagleboard:BeagleBoneBlack_HDMI_]
+
+== 12.0 Footnotes

@@ -134,7 +134,7 @@ block:
   margin_top: 0
   margin_bottom: $vertical_rhythm
 caption:
-  align: left
+  align: center
   font_size: $base_font_size * 0.95
   font_style: italic
   # FIXME perhaps set line_height instead of / in addition to margins?
@@ -211,7 +211,9 @@ example:
   # FIXME reenable padding bottom once margin collapsing is implemented
   padding: [$vertical_rhythm, $horizontal_rhythm, 0, $horizontal_rhythm]
 image:
-  align: left
+  align: center
+  caption:
+    side: bottom
 prose:
   margin_top: $block_margin_top
   margin_bottom: $block_margin_bottom
@@ -243,13 +245,18 @@ outline_list:
   # NOTE outline_list_item_spacing applies to list items that do not have complex content
   item_spacing: $vertical_rhythm / 2
 table:
+  caption:
+    side: top
   background_color: $page_background_color
   border_color: DDDDDD
-  border_width: $base_border_width
-  cell_padding: 3
+  border_width: 0.1
+  cell_padding: [0, 0.1, 0, 0.1]
+  font_size: 7
+  font_size_small: 6
+  line_height: 0.6
   head:
     font_style: bold
-    border_bottom_width: $base_border_width * 2.5
+    border_bottom_width: 0.3
   body:
     stripe_background_color: F9F9F9
   foot:
