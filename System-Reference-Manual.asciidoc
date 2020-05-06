@@ -14,7 +14,7 @@ image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,heigh
 *Revision C.2 (wiki to PDF snapshot)*
 
 [.text-center]
-*Last PDF conversion: April 30, 2020*
+*Last PDF conversion: May 6, 2020*
 
 ______________________________________________________________________________________________________________________________________________________
 *Maintaining editor: Jason Kridner* _jkridner@beagleboard.org_
@@ -319,7 +319,7 @@ pin. +
 |C |1. Changed the eMMC from 2GB to 4GB. +
 2. Added additional supplier to DDR2 and eMMC. |March 21,2014 |GC
 |C.1 |1. Added note to recommend powering off the board with the power |March 22, 2014 |GC
-|C.2 |Numerous community edits and format changes. New PDF baseline. |April 30, 2020 |JK
+|C.2 |Numerous community edits and format changes to asciidoc. |May 6, 2020 |JK
 |=======================================================================
 
 [[board-changes]]
