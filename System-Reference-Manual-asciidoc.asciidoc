@@ -2442,7 +2442,7 @@ PRU1
 BeagleBone Black and on which connector and pins they are accessible
 from. Some signals are accessible on the same pins.
 
-[[table-11]]
+[[table-11,Table 11]]
 .Table 11. PRU0 and PRU1 Access
 [cols="2,2,3,7,21,14,14",options="header",stripes=even]
 |=======================================================================
@@ -2451,32 +2451,19 @@ from. Some signals are accessible on the same pins.
 | |12 |T12 |GPIO1_12 | |*pr1_pru0_pru_r30_14 (Output)* |
 | |15 |U13 |GPIO1_15 | |*pr1_pru0_pru_r31_15 (Input)* |
 | |16 |V13 |GPIO1_14 | |*pr1_pru0_pru_r31_14 (Input)* | 
-| |20 |V9 |GPIO1_31 |pr1_pru1_pru_r30_13 (Output) |pr1_pru1_pru_r31_13
-(INPUT) | 
-| |21 |U9 |GPIO1_30 |pr1_pru1_pru_r30_12 (Output) |pr1_pru1_pru_r31_12
-(INPUT) | 
-| |27 |U5 |GPIO2_22 |pr1_pru1_pru_r30_8 (Output) |pr1_pru1_pru_r31_8
-(INPUT) | 
-| |28 |V5 |GPIO2_24 |pr1_pru1_pru_r30_10 (Output) |pr1_pru1_pru_r31_10
-(INPUT) |
-| |29 |R5 |GPIO2_23 |pr1_pru1_pru_r30_9 (Output) |pr1_pru1_pru_r31_9
-(INPUT) |
-| |39 |T3 |GPIO2_12 |pr1_pru1_pru_r30_6 (Output) |pr1_pru1_pru_r31_6
-(INPUT) |
-| |40 |T4 |GPIO2_13 |pr1_pru1_pru_r30_7 (Output) |pr1_pru1_pru_r31_7
-(INPUT) |
-| |41 |T1 |GPIO2_10 |pr1_pru1_pru_r30_4 (Output) |pr1_pru1_pru_r31_4
-(INPUT) |
-| |42 |T2 |GPIO2_11 |pr1_pru1_pru_r30_5 (Output) |pr1_pru1_pru_r31_5
-(INPUT) |
-| |43 |R3 |GPIO2_8 |pr1_pru1_pru_r30_2 (Output) |pr1_pru1_pru_r31_2
-(INPUT) |
-| |44 |R4 |GPIO2_9 |pr1_pru1_pru_r30_3 (Output) |pr1_pru1_pru_r31_3
-(INPUT) |
-| |45 |R1 |GPIO2_6 |pr1_pru1_pru_r30_0 (Output) |pr1_pru1_pru_r31_0
-(INPUT) |
-| |46 |R2 |GPIO2_7 |pr1_pru1_pru_r30_1 (Output) |pr1_pru1_pru_r31_1
-(INPUT) |
+| |20 |V9 |GPIO1_31 |pr1_pru1_pru_r30_13 (Output) |pr1_pru1_pru_r31_13 (INPUT) | 
+| |21 |U9 |GPIO1_30 |pr1_pru1_pru_r30_12 (Output) |pr1_pru1_pru_r31_12 (INPUT) | 
+| |27 |U5 |GPIO2_22 |pr1_pru1_pru_r30_8 (Output) |pr1_pru1_pru_r31_8 (INPUT) | 
+| |28 |V5 |GPIO2_24 |pr1_pru1_pru_r30_10 (Output) |pr1_pru1_pru_r31_10 (INPUT) |
+| |29 |R5 |GPIO2_23 |pr1_pru1_pru_r30_9 (Output) |pr1_pru1_pru_r31_9 (INPUT) |
+| |39 |T3 |GPIO2_12 |pr1_pru1_pru_r30_6 (Output) |pr1_pru1_pru_r31_6 (INPUT) |
+| |40 |T4 |GPIO2_13 |pr1_pru1_pru_r30_7 (Output) |pr1_pru1_pru_r31_7 (INPUT) |
+| |41 |T1 |GPIO2_10 |pr1_pru1_pru_r30_4 (Output) |pr1_pru1_pru_r31_4 (INPUT) |
+| |42 |T2 |GPIO2_11 |pr1_pru1_pru_r30_5 (Output) |pr1_pru1_pru_r31_5 (INPUT) |
+| |43 |R3 |GPIO2_8 |pr1_pru1_pru_r30_2 (Output) |pr1_pru1_pru_r31_2 (INPUT) |
+| |44 |R4 |GPIO2_9 |pr1_pru1_pru_r30_3 (Output) |pr1_pru1_pru_r31_3 (INPUT) |
+| |45 |R1 |GPIO2_6 |pr1_pru1_pru_r30_0 (Output) |pr1_pru1_pru_r31_0 (INPUT) |
+| |46 |R2 |GPIO2_7 |pr1_pru1_pru_r30_1 (Output) |pr1_pru1_pru_r31_1 (INPUT) |
 | | | | | | |
 |P9 |17 |A16 |I2C1_SCL |pr1_uart0_txd | |
 | |18 |B16 |I2C1_SDA |pr1_uart0_rxd | | 
@@ -2484,14 +2471,10 @@ from. Some signals are accessible on the same pins.
 | |20 |D18 |I2C2_SDA |pr1_uart0_cts_n | | 
 | |21 |B17 |UART2_TXD |pr1_uart0_rts_n | | 
 | |22 |A17 |UART2_RXD |pr1_uart0_cts_n | | 
-| |24 |D15 |UART1_TXD |pr1_uart0_txd |*pr1_pru0_pru_r31_16 (Input)* | 
-| | |A14 |GPIO3_21footnote:[GPIO3_21 is also the 24.576MHZ clock
-input to the processor to enable HDMI audio. To use this pin the
-oscillator must be disabled.] |*pr1_pru0_pru_r30_5 (Output)*
-|*pr1_pru0_pru_r31_5((Input)* | 
-| |26 |D16 |UART1_RXD |pr1_uart0_rxd *pr1_pru0_pru_r30_7 (Output)*
-|pr1_pru1_pru_r31_16 *pr1_pru0_pru_r31_7 (Input)* |
-| |27 |C13 |GPIO3_19 | | | 
+| |24 |D15 |UART1_TXD |pr1_uart0_txd |*pr1_pru0_pru_r31_16 (Input)* |
+| |25 |A14 |GPIO3_21footnote:[GPIO3_21 is also the 24.576MHZ clock input to the processor to enable HDMI audio. To use this pin the oscillator must be disabled.] |*pr1_pru0_pru_r30_5 (Output)* |*pr1_pru0_pru_r31_5((Input)* |
+| |26 |D16 |UART1_RXD |pr1_uart0_rxd | pr1_pru1_pru_r31_16 |
+| |27 |C13 |GPIO3_19 | *pr1_pru0_pru_r30_7 (Output)* | *pr1_pru0_pru_r31_7 (Input)* |
 | |28 |C12 |SPI1_CS0 |eCAP2_in_PWM2_out |*pr1_pru0_pru_r30_3 (Output)* |*pr1_pru0_pru_r31_3 (Input)*
 | |29 |B13 |SPI1_D0 |*pr1_pru0_pru_r30_1 (Output)* |*pr1_pru0_pru_r31_1 (Input)* |
 | |30 |D12 |SPI1_D1 |*pr1_pru0_pru_r30_2 (Output)* |*pr1_pru0_pru_r31_2 (Input)* |
@@ -3489,10 +3472,9 @@ gpio2[7]
 <<<
 
 [[connector-p9]]
-7.1.2 Connector P9
-++++++++++++++++++
+==== 7.1.2 Connector P9
 
-*Table 13* lists the signals on connector**P9**. Other signals can be
+<<table-13>> lists the signals on connector**P9**. Other signals can be
 connected to this connector based on setting the pin mux on the
 processor, but this is the default settings on power up.
 
@@ -3521,141 +3503,1436 @@ THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY.*
 
 *NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH.*
 
-*Table 13. Expansion Header P9 Pinout*
+\# Both of these signals connect to pin 41 of P11. Resistors are
+installed that allow for the GPIO3_20 connection to be removed by
+removing R221. The intent is to allow the SW to use either of these
+signals, one or the other, on pin 41. SW should set the unused pin in
+input mode when using the other pin. This allowed us to get an extra
+signal out to the expansion header.
 
-[cols=",,,,,,,,,",options="header",]
-|=======================================================================
-|*PIN* |*PROC* |*NAME* |*MODE0* |*MODE1* |*MODE2* |*MODE3* |*MODE4*
-|*MODE5* |*MODE6*
-|1,2 | |GND
+\@ Both of these signals connect to pin 42 of P11. Resistors are
+installed that allow for the GPIO3_18 connection to be removed by
+removing R202. The intent is to allow the SW to use either of these
+signals, on pin 42. SW should set the unused pin in input mode when
+using the other pin. This allowed us to get an extra signal out to the
+expansion header.
 
-|3,4 | |DC_3.3V
+[.landscape]
+<<<
 
-|5,6 | |VDD_5V
+[[table-13,Table 13]]
+.Table 13. Expansion Header P9 Pinout
+[.small,cols="3h,4h,10h,11,11,14,14,15,15,15,7",options="header",stripes="even"]
+|====
+|
+_____
+*PIN*
+_____
 
-|7,8 | |SYS_5V
+ |
+______
+*PROC*
+______
 
-|9 | |*PWR_BUT*
+ |
+______
+*NAME*
+______
 
-|10 |A10 | |SYS_RESETn
+ |
+_______
+*MODE0*
+_______
 
-|11 |T17 |UART4_RXD |gpmc_wait0 |mii2_crs |gpmc_csn4 |rmii2_crs_dv
-|mmc1_sdcd | |uart4_rxd_mux2
+ |
+_______
+*MODE1*
+_______
 
-|12 |U18 |GPIO1_28 |gpmc_be1n |mii2_col |gpmc_csn6 |mmc2_dat3 |gpmc_dir
-| + |mcasp0_aclkr_mux3
+ |
+_______
+*MODE2*
+_______
 
-|13 |U17 |UART4_TXD |gpmc_wpn |mii2_rxerr |gpmc_csn5 |rmii2_rxerr
-|mmc2_sdcd | + |uart4_txd_mux2
+ |
+_______
+*MODE3*
+_______
 
-|14 |U14 |EHRPWM1A |gpmc_a2 |mii2_txd3 |rgmii2_td3 |mmc2_dat1 |gpmc_a18
-| + |ehrpwm1A_mux1
+ |
+_______
+*MODE4*
+_______
 
-|15footnote:[Both of these signals connect to pin 15 of P9. Resistors
-are installed that allow for the GPIO2_0 connection to be removed by
-removing R160. The GPIO1_16 connection can be removed by removing R161.
-The intent is to allow the SW to use either of these signals, one or the
-other, on pin 15. SW should set the unused pin in input mode when using
-the other pin. This allowed us to get an extra signal out to the
-expansion header.] |R13 |GPIO1_16 |gpmc_a0 |gmii2_txen |rmii2_tctl
-|mii2_txen |gpmc_a16 | |ehrpwm1_tripzone_input
+ |
+_______
+*MODE5*
+_______
 
-| |T13 | |gpmc_csn3 |gpmc_a3 |rmii1_crsrxdv |mmc2_cmd |pru_mii0_crs
-|pru_mdio_data |jtag_emu4
+ |
+_______
+*MODE6*
+_______
 
-|16 |T14 |EHRPWM1B |gpmc_a3 |mii2_txd2 |rgmii2_td2 |mmc2_dat2 |gpmc_a19
-| |ehrpwm1B_mux1
+ |
+_______
+*MODE7*
+_______
 
-|17 |A16 |I2C1_SCL |spi0_cs0 |mmc2_sdwp |I2C1_SCL |ehrpwm0_synci
-|pr1_uart0_txd | |
+|
+___
+1,2
+___
 
-|18 |B16 |I2C1_SDA |spi0_d1 |mmc1_sdwp |I2C1_SDA |ehrpwm0_tripzone
-|pr1_uart0_rxd | |
+ 10+|
+___
+GND
+___
 
-|19 |D17 |I2C2_SCL |uart1_rtsn |timer5 |dcan0_rx |I2C2_SCL |spi1_cs1
-|pr1_uart0_rts_n |
+|
+___
+3,4
+___
 
-|20 |D18 |I2C2_SDA |uart1_ctsn |timer6 |dcan0_tx |I2C2_SDA |spi1_cs0
-|pr1_uart0_cts_n |
+ 10+|
+_______
+DC_3.3V
+_______
 
-|21 |B17 |UART2_TXD |spi0_d0 |uart2_txd |I2C2_SCL |ehrpwm0B
-|pr1_uart0_rts_n | + |EMU3_mux1
+|
+___
+5,6
+___
 
-|22 |A17 |UART2_RXD |spi0_sclk |uart2_rxd |I2C2_SDA |ehrpwm0A
-|pr1_uart0_cts_n | + |EMU2_mux1
+ 10+|
+______
+VDD_5V
+______
 
-|23 |V14 |GPIO1_17 |gpmc_a1 |gmii2_rxdv |rgmii2_rxdv |mmc2_dat0
-|gpmc_a17 | + |ehrpwm0_synco
+|
+___
+7,8
+___
 
-|24 |D15 |UART1_TXD |uart1_txd |mmc2_sdwp |dcan1_rx |I2C1_SCL | +
-|pr1_uart0_txd |pr1_pru0_pru_r31_16
+ 10+|
+______
+SYS_5V
+______
 
-|25 |A14 |GPIO3_21[multiblock footnote omitted] |mcasp0_ahclkx
-|eQEP0_strobe |mcasp0_axr3 |mcasp1_axr1 |EMU4_mux2 |pr1_pru0_pru_r30_7
-|pr1_pru0_pru_r31_7
+|9 10+|
+_________
+*PWR_BUT*
+_________
 
-|26 |D16 |UART1_RXD |uart1_rxd |mmc1_sdwp |dcan1_tx |I2C1_SDA | +
-|pr1_uart0_rxd |pr1_pru1_pru_r31_16
+|
+__
+10
+__
 
-|27 |C13 |GPIO3_19 |mcasp0_fsr |eQEP0B_in |mcasp0_axr3 |mcasp1_fsx
-|EMU2_mux2 |pr1_pru0_pru_r30_5 |pr1_pru0_pru_r31_5
+ |
+___
+A10
+___
 
-|28 |C12 |SPI1_CS0 |mcasp0_ahclkr |ehrpwm0_synci |mcasp0_axr2 |spi1_cs0
-|eCAP2_in_PWM2_out |pr1_pru0_pru_r30_3 |pr1_pru0_pru_r31_3
+ 9+|
+__________
+SYS_RESETn
+__________
 
-|29 |B13 |SPI1_D0 |mcasp0_fsx |ehrpwm0B | + |spi1_d0 |mmc1_sdcd_mux1
-|pr1_pru0_pru_r30_1 |pr1_pru0_pru_r31_1
+|
+__
+11
+__
 
-|30 |D12 |SPI1_D1 |mcasp0_axr0 |ehrpwm0_tripzone | + |spi1_d1
-|mmc2_sdcd_mux1 |pr1_pru0_pru_r30_2 |pr1_pru0_pru_r31_2
+ |
+___
+T17
+___
 
-|31 |A13 |SPI1_SCLK |mcasp0_aclkx |ehrpwm0A | + |spi1_sclk
-|mmc0_sdcd_mux1 |pr1_pru0_pru_r30_0 |pr1_pru0_pru_r31_0
+ |
+_________
+UART4_RXD
+_________
 
-|32 | |VADC
+ |
+__________
+gpmc_wait0
+__________
 
-|33 |C8 |AIN4
+ |
+________
+mii2_crs
+________
 
-|34 | |AGND
+ |gpmc_csn4 |
+____________
+rmii2_crs_dv
+____________
 
-|35 |A8 |AIN6
+ |
+_________
+mmc1_sdcd
+_________
 
-|36 |B8 |AIN5
+ | |
+______________
+uart4_rxd_mux2
+______________
 
-|37 |B7 |AIN2
+ |
+_________
+gpio0[30]
+_________
 
-|38 |A7 |AIN3
+|
+__
+12
+__
 
-|39 |B6 |AIN0
+ |
+___
+U18
+___
 
-|40 |C7 |AIN1
+ |
+________
+GPIO1_28
+________
 
-|41footnote:[Both of these signals connect to pin 41 of P9. Resistors
-are installed that allow for the GPIO3_20 connection to be removed by
-removing R20. The CLKOUT2 connection can be removed by removing R19. The
-intent is to allow the SW to use either of these signals, one or the
-other, on pin 41. SW should set the unused pin in input mode when using
-the other pin. This allowed us to get an extra signal out to the
-expansion header.] |D14 |CLKOUT2 |xdma_event_intr1 | + |tclkin |clkout2
-|timer7_mux1 |pr1_pru0_pru_r31_16 |EMU3_mux0
+ |
+_________
+gpmc_be1n
+_________
 
-| + |D13 |GPIO3_20 |mcasp0_axr1 |eQEP0_index | + |Mcasp1_axr0 |emu3
-|pr1_pru0_pru_r30_6 |pr1_pru0_pru_r31_6
+ |
+________
+mii2_col
+________
 
-|42footnote:[Both of these signals connect to pin 42 of P9. Resistors
-are installed that allow for the GPIO3_18 connection to be removed by
-removing R51. The GPIO0_7 connection can be removed by removing R50. The
-intent is to allow the SW to use either of these signals, on pin 42. SW
-should set the unused pin in input mode when using the other pin. This
-allowed us to get an extra signal out to the expansion header.] |C18
-|GPIO0_7 |eCAP0_in_PWM0_out |uart3_txd |spi1_cs1
-|pr1_ecap0_ecap_capin_apwm_o |spi1_sclk |mmc0_sdwp |xdma_event_intr2
+ |gpmc_csn6 |
+_________
+mmc2_dat3
+_________
 
-| + |B12 |GPIO3_18 |Mcasp0_aclkr |eQEP0A_in |Mcaspo_axr2 |Mcasp1_aclkx
-| + |pr1_pru0_pru_r30_4 |pr1_pru0_pru_r31_4
+ |
+________
+gpmc_dir
+________
 
-|43-46 | |GND
-|=======================================================================
+ | |
+_________________
+mcasp0_aclkr_mux3
+_________________
+
+ |
+_________
+gpio1[28]
+_________
+
+|
+__
+13
+__
+
+ |
+___
+U17
+___
+
+ |
+_________
+UART4_TXD
+_________
+
+ |
+________
+gpmc_wpn
+________
+
+ |
+__________
+mii2_rxerr
+__________
+
+ |gpmc_csn5 |
+___________
+rmii2_rxerr
+___________
+
+ |
+_________
+mmc2_sdcd
+_________
+
+ | |
+______________
+uart4_txd_mux2
+______________
+
+ |
+_________
+gpio0[31]
+_________
+
+|
+__
+14
+__
+
+ |
+___
+U14
+___
+
+ |
+________
+EHRPWM1A
+________
+
+ |
+_______
+gpmc_a2
+_______
+
+ |
+_________
+mii2_txd3
+_________
+
+ |
+__________
+rgmii2_td3
+__________
+
+ |
+_________
+mmc2_dat1
+_________
+
+ |
+________
+gpmc_a18
+________
+
+ | |
+_____________
+ehrpwm1A_mux1
+_____________
+
+ |
+_________
+gpio1[18]
+_________
+
+|
+__
+15
+__
+
+ |
+___
+R13
+___
+
+ |
+________
+GPIO1_16
+________
+
+ |
+_______
+gpmc_a0
+_______
+
+ |
+__________
+gmii2_txen
+__________
+
+ |
+__________
+rmii2_tctl
+__________
+
+ |
+_________
+mii2_txen
+_________
+
+ |
+________
+gpmc_a16
+________
+
+ | |ehrpwm1_tripzone_input |
+_________
+gpio1[16]
+_________
+
+|
+__
+16
+__
+
+ |
+___
+T14
+___
+
+ |
+________
+EHRPWM1B
+________
+
+ |
+_______
+gpmc_a3
+_______
+
+ |
+_________
+mii2_txd2
+_________
+
+ |
+__________
+rgmii2_td2
+__________
+
+ |
+_________
+mmc2_dat2
+_________
+
+ |
+________
+gpmc_a19
+________
+
+ | |
+_____________
+ehrpwm1B_mux1
+_____________
+
+ |
+_________
+gpio1[19]
+_________
+
+|
+__
+17
+__
+
+ |
+___
+A16
+___
+
+ |
+________
+I2C1_SCL
+________
+
+ |
+________
+spi0_cs0
+________
+
+ |
+_________
+mmc2_sdwp
+_________
+
+ |
+________
+I2C1_SCL
+________
+
+ |
+_____________
+ehrpwm0_synci
+_____________
+
+ |
+_____________
+pr1_uart0_txd
+_____________
+
+ | | |
+________
+gpio0[5]
+________
+
+|
+__
+18
+__
+
+ |
+___
+B16
+___
+
+ |
+________
+I2C1_SDA
+________
+
+ |
+_______
+spi0_d1
+_______
+
+ |
+_________
+mmc1_sdwp
+_________
+
+ |
+________
+I2C1_SDA
+________
+
+ |
+________________
+ehrpwm0_tripzone
+________________
+
+ |
+_____________
+pr1_uart0_rxd
+_____________
+
+ | | |
+________
+gpio0[4]
+________
+
+|
+__
+19
+__
+
+ |
+___
+D17
+___
+
+ |
+________
+I2C2_SCL
+________
+
+ |
+__________
+uart1_rtsn
+__________
+
+ |
+______
+timer5
+______
+
+ |
+________
+dcan0_rx
+________
+
+ |
+________
+I2C2_SCL
+________
+
+ |
+________
+spi1_cs1
+________
+
+ |
+_______________
+pr1_uart0_rts_n
+_______________
+
+ | |
+_________
+gpio0[13]
+_________
+
+|
+__
+20
+__
+
+ |
+___
+D18
+___
+
+ |
+________
+I2C2_SDA
+________
+
+ |
+__________
+uart1_ctsn
+__________
+
+ |
+______
+timer6
+______
+
+ |
+________
+dcan0_tx
+________
+
+ |
+________
+I2C2_SDA
+________
+
+ |
+________
+spi1_cs0
+________
+
+ |
+_______________
+pr1_uart0_cts_n
+_______________
+
+ | |
+_________
+gpio0[12]
+_________
+
+|
+__
+21
+__
+
+ |
+___
+B17
+___
+
+ |
+_________
+UART2_TXD
+_________
+
+ |
+_______
+spi0_d0
+_______
+
+ |
+_________
+uart2_txd
+_________
+
+ |
+________
+I2C2_SCL
+________
+
+ |
+________
+ehrpwm0B
+________
+
+ |
+_______________
+pr1_uart0_rts_n
+_______________
+
+ | |
+_________
+EMU3_mux1
+_________
+
+ |
+________
+gpio0[3]
+________
+
+|
+__
+22
+__
+
+ |
+___
+A17
+___
+
+ |
+_________
+UART2_RXD
+_________
+
+ |
+_________
+spi0_sclk
+_________
+
+ |
+_________
+uart2_rxd
+_________
+
+ |
+________
+I2C2_SDA
+________
+
+ |
+________
+ehrpwm0A
+________
+
+ |
+_______________
+pr1_uart0_cts_n
+_______________
+
+ | |
+_________
+EMU2_mux1
+_________
+
+ |
+________
+gpio0[2]
+________
+
+|
+__
+23
+__
+
+ |
+___
+V14
+___
+
+ |
+________
+GPIO1_17
+________
+
+ |
+_______
+gpmc_a1
+_______
+
+ |
+__________
+gmii2_rxdv
+__________
+
+ |rgmii2_rxdv |
+_________
+mmc2_dat0
+_________
+
+ |
+________
+gpmc_a17
+________
+
+ | |
+_____________
+ehrpwm0_synco
+_____________
+
+ |
+_________
+gpio1[17]
+_________
+
+|
+__
+24
+__
+
+ |
+___
+D15
+___
+
+ |
+_________
+UART1_TXD
+_________
+
+ |
+_________
+uart1_txd
+_________
+
+ |
+_________
+mmc2_sdwp
+_________
+
+ |
+________
+dcan1_rx
+________
+
+ |
+________
+I2C1_SCL
+________
+
+ | |
+_____________
+pr1_uart0_txd
+_____________
+
+ |pr1_pru0_pru_r31_16 |
+_________
+gpio0[15]
+_________
+
+|
+__
+25
+__
+
+ |
+___
+A14
+___
+
+ |
+_________
+GPIO3_21*
+_________
+
+ |
+_____________
+mcasp0_ahclkx
+_____________
+
+ |
+____________
+eQEP0_strobe
+____________
+
+ |mcasp0_axr3 |
+___________
+mcasp1_axr1
+___________
+
+ |
+_________
+EMU4_mux2
+_________
+
+ |
+__________________
+pr1_pru0_pru_r30_7
+__________________
+
+ |pr1_pru0_pru_r31_7 |
+_________
+gpio3[21]
+_________
+
+|
+__
+26
+__
+
+ |
+___
+D16
+___
+
+ |
+_________
+UART1_RXD
+_________
+
+ |
+_________
+uart1_rxd
+_________
+
+ |
+_________
+mmc1_sdwp
+_________
+
+ |
+________
+dcan1_tx
+________
+
+ |
+________
+I2C1_SDA
+________
+
+ | |
+_____________
+pr1_uart0_rxd
+_____________
+
+ |pr1_pru1_pru_r31_16 |
+_________
+gpio0[14]
+_________
+
+|
+__
+27
+__
+
+ |
+___
+C13
+___
+
+ |
+________
+GPIO3_19
+________
+
+ |
+__________
+mcasp0_fsr
+__________
+
+ |
+_________
+eQEP0B_in
+_________
+
+ |mcasp0_axr3 |
+__________
+mcasp1_fsx
+__________
+
+ |
+_________
+EMU2_mux2
+_________
+
+ |
+__________________
+pr1_pru0_pru_r30_5
+__________________
+
+ |pr1_pru0_pru_r31_5 |
+_________
+gpio3[19]
+_________
+
+|
+__
+28
+__
+
+ |
+___
+C12
+___
+
+ |
+________
+SPI1_CS0
+________
+
+ |
+_____________
+mcasp0_ahclkr
+_____________
+
+ |
+_____________
+ehrpwm0_synci
+_____________
+
+ |mcasp0_axr2 |
+________
+spi1_cs0
+________
+
+ |
+_________________
+eCAP2_in_PWM2_out
+_________________
+
+ |
+__________________
+pr1_pru0_pru_r30_3
+__________________
+
+ |pr1_pru0_pru_r31_3 |
+_________
+gpio3[17]
+_________
+
+|
+__
+29
+__
+
+ |
+___
+B13
+___
+
+ |
+_______
+SPI1_D0
+_______
+
+ |
+__________
+mcasp0_fsx
+__________
+
+ |
+________
+ehrpwm0B
+________
+
+ | |
+_______
+spi1_d0
+_______
+
+ |
+______________
+mmc1_sdcd_mux1
+______________
+
+ |
+__________________
+pr1_pru0_pru_r30_1
+__________________
+
+ |pr1_pru0_pru_r31_1 |
+_________
+gpio3[15]
+_________
+
+|
+__
+30
+__
+
+ |
+___
+D12
+___
+
+ |
+_______
+SPI1_D1
+_______
+
+ |
+___________
+mcasp0_axr0
+___________
+
+ |
+________________
+ehrpwm0_tripzone
+________________
+
+ | |
+_______
+spi1_d1
+_______
+
+ |
+______________
+mmc2_sdcd_mux1
+______________
+
+ |
+__________________
+pr1_pru0_pru_r30_2
+__________________
+
+ |pr1_pru0_pru_r31_2 |
+_________
+gpio3[16]
+_________
+
+|
+__
+31
+__
+
+ |
+___
+A13
+___
+
+ |
+_________
+SPI1_SCLK
+_________
+
+ |
+____________
+mcasp0_aclkx
+____________
+
+ |
+________
+ehrpwm0A
+________
+
+ | |
+_________
+spi1_sclk
+_________
+
+ |
+______________
+mmc0_sdcd_mux1
+______________
+
+ |
+__________________
+pr1_pru0_pru_r30_0
+__________________
+
+ |pr1_pru0_pru_r31_0 |
+_________
+gpio3[14]
+_________
+
+|
+__
+32
+__
+
+ 10+|
+____
+VADC
+____
+
+|
+__
+33
+__
+
+ |
+__
+C8
+__
+
+ 9+|
+____
+AIN4
+____
+
+|
+__
+34
+__
+
+ 10+|
+____
+AGND
+____
+
+|
+__
+35
+__
+
+ |
+__
+A8
+__
+
+ 9+|
+____
+AIN6
+____
+
+|
+__
+36
+__
+
+ |
+__
+B8
+__
+
+ 9+|
+____
+AIN5
+____
+
+|
+__
+37
+__
+
+ |
+__
+B7
+__
+
+ 9+|
+____
+AIN2
+____
+
+|
+__
+38
+__
+
+ |
+__
+A7
+__
+
+ 9+|
+____
+AIN3
+____
+
+|
+__
+39
+__
+
+ |
+__
+B6
+__
+
+ 9+|
+____
+AIN0
+____
+
+|
+__
+40
+__
+
+ |
+__
+C7
+__
+
+ 9+|
+____
+AIN1
+____
+
+|
+___
+41#
+___
+
+ |
+___
+D14
+___
+
+ |
+_______
+CLKOUT2
+_______
+
+ |
+________________
+xdma_event_intr1
+________________
+
+ | |
+______
+tclkin
+______
+
+ |
+_______
+clkout2
+_______
+
+ |
+___________
+timer7_mux1
+___________
+
+ |
+___________________
+pr1_pru0_pru_r31_16
+___________________
+
+ |
+_________
+EMU3_mux0
+_________
+
+ |
+_________
+gpio0[20]
+_________
+
+| |
+___
+D13
+___
+
+ |
+________
+GPIO3_20
+________
+
+ |
+___________
+mcasp0_axr1
+___________
+
+ |
+___________
+eQEP0_index
+___________
+
+ | |
+___________
+mcasp1_axr0
+___________
+
+ |
+____
+emu3
+____
+
+ |
+__________________
+pr1_pru0_pru_r30_6
+__________________
+
+ |pr1_pru0_pru_r31_6 |
+_________
+gpio3[20]
+_________
+
+|
+___
+42@
+___
+
+ |
+___
+C18
+___
+
+ |
+_______
+GPIO0_7
+_______
+
+ |
+_________________
+eCAP0_in_PWM0_out
+_________________
+
+ |
+_________
+uart3_txd
+_________
+
+ |
+________
+spi1_cs1
+________
+
+ |
+___________________________
+pr1_ecap0_ecap_capin_apwm_o
+___________________________
+
+ |
+_________
+spi1_sclk
+_________
+
+ |
+_________
+mmc0_sdwp
+_________
+
+ |
+________________
+xdma_event_intr2
+________________
+
+ |
+________
+gpio0[7]
+________
+
+| |
+___
+B12
+___
+
+ |
+________
+GPIO3_18
+________
+
+ |
+____________
+mcasp0_aclkr
+____________
+
+ |
+_________
+eQEP0A_in
+_________
+
+ |mcasp0_axr2 |
+____________
+mcasp1_aclkx
+____________
+
+ | |
+__________________
+pr1_pru0_pru_r30_4
+__________________
+
+ |pr1_pru0_pru_r31_4 |
+_________
+gpio3[18]
+_________
+
+|
+_____
+43-46
+_____
+
+ 10+|
+___
+GND
+___
+
+|====
+
+[.portrait]
+<<<
 
 [[power-jack]]
 === 7.2 Power Jack
