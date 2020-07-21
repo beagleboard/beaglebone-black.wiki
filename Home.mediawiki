@@ -233,7 +233,7 @@ Power restrictions on the serial debug header are not an issue. On the board, th
 ===Extremely Useful Links===
 [http://beagleboard.org/ BeagleBoard home page]<br>
 [http://beagleboard.org/Videos BeagleBoard How to Videos]<br>
-[https://www.eeweb.com/websites/hipstercircuits Hipster Circuits]<br>
+[https://www.eeweb.com/search?q=beagle&source=search-on-site Hipster Circuits]<br>
 [https://www.linux.com/training-tutorials/getting-started-beaglebone-black-1ghz-arm-linux-machine-45 Getting Started on Beaglebone Black]<br>
 [http://learn.adafruit.com/search?q=BeagleBone+Black Adafruit Tutorials] This site is well worth a visit. You may even decide to make it your home page!<br>
 [http://derekmolloy.ie/beaglebone/ Derek Molloy's Blog]<br>
