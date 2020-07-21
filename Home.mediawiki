@@ -241,7 +241,6 @@ Power restrictions on the serial debug header are not an issue. On the board, th
 [http://www.youtube.com/watch?v=vFv_-ykLppo C/C++ Introduction on BeagleBone (Derek Malloy)]<br>
 [http://hackaday.com/?s=BeagleBone+Black Hackaday] You can also subscribe to this. Should be checked often for the latest cool projects on BeagleBone Black<br>
 [http://lanceme.blogspot.de/2013/06/windows-7-internet-sharing-for.html Interent Sharing On Windows 7]<br>
-[http://www.crashcourse.ca/wiki/index.php/BeagleBone_Black Robert P. J. Day's Wiki]<br>
 [http://eewiki.net/display/linuxonarm/BeagleBone+Black Linuxonarm Wiki]<br>
 
 ===Expanding the Storage Partition on microSD===
