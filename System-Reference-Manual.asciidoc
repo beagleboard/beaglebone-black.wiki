@@ -11,10 +11,10 @@
 image:media/image1.jpg[media/image1.jpg,title="media/image1.jpg",width=598,height=400,align="center"]
 
 [.text-center]
-*Revision C.2 (wiki to PDF snapshot)*
+*Revision C.3 (wiki to PDF snapshot)*
 
 [.text-center]
-*Last PDF conversion: May 6, 2020*
+*Last PDF conversion: August 24, 2021*
 
 ______________________________________________________________________________________________________________________________________________________
 *Maintaining editor: Jason Kridner* _jkridner@beagleboard.org_
@@ -320,13 +320,49 @@ pin. +
 2. Added additional supplier to DDR2 and eMMC. |March 21,2014 |GC
 |C.1 |1. Added note to recommend powering off the board with the power |March 22, 2014 |GC
 |C.2 |Numerous community edits and format changes to asciidoc. |May 6, 2020 |JK
+|C.3 |Added information for board rev C3. |August 24, 2021 |JK
 |=======================================================================
 
 [[board-changes]]
 === 2.2 Board Changes
 
+[[rev-c3]]
+==== 2.2.1 Rev C3
+
+PCB revision C1.
+
+* Updated microSD card cage due to availability. See https://github.com/beagleboard/beaglebone-black/issues/6. Added series resistors and depopulated C5.
+* Added reset option for Ethernet PHY to avoid possible start-up issue. See https://github.com/beagleboard/beaglebone-black/issues/4.
+* Added series resistors to MMC1 lines and depopulated C24.
+* Connected pin A6 of J5 on U13 (eMMC IC) to DGND.
+* Changed USB1_VBUS series resistor to 0 ohm.
+* Change required PCB revision to C1.
+
+[[rev-c2]]
+==== 2.2.2 Rev C2
+
+PCB revision B6.
+
+* Update memories based on availability. See https://github.com/beagleboard/beaglebone-black/commit/74914bd01efeb61376ec3dda4bf9143ad2bb635c.
+** DDR3:
+*** Kingston D2516EC4BXGGB-U
+** eMMC:
+**** Kingston MMC04G-M627-X02U
+
+[[rev-c1]]
+==== 2.2.3 Rev C1
+
+PCB revision B6.
+
+* Update memories based on availability. See https://github.com/beagleboard/beaglebone-black/commit/5787736d816832cc8cc9629d19f334b6a12e67f9.
+** DDR3:
+*** Micron MT41K256M16TW-107:P
+** eMMC:
+*** Micron MTFC4GACAJCN-1M WT
+*** Kingston EMMC04G-S100-A08U
+
 [[rev-c]]
-==== 2.2.1 Rev C
+==== 2.2.4 Rev C
 
 * Changed the eMMC from 2GB to 4GB.
 
@@ -335,12 +371,12 @@ required us to move to 4GB. We now have two sources for the device. This
 will however, require an increase in the price of the board.
 
 [[rev-b]]
-==== 2.2.2 Rev B
+==== 2.2.5 Rev B
 
 * Changed the processor to the AM3358BZCZ100.
 
 [[rev-a6a]]
-==== 2.2.3 Rev A6A
+==== 2.2.6 Rev A6A
 
 * Added connection from 32KHz OSC_GND to system ground and changed C106
 to 1uF.
@@ -349,7 +385,7 @@ boards where the board would not boot in 1 in 20 tries.
 * Change required PCB revision to B6.
 
 [[rev-a6]]
-==== 2.2.4 Rev A6
+==== 2.2.7 Rev A6
 
 * In random instances there could be a glitch in the SYS_RESETn signal
 from the processor where the SYS_RESETn signal was taken high for a
@@ -362,7 +398,7 @@ resistor was added to connect the OSC_GND to the system ground.
 There are no new features added as a result of these changes.
 
 [[rev-a5c]]
-==== 2.2.5 Rev A5C
+==== 2.2.8 Rev A5C
 
 We were seeing some fallout in production test where we were seeing some
 jitter on the HDMI display test. It started showing up on out second
@@ -374,7 +410,7 @@ issue was caught in production test. No impact on features or
 functionality resulted from this change.
 
 [[rev-a5b]]
-==== 2.2.6 Rev A5B
+==== 2.2.9 Rev A5B
 
 There is no operational difference between the Rev A5A and the Rev A5B.
 There were two changes made to the A5B version.
@@ -391,7 +427,7 @@ was not a result of any hardware changes but only updated software. The
 A5A version also supports this resolution.
 
 [[rev-a5a]]
-==== 2.2.7 Rev A5A
+==== 2.2.10 Rev A5A
 
 This is the initial production release of the board. We will be tracking
 changes from this point forward.
