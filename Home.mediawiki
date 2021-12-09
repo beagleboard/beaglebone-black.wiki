@@ -4,6 +4,8 @@ If you have any questions or issues with the content on this Wiki, contact [mail
 </blockquote>
 ----
 
+=OUT OF DATE=
+This wiki page is significatly out of date. Please find documenation at https://github.com/beagleboard/beaglebone-black/wiki/System-Reference-Manual
 
 ==BeagleBone Black Description==
 The BeagleBone Black is the newest member of the BeagleBoard family. It is a lower-cost, high-expansion focused BeagleBoard using a low cost Sitara XAM3359AZCZ100 Cortex A8 ARM processor from Texas Instruments. It is similar to the Beaglebone,but with some features removed and some features added. The table below gives the high points on the differences between the BeagleBone and BeagleBone Black.<br>
