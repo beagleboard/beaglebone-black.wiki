@@ -1,3 +1,6 @@
+This has moved to [docs.beagleboard.org](https://docs.beagleboard.org/0.0/boards/beaglebone/black/)
+
+
 = BeagleBone Black System Reference Manual
 :xrefstyle: full
 :table-caption!: 
