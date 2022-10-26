@@ -1,5 +1,4 @@
-This has moved to [docs.beagleboard.org](https://docs.beagleboard.org/0.0/boards/beaglebone/black/)
-
+This has moved to https://docs.beagleboard.org/0.0/boards/beaglebone/black[docs.beagleboard.org]
 
 = BeagleBone Black System Reference Manual
 :xrefstyle: full
