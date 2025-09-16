@@ -1,1 +1,1 @@
-# rttrt
+Moved to [docs.beagle.cc](https://docs.beagle.cc/boards/beaglebone/black/index.html)
